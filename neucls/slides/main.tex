@@ -1,0 +1,404 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{default}
+
+\usepackage{fontspec}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{tikz}
+
+% Flat Steel-Teal-Amber Palette (distinct from CS231_CV_Slide.pdf)
+\definecolor{SteelDark}{HTML}{1E293B}
+\definecolor{TealMain}{HTML}{0F766E}
+\definecolor{AmberAccent}{HTML}{C2410C}
+\definecolor{SlateMuted}{HTML}{64748B}
+\definecolor{BgSoft}{HTML}{F8FAFC}
+\definecolor{LineGray}{HTML}{CBD5E1}
+
+\setbeamercolor{normal text}{fg=SteelDark,bg=white}
+\setbeamercolor{frametitle}{fg=white,bg=SteelDark}
+\setbeamercolor{title}{fg=SteelDark}
+\setbeamercolor{subtitle}{fg=TealMain}
+\setbeamercolor{item}{fg=TealMain}
+\setbeamercolor{section in toc}{fg=SteelDark}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\color{TealMain}\rule[0.1ex]{0.55em}{0.55em}}
+\setbeamertemplate{itemize subitem}{\color{AmberAccent}\rule[0.15ex]{0.4em}{0.4em}}
+
+\setbeamertemplate{frametitle}{
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.4em,dp=0.7em,leftskip=1.2em,rightskip=1.2em]{frametitle}
+    \usebeamerfont{frametitle}\textbf{\insertframetitle}
+  \end{beamercolorbox}
+  \nointerlineskip
+  \textcolor{TealMain}{\rule{\paperwidth}{2pt}}
+}
+
+\setbeamertemplate{footline}{
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=0.5pt,dp=0pt]{normal text}
+    \color{LineGray}\rule{\paperwidth}{0.5pt}
+  \end{beamercolorbox}
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=1.6em,dp=0.5em,leftskip=1.2em,rightskip=1.2em]{normal text}
+    \scriptsize\color{SlateMuted}
+    \textbf{CS231 (UIT)} $\cdot$ Phân loại Khuyết tật Bề mặt Thép (NEU-CLS)
+    \hfill
+    \insertsection
+    \hfill
+    \textbf{Trang \insertframenumber\ /\ \inserttotalframenumber}
+  \end{beamercolorbox}
+}
+
+% Flat left-bordered callout macro (no rounded corners / shadows)
+\newcommand{\flatbox}[3]{%
+  \noindent\colorbox{BgSoft}{%
+    \begin{minipage}[t]{\dimexpr#1-2\fboxsep\relax}
+      \textcolor{#2}{\textbf{#3}}\par\smallskip
+      \small
+    \end{minipage}%
+  }%
+}
+
+\input{generated_metrics.tex}
+
+\title{Phân loại Khuyết tật Bề mặt Thép trên Tập NEU-CLS}
+\subtitle{Đồ án Môn học CS231 — Nhập môn Thị giác Máy tính}
+\author{Thành viên 1 (LBP + KNN) $\cdot$ Thành viên 2 (Custom 4-Block CNN) $\cdot$ Thành viên 3 (ResNet-18)}
+\institute{Khoa Khoa học Máy tính — Trường Đại học Công nghệ Thông tin (UIT)}
+\date{23/12/2026}
+
+\begin{document}
+
+% Slide 1: Cover
+\begin{frame}[plain]
+  \vspace*{1.5em}
+  \noindent\textcolor{TealMain}{\rule{0.18\textwidth}{4pt}}\par\vspace{0.8em}
+  {\LARGE\bfseries\color{SteelDark}\inserttitle\par}
+  \vspace{0.4em}
+  {\large\color{TealMain}\insertsubtitle\par}
+  \vspace{1.8em}
+  {\small\color{SteelDark}\textbf{Nhóm thực hiện:}\\
+  Thành viên 1: Đặc trưng Thủ công (Spatial LBP + KNN)\\
+  Thành viên 2: Mạng Tích chập Tự xây dựng (Custom 4-Block CNN)\\
+  Thành viên 3: Học chuyển giao (ResNet-18 Pretrained + Grad-CAM)\par}
+  \vspace{1.8em}
+  {\footnotesize\color{SlateMuted}\insertinstitute\ $\cdot$ \insertdate}
+\end{frame}
+
+% Slide 2: Outline (5 parts)
+\begin{frame}{Cấu trúc Trình bày (Theo chuẩn Bài báo Khoa học)}
+  \tableofcontents
+\end{frame}
+
+% ===========================================================================
+\section{1. Động lực \& Bài toán}
+% ===========================================================================
+
+\begin{frame}{1.1 Động lực Thực tế \& Câu hỏi Nghiên cứu}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{\color{TealMain}Bối cảnh Công nghiệp}
+      \begin{itemize}
+        \item Trong dây chuyền cán thép nóng, dải thép dễ phát sinh các lỗi bề mặt (nứt, rỗ, xước, tạp chất).
+        \item Kiểm tra bằng mắt người tốn thời gian, dễ bỏ sót do mỏi mắt và không theo kịp tốc độ băng chuyền.
+      \end{itemize}
+      \vspace{0.6em}
+      \textbf{\color{AmberAccent}Câu hỏi Đặt ra}
+      \begin{itemize}
+        \item Trên tập ảnh bề mặt thép cỡ vừa (`1.800` ảnh), \textbf{đặc trưng thủ công (LBP)}, \textbf{CNN tự học từ đầu}, hay \textbf{mạng Pretrained (ResNet-18)} mang lại cân bằng tốt nhất giữa độ chính xác và tốc độ?
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \centering
+      \includegraphics[width=\textwidth,height=0.66\textheight,keepaspectratio]{../results/figures/eda_challenges.png}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{1.2 Phát biểu Bài toán Phân loại Khuyết tật Thép}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \small
+      \textbf{Đầu vào (Input):}
+      \begin{itemize}
+        \item Tập dữ liệu $\mathcal{D} = \{(x_i, y_i)\}_{i=1}^{1800}$, trong đó mỗi ảnh $x_i \in \{0,\dots,255\}^{200\times 200}$ là ảnh mức xám 1 kênh.
+        \item Tập nhãn $\mathcal{L} = \{\texttt{Cr, In, Pa, PS, RS, Sc}\}$ gồm $|\mathcal{L}| = 6$ loại khuyết tật.
+      \end{itemize}
+      \vspace{0.5em}
+      \textbf{Đầu ra (Output):}
+      \begin{itemize}
+        \item Xây dựng bộ phân loại $f(x) \to \hat{y} \in \mathcal{L}$ kèm phân bố xác suất $P(y \mid x)$ trên 6 lớp.
+      \end{itemize}
+      \vspace{0.5em}
+      \textbf{3 Thách thức Thị giác:}
+      \begin{itemize}
+        \item Biến thiên hình thái nội lớp lớn (\texttt{Sc} ngang/dọc/chùm).
+        \item Tương đồng kết cấu liên lớp (\texttt{Cr} vs \texttt{RS}).
+        \item Độ sáng nền kim loại thay đổi theo góc phản xạ.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \includegraphics[width=\textwidth,height=0.65\textheight,keepaspectratio]{../results/figures/eda_6_classes.png}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ===========================================================================
+\section{2. Tập dữ liệu NEU-CLS \& Giao thức}
+% ===========================================================================
+
+\begin{frame}{2.1 Tổng quan Dataset NEU-CLS \& Phát hiện Rò rỉ Dữ liệu}
+  \begin{columns}[T]
+    \begin{column}{0.50\textwidth}
+      \footnotesize
+      \begin{itemize}
+        \item \textbf{Nguồn:} Northeastern University (Song \& Yan, 2013), 1.800 ảnh \texttt{.bmp} `200×200`, cân bằng tuyệt đối \textbf{300 ảnh/lớp}.
+        \item \textbf{Kiểm tra SHA-256:} Phát hiện 1 cặp ảnh trùng tuyệt đối là \texttt{Pa\_101.bmp} và \texttt{Pa\_105.bmp}.
+        \item \textbf{Xử lý:} Gom cả cặp trùng vào tập \texttt{train} trước khi chia để tránh rò rỉ dữ liệu sang \texttt{val}/\texttt{test}.
+      \end{itemize}
+      \vspace{0.2em}
+      \centering
+      \includegraphics[width=0.90\textwidth,height=0.28\textheight,keepaspectratio]{../results/figures/eda_duplicate_pair.png}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth,height=0.64\textheight,keepaspectratio]{../results/figures/eda_brightness_hist.png}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{2.2 Giao thức Chia tập \& Biến đổi Đầu vào Thống nhất}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.45\textwidth}
+      \textbf{\color{TealMain}Chia tập Stratified (\texttt{seed = 42})}
+      \begin{itemize}
+        \item \textbf{Train (70\%):} 1.260 ảnh (210/lớp) — dùng để fit và học trọng số.
+        \item \textbf{Validation (15\%):} 270 ảnh (45/lớp) — chọn siêu tham số \& checkpoint.
+        \item \textbf{Test (15\%):} 270 ảnh (45/lớp) — \textbf{khóa cứng}, chỉ chấm 1 lần cuối.
+        \item \textbf{Low-data:} \texttt{train\_25} (312) $\subset$ \texttt{train\_50} (630) $\subset$ \texttt{train} (1.260).
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.53\textwidth}
+      \textbf{\color{SteelDark}Biến đổi đầu vào riêng từng phương pháp}
+      \vspace{0.4em}
+      \scriptsize
+      \setlength{\tabcolsep}{4pt}
+      \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Thành viên} & \textbf{Đầu vào} & \textbf{Chuẩn hóa / Aug} \\
+        \midrule
+        TV1 (LBP+KNN) & Xám 200×200 uint8 & Không chuẩn hóa \\
+        TV2 (4-Block CNN) & Xám $1\times 200\times 200$ & Mean/Std Train + Flip \\
+        TV3 (ResNet-18) & RGB $3\times 224\times 224$ & ImageNet + Flip \\
+        \bottomrule
+      \end{tabular}
+      \vspace{0.6em}
+      \par\footnotesize
+      \textit{Quy ước chung:} Mọi phương pháp xuất cùng định dạng \texttt{preds\_test.csv} và được chấm bởi một script \texttt{aggregate\_results.py} duy nhất.
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ===========================================================================
+\section{3. Ba hướng Phương pháp}
+% ===========================================================================
+
+\begin{frame}{3.1 Tổng quan 3 Phương pháp (3 Bậc thang CV)}
+  \centering
+  \small
+  \begin{tabular}{@{}llll@{}}
+    \toprule
+    \textbf{Nhánh} & \textbf{Đại diện} & \textbf{Cách trích đặc trưng} & \textbf{Điểm khác biệt cốt lõi} \\
+    \midrule
+    \textbf{PP1 (TV1)} & Spatial LBP + KNN & Thủ công (Uniform LBP 4×4) & Không cần train trọng số, bất biến sáng đơn điệu \\
+    \textbf{PP2 (TV2)} & Custom 4-Block CNN & Tự học từ đầu (360k params) & Mạng gọn nhẹ, học đặc trưng trực tiếp trên ảnh thép \\
+    \textbf{PP3 (TV3)} & ResNet-18 Pretrained & Kế thừa ImageNet (11.2M params) & Tái sử dụng bộ lọc tổng quát + khối Residual \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{3.2 PP1 (Thành viên 1): Spatial Uniform LBP + KNN}
+  \begin{columns}[T]
+    \begin{column}{0.44\textwidth}
+      \small
+      \begin{itemize}
+        \item \textbf{Uniform LBP ($P=8, R=1$):} Mã hóa vi kết cấu quanh mỗi điểm ảnh thành 59 mẫu đồng nhất (bất biến trước thay đổi độ sáng đơn điệu).
+        \item \textbf{Spatial Grid $4\times 4$:} Chia ảnh `200×200` thành 16 ô `50×50`, nối 16 histogram $\to$ vector \textbf{944 chiều}.
+        \item \textbf{Bộ phân loại KNN:} Thử khoảng cách `Euclidean`, `Manhattan`, `Chi-Square` và $k \in \{1,3,5,7,9\}$ trên tập Val.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.54\textwidth}
+      \centering
+      \includegraphics[width=\textwidth,height=0.62\textheight,keepaspectratio]{../results/figures/tv1_lbp_visual.png}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{3.3 PP2 (Thành viên 2): Custom 4-Block CNN ($1\times 200\times 200$)}
+  \begin{columns}[T]
+    \begin{column}{0.59\textwidth}
+      \scriptsize
+      \setlength{\tabcolsep}{3pt}
+      \begin{tabular}{@{}llc@{}}
+        \toprule
+        \textbf{Khối} & \textbf{Cấu trúc} & \textbf{Output} \\
+        \midrule
+        Input & Ảnh xám chuẩn hóa Train & $1 \times 200^2$ \\
+        Block 1 & Conv($1\to 16,3^2$)+BN+ReLU+Pool2 & $16 \times 100^2$ \\
+        Block 2 & Conv($16\to 32,3^2$)+BN+ReLU+Pool2 & $32 \times 50^2$ \\
+        Block 3 & Conv($32\to 64,3^2$)+BN+ReLU+Pool2 & $64 \times 25^2$ \\
+        Block 4 & Conv($64\to 128,3^2$)+BN+ReLU+Pool2 & $128 \times 12^2$ \\
+        Head & AvgPool($4^2$) $\to$ Drop $\to$ FC($2048\to 128\to 6$) & $6$ lớp \\
+        \bottomrule
+      \end{tabular}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \small
+      \textbf{\color{TealMain}Siêu tham số huấn luyện}
+      \begin{itemize}
+        \item Tổng tham số: \textbf{360.678}
+        \item Optimizer: Adam (`lr=1e-3`, `wd=1e-4`), CosineAnnealingLR (25 epochs).
+        \item Chọn checkpoint theo \texttt{Val Macro-F1} (hòa xét \texttt{Val Loss}).
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{3.4 PP3 (Thành viên 3): ResNet-18 Pretrained + Grad-CAM}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \textbf{\color{TealMain}Kiến trúc \& Chiến lược Fine-tune 2 giai đoạn}
+      \begin{itemize}
+        \item Kế thừa backbone \textbf{ResNet-18} (ImageNet-1K, ~11.2M tham số), thay lớp `fc` cuối ($512 \to 6$).
+        \item \textbf{Giai đoạn 1 (3 epochs):} Đóng băng backbone, chỉ train lớp `fc` (`lr=1e-3`).
+        \item \textbf{Giai đoạn 2 (22 epochs):} Mở khóa toàn mạng, `lr=1e-4` cho backbone và `1e-3` cho `fc`.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \textbf{\color{AmberAccent}Điểm khác biệt so với PP2}
+      \begin{itemize}
+        \item Khối Residual ($y = F(x) + x$) giúp huấn luyện mạng sâu ổn định.
+        \item Tận dụng bộ lọc biên/vân đã học từ 1,2 triệu ảnh ImageNet $\to$ rất lợi thế khi dữ liệu ít.
+        \item Dùng \textbf{Grad-CAM} trên `layer4` để kiểm chứng mô hình nhìn đúng vào vết lỗi.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ===========================================================================
+\section{4. Thực nghiệm, Ablation \& Demo}
+% ===========================================================================
+
+\begin{frame}{4.1 Độ đo Đánh giá (Tối giản \& Trực quan)}
+  \small
+  \begin{itemize}
+    \item \textbf{Accuracy kèm Số ảnh đúng / 270:} Trực quan hóa chênh lệch thực tế trên 270 ảnh Test (trên tập cân bằng 45 ảnh/lớp, Accuracy trùng với Macro-Recall).
+    \item \textbf{Macro-F1 (tiêu chí chọn mô hình trên Val):}
+    \[
+      \text{Macro-F1} = \frac{1}{6}\sum_{c=1}^{6} \frac{2 \cdot \text{Precision}_c \cdot \text{Recall}_c}{\text{Precision}_c + \text{Recall}_c}
+    \]
+    \item \textbf{Confusion Matrix $6\times 6$ \& Per-class Recall:} Xác định cặp lỗi hay nhầm lẫn.
+    \item \textbf{Hiệu năng thực tế:} Độ trễ CPU (batch=1, 1 thread, `ms/ảnh`) và dung lượng file model (`MB`).
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{4.2 Kết quả Tổng hợp trên Tập Test (270 ảnh)}
+  \begin{columns}[T]
+    \begin{column}{0.56\textwidth}
+      \scriptsize
+      \setlength{\tabcolsep}{3pt}
+      \begin{tabular}{@{}lccccc@{}}
+        \toprule
+        \textbf{Phương pháp} & \textbf{Acc} & \textbf{Đúng} & \textbf{F1} & \textbf{CPU} & \textbf{Size} \\
+        \midrule
+        PP1: LBP + KNN & \ppOneAcc & \ppOneCorrect & \ppOneFOne & \ppOneMs & \ppOneSize \\
+        PP2: 4-Block CNN & \ppTwoAcc & \ppTwoCorrect & \ppTwoFOne & \ppTwoMs & \ppTwoSize \\
+        PP3: ResNet-18 & \ppThreeAcc & \ppThreeCorrect & \ppThreeFOne & \ppThreeMs & \ppThreeSize \\
+        \bottomrule
+      \end{tabular}
+      \vspace{0.8em}
+      \par\footnotesize
+      \textit{Ghi chú:} Toàn bộ bảng và biểu đồ được sinh tự động từ \texttt{aggregate\_results.py} dựa trên \texttt{preds\_test.csv}.
+    \end{column}
+    \begin{column}{0.42\textwidth}
+      \centering
+      \includegraphics[width=\textwidth,height=0.60\textheight,keepaspectratio]{../results/figures/comparison_macro_f1.png}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{4.3 So sánh ở Kịch bản Ít Dữ liệu (25\% / 50\% / 100\% Train)}
+  \centering
+  \includegraphics[width=0.74\textwidth,height=0.58\textheight,keepaspectratio]{../results/figures/low_data_comparison.png}
+  \vspace{0.2em}
+  \par\small
+  \textit{Mục tiêu:} Quan sát mức độ phụ thuộc dữ liệu của đặc trưng thủ công (LBP+KNN), CNN học từ đầu (4-Block CNN) và Pretrained (ResNet-18) tại các mốc 312, 630 và 1.260 ảnh Train.
+\end{frame}
+
+\begin{frame}{4.4 Demo Ứng dụng Trực quan (Local Web App)}
+  \small
+  \begin{itemize}
+    \item Viết bằng Python chuẩn (`http.server`, không cần cài thêm thư viện ngoài), chạy tại `http://127.0.0.1:8000`.
+    \item Cho phép tải ảnh bề mặt thép bất kỳ hoặc chọn nhanh 6 mẫu Test (`Cr, In, Pa, PS, RS, Sc`).
+    \item Trả về đồng thời nhãn dự đoán, xác suất 6 lớp, độ trễ (ms) và trực quan hóa nội bộ của cả 3 mô hình: \textbf{Uniform LBP Map} (PP1), \textbf{Block 1 Feature Map} (PP2) và \textbf{Grad-CAM} (PP3).
+  \end{itemize}
+\end{frame}
+
+% ===========================================================================
+\section{5. Kết luận \& Phụ lục}
+% ===========================================================================
+
+\begin{frame}{5.1 Kết luận, Hạn chế \& Hướng phát triển}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{\color{TealMain}Kết luận chính}
+      \begin{itemize}
+        \item Đã xây dựng pipeline thống nhất (`splits.csv`, `shared\_protocol\_utils.py`) đảm bảo công bằng cho 3 phương pháp.
+        \item PP1 (`Spatial LBP+KNN`) đạt \textbf{\ppOneAcc} (\ppOneCorrect) chỉ trên CPU mà không cần huấn luyện trọng số.
+        \item Đối chiếu đầy đủ PP2 và PP3 sau khi hoàn tất chạy GPU T4 trên Kaggle.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{\color{AmberAccent}Hạn chế \& Hướng phát triển}
+      \begin{itemize}
+        \item Tập Test chỉ có 270 ảnh (1 ảnh $\approx 0{,}37\%$), nên độ lệch nhỏ giữa các mô hình gần 99\% cần đọc kèm phân tích lỗi từng ảnh.
+        \item Ảnh cùng nguồn camera phòng thí nghiệm; thực tế nhà máy cần kiểm tra thêm biến thiên ánh sáng và mờ chuyển động.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\appendix
+\begin{frame}{Phụ lục B1: Kết quả Ablation chi tiết của PP1 (LBP + KNN trên Val)}
+  \centering
+  \small
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    \textbf{Cấu hình} & \textbf{Số chiều} & \textbf{Khoảng cách / k} & \textbf{Val Acc} & \textbf{Val Macro-F1} \\
+    \midrule
+    1. Gray Histogram & 32 & Euclidean ($k=5$) & 78.15\% & 77.35\% \\
+    2. Global Uniform LBP & 59 & Euclidean ($k=5$) & 91.11\% & 91.04\% \\
+    3. Spatial LBP $4\times 4$ & 944 & Euclidean ($k=5$) & 83.70\% & 83.06\% \\
+    4. Spatial LBP $4\times 4$ (Tuned) & 944 & Chi-Square ($k=1$) & 90.74\% & 90.60\% \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.6em}
+  \par\footnotesize
+  \textit{Nhận xét:} Vector 944 chiều bị suy giảm hiệu năng dưới khoảng cách Euclidean do nhiễu số chiều cao (83.06\%), nhưng phục hồi rõ rệt lên 90.60\% khi dùng khoảng cách Chi-Square chuyên cho histogram.
+\end{frame}
+
+\begin{frame}{Phụ lục B2: Ma trận nhầm lẫn của 3 Phương pháp (Test Set)}
+  \centering
+  \includegraphics[width=0.96\textwidth,height=0.68\textheight,keepaspectratio]{../results/figures/confusion_matrices_3methods.png}
+\end{frame}
+
+\end{document}

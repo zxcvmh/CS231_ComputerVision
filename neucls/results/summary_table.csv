@@ -1,0 +1,4 @@
+method_key,method,status,val_macro_f1,test_acc,test_correct,test_macro_f1,test_macro_prec,ms_per_image,model_size_mb
+pp1_lbp_knn,PP1: Spatial LBP + KNN,Done,0.9060274659882251,0.8962962962962963,242/270,0.8936192502846959,0.9108106233964358,15.207,1.329
+pp2_custom_cnn,PP2: Custom 4-Block CNN,Pending Kaggle,,,--,,,,
+pp3_resnet18,PP3: ResNet-18 Pretrained,Pending Kaggle,,,--,,,,

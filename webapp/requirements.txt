@@ -1,0 +1,10 @@
+streamlit
+numpy
+scipy
+pillow
+pandas
+matplotlib
+scikit-learn   # needed by neucls/kaggle_dataset/shared_protocol_utils.py (imported for LBP + class names)
+# Optional, only for the CNN / ResNet-18 columns (without them the app shows "no model yet"):
+# torch
+# torchvision
