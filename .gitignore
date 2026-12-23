@@ -2,6 +2,6 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-# dataset images are not redistributed here
-*.bmp
 .DS_Store
+*.zip
+Thumbs.db
