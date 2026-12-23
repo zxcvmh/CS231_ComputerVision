@@ -1,0 +1,2 @@
+method,num_params,model_size_mb,cpu_ms_mean,cpu_ms_std,fps,cpu_threads,warmup,iters
+Custom 4-Block CNN,360678,1.388,15.285,0.816,65.4,1,10,100

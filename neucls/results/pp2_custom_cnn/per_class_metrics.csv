@@ -1,0 +1,8 @@
+class_code,class_name,precision,recall,f1_score,support
+Cr,Crazing,1.0,1.0,1.0,45
+In,Inclusion,0.9782608695652174,1.0,0.989010989010989,45
+Pa,Patches,1.0,1.0,1.0,45
+PS,Pitted Surface,1.0,0.9777777777777777,0.9887640449438202,45
+RS,Rolled-in Scale,1.0,1.0,1.0,45
+Sc,Scratches,1.0,1.0,1.0,45
+MACRO,Macro Average,0.9963768115942028,0.9962962962962963,0.9962958389924682,270
