@@ -5,3 +5,4 @@ __pycache__/
 # dataset images are not redistributed here
 *.bmp
 .DS_Store
+data/
