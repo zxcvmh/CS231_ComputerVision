@@ -4,7 +4,6 @@ scipy
 pillow
 pandas
 matplotlib
-scikit-learn   # needed by neucls/kaggle_dataset/shared_protocol_utils.py (imported for LBP + class names)
-# Optional, only for the CNN / ResNet-18 columns (without them the app shows "no model yet"):
+scikit-learn   # needed by LBP + SVM, GLCM + Sobel + LogReg, and shared_protocol_utils.py
+# Optional, only for the Custom 4-Block CNN column (without it the app shows a clear status message):
 # torch
-# torchvision
