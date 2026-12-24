@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "raw_size": 32,
+  "glcm_levels": 32,
+  "glcm_distances": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "sobel_bins": 9,
+  "C_grid": [
+    0.01,
+    0.1,
+    0.5,
+    1.0,
+    3.0,
+    10.0,
+    30.0
+  ],
+  "latency_warmup": 10,
+  "latency_iters": 100,
+  "best_feat_mode": "glcm_sobel",
+  "best_C": 10.0,
+  "n_dims": 60,
+  "n_linear_params": 366
+}

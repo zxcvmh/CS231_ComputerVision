@@ -4,13 +4,11 @@ import sys
 import time
 from pathlib import Path
 
-import joblib
 import matplotlib
 import numpy as np
 import pandas as pd
 import streamlit as st
 from PIL import Image, UnidentifiedImageError
-from scipy.ndimage import sobel
 from sklearn.calibration import CalibratedClassifierCV
 from sklearn.metrics.pairwise import chi2_kernel, linear_kernel, rbf_kernel
 from sklearn.svm import SVC
@@ -110,86 +108,109 @@ def load_test_samples() -> dict[str, list[str]]:
     return samples
 
 
-def compute_sobel_features(img_u8: np.ndarray, n_bins: int = 18) -> tuple[np.ndarray, np.ndarray]:
-    """Compute 3x3 Sobel gradient magnitude map and L1-normalized orientation energy histogram (0..180 deg)."""
-    img_f = img_u8.astype(np.float32)
-    gx = sobel(img_f, axis=1)
-    gy = sobel(img_f, axis=0)
+def compute_sobel_features(img_u8: np.ndarray, n_bins: int = 9) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Pure NumPy 3x3 Sobel matching cv2.Sobel(BORDER_REFLECT_101) -> (mag, hist, 12d vec)."""
+    p = np.pad(img_u8.astype(np.float32), 1, mode="reflect")
+    gx = (
+        -p[:-2, :-2] + p[:-2, 2:]
+        - 2.0 * p[1:-1, :-2] + 2.0 * p[1:-1, 2:]
+        - p[2:, :-2] + p[2:, 2:]
+    )
+    gy = (
+        -p[:-2, :-2] - 2.0 * p[:-2, 1:-1] - p[:-2, 2:]
+        + p[2:, :-2] + 2.0 * p[2:, 1:-1] + p[2:, 2:]
+    )
     mag = np.hypot(gx, gy)
-    angle = np.degrees(np.arctan2(gy, gx)) % 180.0
-    hist, _ = np.histogram(angle, bins=n_bins, range=(0.0, 180.0), weights=mag)
-    hist = hist.astype(np.float64)
-    hist /= hist.sum() + 1e-8
-    return mag, hist
+    ang = np.degrees(np.arctan2(gy, gx)) % 180.0
+    hist, _ = np.histogram(ang, bins=n_bins, range=(0.0, 180.0), weights=mag)
+    hist = (hist / (hist.sum() + 1e-8)).astype(np.float32)
+    stats = np.array([mag.mean(), mag.std(), np.percentile(mag, 95)], dtype=np.float32)
+    return mag, hist.astype(np.float64), np.concatenate([hist, stats])
 
 
 def compute_glcm_summary(
     img_u8: np.ndarray,
-    levels: int = 16,
-    distances: tuple[int, ...] = (1, 2, 4),
-    angles_deg: tuple[int, ...] = (0, 45, 90, 135),
+    levels: int = 32,
+    distances: tuple[int, ...] = (1, 2, 4, 8),
+    angles_rad: tuple[float, ...] = (0.0, np.pi / 4, np.pi / 2, 3 * np.pi / 4),
 ) -> tuple[np.ndarray, dict[str, float]]:
-    """Pure-NumPy symmetric normalized GLCM producing mean/range of 4 Haralick statistics."""
-    q = (img_u8.astype(np.int32) * levels) // 256
+    """Pure-NumPy symmetric normalized GLCM matching skimage.feature.graycomatrix -> (48d vec, preview means)."""
+    q = np.clip((img_u8.astype(np.float32) / 256.0 * levels).astype(np.int32), 0, levels - 1)
     i_grid, j_grid = np.indices((levels, levels), dtype=np.float64)
-    diff_abs = np.abs(i_grid - j_grid)
-    diff_sq = (i_grid - j_grid) ** 2
+    diff = i_grid - j_grid
+    diff_sq = diff * diff
+    diff_abs = np.abs(diff)
+    inv_diff_sq = 1.0 / (1.0 + diff_sq)
+    i_idx = np.arange(levels, dtype=np.float64)
 
-    vals: dict[str, list[float]] = {
-        "Contrast": [],
-        "Homogeneity": [],
-        "Energy": [],
-        "Correlation": [],
-    }
+    prop_names = ("contrast", "dissimilarity", "homogeneity", "ASM", "energy", "correlation")
+    props: dict[str, list[list[float]]] = {k: [] for k in prop_names}
+    h, w = q.shape
 
     for d in distances:
-        for deg in angles_deg:
-            if deg == 0:
-                a, b = q[:, :-d], q[:, d:]
-            elif deg == 45:
-                a, b = q[d:, :-d], q[:-d, d:]
-            elif deg == 90:
-                a, b = q[d:, :], q[:-d, :]
-            else:
-                a, b = q[d:, d:], q[:-d, :-d]
-
+        row_vals: dict[str, list[float]] = {k: [] for k in prop_names}
+        for ang in angles_rad:
+            dy = int(round(np.sin(ang) * d))
+            dx = int(round(np.cos(ang) * d))
+            r0, r1 = max(0, -dy), min(h, h - dy)
+            c0, c1 = max(0, -dx), min(w, w - dx)
+            a = q[r0:r1, c0:c1]
+            b = q[r0 + dy : r1 + dy, c0 + dx : c1 + dx]
             flat = a.ravel() * levels + b.ravel()
             p = np.bincount(flat, minlength=levels * levels).reshape(levels, levels).astype(np.float64)
             p = p + p.T
             p /= p.sum() + 1e-12
 
-            contrast = float(np.sum(diff_sq * p))
-            homogeneity = float(np.sum(p / (1.0 + diff_abs)))
-            energy = float(np.sqrt(np.sum(p * p)))
+            row_vals["contrast"].append(float(np.sum(diff_sq * p)))
+            row_vals["dissimilarity"].append(float(np.sum(diff_abs * p)))
+            row_vals["homogeneity"].append(float(np.sum(inv_diff_sq * p)))
+            asm = float(np.sum(p * p))
+            row_vals["ASM"].append(asm)
+            row_vals["energy"].append(float(np.sqrt(asm)))
 
-            mu_i = float(np.sum(i_grid * p))
-            mu_j = float(np.sum(j_grid * p))
-            std_i = float(np.sqrt(np.sum(((i_grid - mu_i) ** 2) * p)))
-            std_j = float(np.sqrt(np.sum(((j_grid - mu_j) ** 2) * p)))
-            correlation = float(np.sum((i_grid - mu_i) * (j_grid - mu_j) * p) / (std_i * std_j + 1e-8))
+            pi = p.sum(axis=1)
+            pj = p.sum(axis=0)
+            mu_i = float(np.sum(i_idx * pi))
+            mu_j = float(np.sum(i_idx * pj))
+            var_i = float(np.sum(((i_idx - mu_i) ** 2) * pi))
+            var_j = float(np.sum(((i_idx - mu_j) ** 2) * pj))
+            if var_i > 1e-15 and var_j > 1e-15:
+                corr = float(np.sum((i_grid - mu_i) * (j_grid - mu_j) * p)) / float(np.sqrt(var_i * var_j))
+            else:
+                corr = 1.0
+            row_vals["correlation"].append(corr)
 
-            vals["Contrast"].append(contrast)
-            vals["Homogeneity"].append(homogeneity)
-            vals["Energy"].append(energy)
-            vals["Correlation"].append(correlation)
+        for k in prop_names:
+            props[k].append(row_vals[k])
 
-    feat_parts = []
-    stats_mean = {}
-    for key in ("Contrast", "Homogeneity", "Energy", "Correlation"):
-        arr = np.asarray(vals[key], dtype=np.float64)
-        mean_val = float(arr.mean())
-        range_val = float(arr.max() - arr.min())
-        feat_parts.extend([mean_val, range_val])
-        stats_mean[key] = mean_val
+    feats = []
+    for k in prop_names:
+        arr = np.asarray(props[k], dtype=np.float64)
+        feats.append(arr.mean(axis=1))
+        feats.append(arr.max(axis=1) - arr.min(axis=1))
 
-    return np.asarray(feat_parts, dtype=np.float64), stats_mean
+    stats_mean = {
+        "Contrast": float(np.mean(props["contrast"])),
+        "Homogeneity": float(np.mean(props["homogeneity"])),
+        "Energy": float(np.mean(props["energy"])),
+        "Correlation": float(np.mean(props["correlation"])),
+    }
+    return np.concatenate(feats).astype(np.float32), stats_mean
 
 
-def _build_glcm_sobel_viz(img: np.ndarray, sobel_bins: int = 18) -> dict:
-    mag, orient_hist = compute_sobel_features(img, n_bins=sobel_bins)
+def _build_glcm_sobel_viz(
+    img: np.ndarray,
+    sobel_bins: int = 9,
+    mag: np.ndarray | None = None,
+    orient_hist: np.ndarray | None = None,
+    glcm_stats: dict[str, float] | None = None,
+) -> dict:
+    if mag is None or orient_hist is None:
+        mag, orient_hist, _ = compute_sobel_features(img, n_bins=sobel_bins)
+    if glcm_stats is None:
+        _, glcm_stats = compute_glcm_summary(img)
     mag_norm = mag / (np.percentile(mag, 99.5) + 1e-8)
     sobel_rgb = _apply_colormap(mag_norm, "inferno")
-    _, glcm_stats = compute_glcm_summary(img)
     bin_step = 180 // sobel_bins
     orient_series = pd.Series(
         orient_hist,
@@ -222,14 +243,6 @@ def _check_and_load_torch_ckpt(subdir: str, fname: str):
         return None, f"Không thể đọc checkpoint `{fname}`: {type(exc).__name__}: {exc}"
 
     return {"torch": torch, "ckpt": ckpt}, None
-
-
-def _find_first_existing(subdir: str, names: tuple[str, ...]) -> Path | None:
-    for fname in names:
-        candidate = RESULTS / subdir / fname
-        if candidate.exists():
-            return candidate
-    return None
 
 
 def _svm_gram(xq: np.ndarray, xref: np.ndarray, kernel: str, gamma: float) -> np.ndarray:
@@ -418,61 +431,53 @@ def predict_cnn(m, img: np.ndarray, with_viz: bool = True) -> dict:
 
 
 def load_glcm_sobel_logreg():
-    ckpt_path = _find_first_existing(
-        "pp3_glcm_sobel_logreg",
-        ("glcm_sobel_logreg.joblib", "glcm_sobel_logreg.pkl"),
-    )
-    if ckpt_path is None:
-        return None, "Chưa có file trọng số (`neucls/results/pp3_glcm_sobel_logreg/glcm_sobel_logreg.joblib`)."
+    npz_path = RESULTS / "pp3_glcm_sobel_logreg" / "glcm_sobel_logreg_model.npz"
+    if not npz_path.exists():
+        return None, "Chưa có file trọng số (`neucls/results/pp3_glcm_sobel_logreg/glcm_sobel_logreg_model.npz`)."
 
     try:
-        bundle = joblib.load(ckpt_path)
-        if isinstance(bundle, dict):
-            clf = bundle.get("model") or bundle.get("clf")
-            if clf is None:
-                raise ValueError("Bundle thiếu khóa 'model' hoặc 'clf'.")
-            return {
-                "clf": clf,
-                "scaler": bundle.get("scaler"),
-                "extract_fn": bundle.get("extract_fn"),
-                "glcm_levels": int(bundle.get("glcm_levels", 16)),
-                "glcm_distances": tuple(bundle.get("glcm_distances", (1, 2, 4))),
-                "glcm_angles": tuple(bundle.get("glcm_angles", (0, 45, 90, 135))),
-                "sobel_bins": int(bundle.get("sobel_bins", 18)),
-                "meta": str(bundle.get("meta", "GLCM + Sobel + Softmax LogReg")),
-            }, None
+        with np.load(npz_path, allow_pickle=False) as d:
+            feat_mode = str(d["feat_mode"][0])
+            if feat_mode != "glcm_sobel":
+                raise ValueError(f"Unsupported feat_mode '{feat_mode}'; expected 'glcm_sobel'.")
+            glcm_levels = int(d["glcm_levels"][0])
+            glcm_distances = tuple(int(v) for v in d["glcm_distances"])
+            sobel_bins = int(d["sobel_bins"][0])
+            c_val = float(d["C"][0])
+            coef = d["coef"].astype(np.float64).copy()
+            intercept = d["intercept"].astype(np.float64).copy()
+            scaler_mean = d["scaler_mean"].astype(np.float64).copy()
+            scaler_scale = d["scaler_scale"].astype(np.float64).copy()
+        n_dims = int(coef.shape[1])
+        n_params = int(coef.size + intercept.size)
         return {
-            "clf": bundle,
-            "scaler": None,
-            "extract_fn": None,
-            "glcm_levels": 16,
-            "glcm_distances": (1, 2, 4),
-            "glcm_angles": (0, 45, 90, 135),
-            "sobel_bins": 18,
-            "meta": "GLCM + Sobel + Softmax LogReg",
+            "scaler_mean": scaler_mean,
+            "scaler_scale": scaler_scale,
+            "coef": coef,
+            "intercept": intercept,
+            "glcm_levels": glcm_levels,
+            "glcm_distances": glcm_distances,
+            "sobel_bins": sobel_bins,
+            "meta": f"{n_dims}d features, C={c_val:g}, {n_params} params",
         }, None
     except Exception as exc:
-        return None, f"Lỗi khi nạp checkpoint `{ckpt_path.name}`: {type(exc).__name__}: {exc}"
+        return None, f"Lỗi khi nạp checkpoint `{npz_path.name}`: {type(exc).__name__}: {exc}"
 
 
 def predict_glcm_sobel_logreg(m, img: np.ndarray, with_viz: bool = True) -> dict:
     t0 = time.perf_counter()
-    if m["extract_fn"] is not None:
-        feat = np.asarray(m["extract_fn"](img), dtype=np.float64).reshape(1, -1)
-    else:
-        glcm_vec, _ = compute_glcm_summary(
-            img,
-            levels=m["glcm_levels"],
-            distances=m["glcm_distances"],
-            angles_deg=m["glcm_angles"],
-        )
-        _, sobel_hist = compute_sobel_features(img, n_bins=m["sobel_bins"])
-        feat = np.concatenate([glcm_vec, sobel_hist]).reshape(1, -1)
-
-    if m["scaler"] is not None:
-        feat = m["scaler"].transform(feat)
-    pred_id = int(m["clf"].predict(feat)[0])
-    probs = m["clf"].predict_proba(feat)[0] if hasattr(m["clf"], "predict_proba") else None
+    glcm_48, glcm_stats = compute_glcm_summary(
+        img,
+        levels=m["glcm_levels"],
+        distances=m["glcm_distances"],
+    )
+    mag, orient_hist, sobel_12 = compute_sobel_features(img, n_bins=m["sobel_bins"])
+    feat = np.concatenate([glcm_48, sobel_12]).astype(np.float64)
+    feat_scaled = (feat - m["scaler_mean"]) / m["scaler_scale"]
+    logits = feat_scaled @ m["coef"].T + m["intercept"]
+    exp_vals = np.exp(logits - logits.max())
+    probs = exp_vals / exp_vals.sum()
+    pred_id = int(np.argmax(probs))
     ms = (time.perf_counter() - t0) * 1000.0
 
     result = {
@@ -483,7 +488,15 @@ def predict_glcm_sobel_logreg(m, img: np.ndarray, with_viz: bool = True) -> dict
         "viz_items": [],
     }
     if with_viz:
-        result.update(_build_glcm_sobel_viz(img, sobel_bins=m["sobel_bins"]))
+        result.update(
+            _build_glcm_sobel_viz(
+                img,
+                sobel_bins=m["sobel_bins"],
+                mag=mag,
+                orient_hist=orient_hist,
+                glcm_stats=glcm_stats,
+            )
+        )
     return result
 
 
@@ -505,9 +518,9 @@ HOW = {
         "3) AdaptiveAvgPool(4×4) → Dropout(0.4) → FC 2048→128→6 → Softmax, giải thích bằng Block 1 Feature Map & Grad-CAM."
     ),
     "GLCM + Sobel + Logistic Regression (TV3)": (
-        "1) Nhánh GLCM: quét ma trận đồng xuất hiện đa khoảng cách & đa hướng, trích xuất 4 thống kê Haralick (Contrast, Homogeneity, Energy, Correlation).  \n"
-        "2) Nhánh Sobel 3×3: tính biên độ gradient |∇I| và hướng cạnh θ mod 180° để lập histogram năng lượng hướng cạnh toàn cục.  \n"
-        "3) Ghép đặc trưng, chuẩn hóa và phân loại đa lớp bằng Logistic Regression (Softmax)."
+        "1) Nhánh GLCM: lượng tử hóa 32 mức xám, quét 4 khoảng cách d∈{1,2,4,8} × 4 góc, rút mean & range của 6 đặc trưng Haralick (48 chiều).  \n"
+        "2) Nhánh Sobel 3×3: tính biên độ |∇I|, histogram hướng 9 bin (0°–180°) và 3 thống kê biên độ (12 chiều).  \n"
+        "3) Ghép 60 chiều, chuẩn hóa Z-score và phân loại bằng Softmax Logistic Regression (C=10, 366 tham số) nạp từ `glcm_sobel_logreg_model.npz`."
     ),
 }
 

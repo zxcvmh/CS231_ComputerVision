@@ -1,0 +1,2 @@
+method,num_params,model_size_kb,cpu_ms_mean,cpu_ms_std,fps,cpu_threads,iters
+glcm_sobel + LogReg,366,6.4,7.914,0.802,126.4,1,100
