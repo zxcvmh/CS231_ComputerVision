@@ -1,0 +1,2 @@
+method,num_params,n_support,model_size_mb,cpu_ms_mean,cpu_ms_std,cpu_threads,iters
+LBP + SVM,297360,465,1.145,3.637,0.424,1,100

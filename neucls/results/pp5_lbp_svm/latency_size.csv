@@ -1,7 +1,0 @@
-,value
-latency_ms_batch1,1.6113272799998413
-n_support,459.0
-dims,236.0
-params,110634.0
-sv_only_float32_mb,0.451776
-inference_memory_mb,2.39736
