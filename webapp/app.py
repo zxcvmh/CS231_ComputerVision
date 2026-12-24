@@ -19,7 +19,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from src.protocol_utils import CLASS_CODES, CLASS_NAMES, compute_uniform_lbp_map, extract_spatial_lbp
+from src.protocol_utils import CLASS_CODES, CLASS_NAMES, _NEIGHBOR_OFFSETS, extract_spatial_lbp
 
 RESULTS_DIR = REPO_ROOT / "results"
 SPLITS_PATH = REPO_ROOT / "data" / "splits.csv"
@@ -239,11 +239,15 @@ def predict_lbp_svm(m, img: np.ndarray, with_viz: bool = True) -> dict:
 
     viz_item = None
     if with_viz:
-        lbp_u8 = (compute_uniform_lbp_map(img).astype(np.float32) * (255.0 / 58.0)).astype(np.uint8)
+        # Draw the raw 8-bit LBP code (bit p = neighbour p >= centre), same as notebooks/pp1_lbp_svm.ipynb: the 59 uniform
+        # labels are unordered bin names, so scaling them to grey makes the 'non-uniform' bin (58) pure white.
+        pad = np.pad(img, 1, mode="edge"); h_, w_ = img.shape; lbp_u8 = np.zeros((h_, w_), np.uint8)
+        for b_, (dy, dx) in enumerate(_NEIGHBOR_OFFSETS):
+            lbp_u8 |= (pad[1 + dy:1 + dy + h_, 1 + dx:1 + dx + w_] >= pad[1:1 + h_, 1:1 + w_]).astype(np.uint8) << b_
         lbp_rgb = np.stack([lbp_u8, lbp_u8, lbp_u8], axis=-1)
         viz_item = {
             "image": _draw_grid_overlay(lbp_rgb, (m["g"], m["g"])),
-            "caption": f"Bản đồ Uniform LBP₈,₁ + lưới {m['g']}x{m['g']}",
+            "caption": f"Mã LBP₈,₁ (8-bit) + lưới {m['g']}x{m['g']}",
         }
 
     return {"label_id": pred_id, "probs": probs, "ms": ms, "viz_item": viz_item}
@@ -559,6 +563,7 @@ def main():
 
             if show_viz and res.get("viz_item"):
                 st.image(res["viz_item"]["image"], caption=res["viz_item"]["caption"], width=200)
+
 
 
 if __name__ == "__main__":
