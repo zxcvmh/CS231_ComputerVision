@@ -1,0 +1,4 @@
+method_a,method_b,b,c,p_raw,p_holm
+pp1_lbp_svm,pp2_custom_cnn,1,16,0.000274658203125,0.000823974609375
+pp1_lbp_svm,pp3_glcm_sobel_logreg,2,15,0.002349853515625,0.00469970703125
+pp2_custom_cnn,pp3_glcm_sobel_logreg,3,1,0.625,0.625

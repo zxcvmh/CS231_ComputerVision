@@ -1,0 +1,4 @@
+method_key,method,val_macro_f1,correct,n,test_acc,ci_lo,ci_hi,test_macro_f1,cpu_ms_per_image,model_size_mb
+pp1_lbp_svm,PP1: LBP + SVM,0.970466,254,270,0.940741,0.905918,0.963198,0.939888,3.637,1.145
+pp2_custom_cnn,PP2: Custom 4-Block CNN,0.992593,269,270,0.996296,0.979323,0.999346,0.996296,15.285,1.388
+pp3_glcm_sobel_logreg,PP3: GLCM + Sobel + LogReg,0.992589,267,270,0.988889,0.967847,0.996214,0.988888,7.914,0.0063

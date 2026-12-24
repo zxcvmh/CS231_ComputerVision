@@ -1,4 +1,4 @@
-"""Streamlit demo: classify one steel-surface image (NEU-CLS, 6 classes) with 3 methods side by side."""
+"""Ứng dụng Web Demo Streamlit phân loại 1 ảnh khuyết tật bề mặt thép (NEU-CLS) song song theo 3 phương pháp."""
 
 import sys
 import time
@@ -13,41 +13,32 @@ from sklearn.calibration import CalibratedClassifierCV
 from sklearn.metrics.pairwise import chi2_kernel, linear_kernel, rbf_kernel
 from sklearn.svm import SVC
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-NEUCLS_ROOT = REPO_ROOT / "neucls"
-RESULTS = NEUCLS_ROOT / "results"
-KAGGLE_DIR = NEUCLS_ROOT / "kaggle_dataset"
-DATA_DIR = (
-    KAGGLE_DIR / "NEU-CLS"
-    if (KAGGLE_DIR / "NEU-CLS").exists()
-    else REPO_ROOT / "data" / "neu-cls" / "NEU-CLS"
-)
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-if str(KAGGLE_DIR) not in sys.path:
-    sys.path.insert(0, str(KAGGLE_DIR))
+from src.protocol_utils import _NEIGHBOR_OFFSETS, CLASS_CODES, CLASS_NAMES, extract_spatial_lbp
 
-from shared_protocol_utils import (
-    _NEIGHBOR_OFFSETS,
-    CLASS_CODES,
-    CLASS_NAMES,
-    extract_spatial_lbp,
-)
+RESULTS_DIR = REPO_ROOT / "results"
+SPLITS_PATH = REPO_ROOT / "data" / "splits.csv"
+DATA_DIR = REPO_ROOT / "data" / "NEU-CLS"
 
 
 def _apply_colormap(norm_2d: np.ndarray, cmap_name: str) -> np.ndarray:
+    """Ánh xạ ma trận chuẩn hóa [0, 1] sang ảnh RGB uint8 theo bảng màu matplotlib."""
     rgba = matplotlib.colormaps[cmap_name](np.clip(norm_2d, 0.0, 1.0))
     return (rgba[..., :3] * 255.0).astype(np.uint8)
 
 
 def _compute_lbp_code_u8(img_u8: np.ndarray) -> np.ndarray:
-    """Raw 8-bit LBP code (0..255) for grayscale display; uniform bin IDs are unordered labels."""
+    """Tính mã LBP 8-bit gốc (0..255) phục vụ hiển thị trực quan bản đồ kết cấu."""
     padded = np.pad(img_u8, pad_width=1, mode="edge")
     h, w = img_u8.shape
     center = padded[1 : 1 + h, 1 : 1 + w]
     code = np.zeros((h, w), dtype=np.uint8)
     for bit_idx, (dy, dx) in enumerate(_NEIGHBOR_OFFSETS):
         nbr = padded[1 + dy : 1 + dy + h, 1 + dx : 1 + dx + w]
-        code |= ((nbr >= center).astype(np.uint8) << bit_idx)
+        code |= (nbr >= center).astype(np.uint8) << bit_idx
     return code
 
 
@@ -56,6 +47,7 @@ def _draw_grid_overlay(
     grid: tuple[int, int],
     color: tuple[int, int, int] = (30, 144, 255),
 ) -> np.ndarray:
+    """Vẽ đường chia lưới không gian lên ảnh RGB minh họa vùng trích đặc trưng LBP."""
     out = rgb.copy()
     gh, gw = grid
     h, w = out.shape[:2]
@@ -69,12 +61,12 @@ def _draw_grid_overlay(
 
 
 def preprocess_image(source):
-    """Convert an uploaded file or image path to 200x200 uint8 grayscale per PROTOCOL.md."""
+    """Đọc ảnh đầu vào và chuẩn hóa về ảnh xám uint8 kích thước 200x200 theo quy ước nhóm."""
     try:
         img = Image.open(source)
         img.load()
     except (UnidentifiedImageError, OSError) as exc:
-        raise ValueError(f"Không thể đọc file ảnh hợp lệ: {exc}") from exc
+        raise ValueError(f"Không thể đọc tệp ảnh hợp lệ: {exc}") from exc
 
     orig_size = img.size
     orig_mode = img.mode
@@ -91,10 +83,10 @@ def preprocess_image(source):
 
 @st.cache_data
 def load_test_samples() -> dict[str, list[str]]:
-    splits_path = KAGGLE_DIR / "splits.csv"
-    if not splits_path.exists() or not DATA_DIR.exists():
+    """Tải danh sách ảnh thuộc tập Test theo từng lớp từ data/splits.csv."""
+    if not SPLITS_PATH.exists() or not DATA_DIR.exists():
         return {}
-    df = pd.read_csv(splits_path)
+    df = pd.read_csv(SPLITS_PATH)
     test_df = df[df["split"] == "test"]
     samples: dict[str, list[str]] = {}
     for code in CLASS_CODES:
@@ -109,7 +101,7 @@ def load_test_samples() -> dict[str, list[str]]:
 
 
 def compute_sobel_features(img_u8: np.ndarray, n_bins: int = 9) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """Pure NumPy 3x3 Sobel matching cv2.Sobel(BORDER_REFLECT_101) -> (mag, hist, 12d vec)."""
+    """Tính đạo hàm Sobel 3x3 thuần NumPy (khớp OpenCV BORDER_REFLECT_101) và vector 12 chiều."""
     p = np.pad(img_u8.astype(np.float32), 1, mode="reflect")
     gx = (
         -p[:-2, :-2] + p[:-2, 2:]
@@ -121,6 +113,7 @@ def compute_sobel_features(img_u8: np.ndarray, n_bins: int = 9) -> tuple[np.ndar
         + p[2:, :-2] + 2.0 * p[2:, 1:-1] + p[2:, 2:]
     )
     mag = np.hypot(gx, gy)
+    # Gấp hướng biên về [0, 180) độ vì biên sáng-tối và tối-sáng cùng phương.
     ang = np.degrees(np.arctan2(gy, gx)) % 180.0
     hist, _ = np.histogram(ang, bins=n_bins, range=(0.0, 180.0), weights=mag)
     hist = (hist / (hist.sum() + 1e-8)).astype(np.float32)
@@ -134,7 +127,7 @@ def compute_glcm_summary(
     distances: tuple[int, ...] = (1, 2, 4, 8),
     angles_rad: tuple[float, ...] = (0.0, np.pi / 4, np.pi / 2, 3 * np.pi / 4),
 ) -> tuple[np.ndarray, dict[str, float]]:
-    """Pure-NumPy symmetric normalized GLCM matching skimage.feature.graycomatrix -> (48d vec, preview means)."""
+    """Tính ma trận GLCM đối xứng thuần NumPy (khớp skimage) trả về vector 48 chiều và giá trị trung bình."""
     q = np.clip((img_u8.astype(np.float32) / 256.0 * levels).astype(np.int32), 0, levels - 1)
     i_grid, j_grid = np.indices((levels, levels), dtype=np.float64)
     diff = i_grid - j_grid
@@ -150,6 +143,7 @@ def compute_glcm_summary(
     for d in distances:
         row_vals: dict[str, list[float]] = {k: [] for k in prop_names}
         for ang in angles_rad:
+            # Làm tròn độ lệch theo công thức sin/cos để khớp chính xác với skimage.graycomatrix.
             dy = int(round(np.sin(ang) * d))
             dx = int(round(np.cos(ang) * d))
             r0, r1 = max(0, -dy), min(h, h - dy)
@@ -205,6 +199,7 @@ def _build_glcm_sobel_viz(
     orient_hist: np.ndarray | None = None,
     glcm_stats: dict[str, float] | None = None,
 ) -> dict:
+    """Tạo ảnh bản đồ biên Sobel, biểu đồ hướng cạnh và chỉ số GLCM để hiển thị trên giao diện."""
     if mag is None or orient_hist is None:
         mag, orient_hist, _ = compute_sobel_features(img, n_bins=sobel_bins)
     if glcm_stats is None:
@@ -212,10 +207,7 @@ def _build_glcm_sobel_viz(
     mag_norm = mag / (np.percentile(mag, 99.5) + 1e-8)
     sobel_rgb = _apply_colormap(mag_norm, "inferno")
     bin_step = 180 // sobel_bins
-    orient_series = pd.Series(
-        orient_hist,
-        index=[f"{i * bin_step:03d}°" for i in range(sobel_bins)],
-    )
+    orient_series = pd.Series(orient_hist, index=[f"{i * bin_step:03d}°" for i in range(sobel_bins)])
     return {
         "viz_items": [{"image": sobel_rgb, "caption": "Bản đồ biên độ cạnh Sobel |∇I|"}],
         "extra_chart": orient_series,
@@ -225,17 +217,14 @@ def _build_glcm_sobel_viz(
 
 
 def _check_and_load_torch_ckpt(subdir: str, fname: str):
-    """Check checkpoint existence before importing torch so status messages reflect the real cause."""
-    ckpt_path = RESULTS / subdir / fname
+    """Kiểm tra tồn tại checkpoint trước khi import torch để báo lỗi rõ ràng nếu thiếu môi trường."""
+    ckpt_path = RESULTS_DIR / subdir / fname
     if not ckpt_path.exists():
-        return None, f"Chưa có file trọng số (`neucls/results/{subdir}/{fname}`)."
+        return None, f"Chưa có tệp trọng số (`results/{subdir}/{fname}`)."
     try:
         import torch
     except ImportError as exc:
-        return (
-            None,
-            f"Chưa cài đặt thư viện `{exc.name}` trong môi trường hiện tại (cài `torch` để chạy mô hình này).",
-        )
+        return None, f"Chưa cài đặt thư viện `{exc.name}` để chạy mô hình học sâu."
 
     try:
         ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=True)
@@ -246,6 +235,7 @@ def _check_and_load_torch_ckpt(subdir: str, fname: str):
 
 
 def _svm_gram(xq: np.ndarray, xref: np.ndarray, kernel: str, gamma: float) -> np.ndarray:
+    """Tính ma trận kernel giữa mẫu truy vấn và tập huấn luyện cho SVM."""
     if kernel == "chi2":
         return chi2_kernel(xq, xref, gamma=gamma)
     if kernel == "rbf":
@@ -254,9 +244,10 @@ def _svm_gram(xq: np.ndarray, xref: np.ndarray, kernel: str, gamma: float) -> np
 
 
 def load_lbp_svm():
-    npz_path = RESULTS / "pp5_lbp_svm" / "lbp_svm_model.npz"
+    """Nạp mô hình PP1 (LBP + SVM) từ file .npz và hiệu chỉnh xác suất."""
+    npz_path = RESULTS_DIR / "pp1_lbp_svm" / "lbp_svm_model.npz"
     if not npz_path.exists():
-        return None, "Chưa có file trọng số (`neucls/results/pp5_lbp_svm/lbp_svm_model.npz`)."
+        return None, "Chưa có tệp trọng số (`results/pp1_lbp_svm/lbp_svm_model.npz`)."
     try:
         d = np.load(npz_path, allow_pickle=False)
         x_train = d["X_train"].astype(np.float64)
@@ -277,20 +268,13 @@ def load_lbp_svm():
             if kernel != "linear"
             else f"g={g}x{g}, kernel=linear, C={c_val:g}"
         )
-        return {
-            "X": x_train,
-            "g": g,
-            "kernel": kernel,
-            "gamma": gamma,
-            "clf": clf,
-            "cal": cal,
-            "meta": meta,
-        }, None
+        return {"X": x_train, "g": g, "kernel": kernel, "gamma": gamma, "clf": clf, "cal": cal, "meta": meta}, None
     except Exception as exc:
-        return None, f"Lỗi khi nạp checkpoint `{npz_path.name}`: {type(exc).__name__}: {exc}"
+        return None, f"Lỗi khi nạp `{npz_path.name}`: {type(exc).__name__}: {exc}"
 
 
 def predict_lbp_svm(m, img: np.ndarray, with_viz: bool = True) -> dict:
+    """Suy luận một ảnh bằng PP1 và tạo bản đồ mã LBP kèm lưới không gian."""
     t0 = time.perf_counter()
     q = extract_spatial_lbp(img, (m["g"], m["g"])).astype(np.float64)[None]
     k_mat = _svm_gram(q, m["X"], m["kernel"], m["gamma"])
@@ -302,24 +286,16 @@ def predict_lbp_svm(m, img: np.ndarray, with_viz: bool = True) -> dict:
     if with_viz:
         code_u8 = _compute_lbp_code_u8(img)
         code_rgb = np.stack([code_u8, code_u8, code_u8], axis=-1)
-        viz_rgb = _draw_grid_overlay(code_rgb, (m["g"], m["g"]))
-        viz_items.append(
-            {
-                "image": viz_rgb,
-                "caption": f"Ảnh mã LBP₈,₁ (8-bit) + lưới {m['g']}x{m['g']}",
-            }
-        )
+        viz_items.append({
+            "image": _draw_grid_overlay(code_rgb, (m["g"], m["g"])),
+            "caption": f"Ảnh mã LBP₈,₁ (8-bit) + lưới {m['g']}x{m['g']}",
+        })
 
-    return {
-        "label_id": pred_id,
-        "probs": probs,
-        "ms": ms,
-        "meta": m["meta"],
-        "viz_items": viz_items,
-    }
+    return {"label_id": pred_id, "probs": probs, "ms": ms, "meta": m["meta"], "viz_items": viz_items}
 
 
 def load_cnn():
+    """Nạp kiến trúc và trọng số PP2 (Custom 4-Block CNN) từ file .pth."""
     loaded, err = _check_and_load_torch_ckpt("pp2_custom_cnn", "custom_cnn_best.pth")
     if err is not None:
         return None, err
@@ -328,8 +304,9 @@ def load_cnn():
     ck = loaded["ckpt"]
     nn = torch.nn
 
+    # Đặt tên module con khớp với state_dict trong notebooks/pp2_custom_cnn.ipynb.
     class Custom4BlockCNN(nn.Module):
-        """Matches neucls/notebooks/cnn_4block_neu_cls.ipynb submodule names for state_dict compatibility."""
+        """Mạng CNN 4 khối tích chập cho ảnh xám 200x200."""
 
         def __init__(self, num_classes: int = 6, in_channels: int = 1, use_bn: bool = True, dropout: float = 0.4):
             super().__init__()
@@ -375,6 +352,7 @@ def load_cnn():
 
 
 def predict_cnn(m, img: np.ndarray, with_viz: bool = True) -> dict:
+    """Suy luận một ảnh bằng PP2 và tính bản đồ đặc trưng Block 1 cùng Grad-CAM (Block 4)."""
     t = m["torch"]
     x = (t.from_numpy(img.astype(np.float32))[None, None] / 255.0 - m["mean"]) / m["std"]
     t0 = time.perf_counter()
@@ -388,12 +366,7 @@ def predict_cnn(m, img: np.ndarray, with_viz: bool = True) -> dict:
         with t.no_grad():
             fmap = m["net"].block1(x)[0].mean(dim=0).numpy()
         fmap_norm = (fmap - fmap.min()) / (fmap.max() - fmap.min() + 1e-8)
-        viz_items.append(
-            {
-                "image": _apply_colormap(fmap_norm, "viridis"),
-                "caption": "Block 1 Feature Map (TB 16 kênh)",
-            }
-        )
+        viz_items.append({"image": _apply_colormap(fmap_norm, "viridis"), "caption": "Block 1 Feature Map (TB 16 kênh)"})
 
         acts, grads = [], []
         h_fwd = m["net"].block4.register_forward_hook(lambda _mod, _inp, out: acts.append(out.detach()))
@@ -410,10 +383,7 @@ def predict_cnn(m, img: np.ndarray, with_viz: bool = True) -> dict:
         cam = t.relu((weights * acts[0]).sum(dim=1)).squeeze().numpy()
         cam = (cam - cam.min()) / (cam.max() - cam.min() + 1e-8)
         cam_200 = (
-            np.asarray(
-                Image.fromarray((cam * 255).astype(np.uint8)).resize((200, 200), Image.Resampling.BILINEAR),
-                dtype=np.float32,
-            )
+            np.asarray(Image.fromarray((cam * 255).astype(np.uint8)).resize((200, 200), Image.Resampling.BILINEAR), dtype=np.float32)
             / 255.0
         )
         heat_rgb = _apply_colormap(cam_200, "jet").astype(np.float32)
@@ -421,25 +391,20 @@ def predict_cnn(m, img: np.ndarray, with_viz: bool = True) -> dict:
         gradcam_rgb = np.clip(0.58 * base_rgb + 0.42 * heat_rgb, 0, 255).astype(np.uint8)
         viz_items.append({"image": gradcam_rgb, "caption": "Grad-CAM (Block 4)"})
 
-    return {
-        "label_id": pred_id,
-        "probs": probs,
-        "ms": ms,
-        "meta": "Grayscale 200x200, 360.678 params",
-        "viz_items": viz_items,
-    }
+    return {"label_id": pred_id, "probs": probs, "ms": ms, "meta": "Grayscale 200x200, 360.678 params", "viz_items": viz_items}
 
 
 def load_glcm_sobel_logreg():
-    npz_path = RESULTS / "pp3_glcm_sobel_logreg" / "glcm_sobel_logreg_model.npz"
+    """Nạp bộ chuẩn hóa Z-score và trọng số tuyến tính PP3 từ file .npz an toàn."""
+    npz_path = RESULTS_DIR / "pp3_glcm_sobel_logreg" / "glcm_sobel_logreg_model.npz"
     if not npz_path.exists():
-        return None, "Chưa có file trọng số (`neucls/results/pp3_glcm_sobel_logreg/glcm_sobel_logreg_model.npz`)."
+        return None, "Chưa có tệp trọng số (`results/pp3_glcm_sobel_logreg/glcm_sobel_logreg_model.npz`)."
 
     try:
         with np.load(npz_path, allow_pickle=False) as d:
             feat_mode = str(d["feat_mode"][0])
             if feat_mode != "glcm_sobel":
-                raise ValueError(f"Unsupported feat_mode '{feat_mode}'; expected 'glcm_sobel'.")
+                raise ValueError(f"Chế độ đặc trưng không hỗ trợ: {feat_mode}")
             glcm_levels = int(d["glcm_levels"][0])
             glcm_distances = tuple(int(v) for v in d["glcm_distances"])
             sobel_bins = int(d["sobel_bins"][0])
@@ -461,16 +426,13 @@ def load_glcm_sobel_logreg():
             "meta": f"{n_dims}d features, C={c_val:g}, {n_params} params",
         }, None
     except Exception as exc:
-        return None, f"Lỗi khi nạp checkpoint `{npz_path.name}`: {type(exc).__name__}: {exc}"
+        return None, f"Lỗi khi nạp `{npz_path.name}`: {type(exc).__name__}: {exc}"
 
 
 def predict_glcm_sobel_logreg(m, img: np.ndarray, with_viz: bool = True) -> dict:
+    """Suy luận một ảnh bằng PP3 (GLCM 48d + Sobel 12d + Softmax) và tạo dữ liệu trực quan."""
     t0 = time.perf_counter()
-    glcm_48, glcm_stats = compute_glcm_summary(
-        img,
-        levels=m["glcm_levels"],
-        distances=m["glcm_distances"],
-    )
+    glcm_48, glcm_stats = compute_glcm_summary(img, levels=m["glcm_levels"], distances=m["glcm_distances"])
     mag, orient_hist, sobel_12 = compute_sobel_features(img, n_bins=m["sobel_bins"])
     feat = np.concatenate([glcm_48, sobel_12]).astype(np.float64)
     feat_scaled = (feat - m["scaler_mean"]) / m["scaler_scale"]
@@ -480,58 +442,46 @@ def predict_glcm_sobel_logreg(m, img: np.ndarray, with_viz: bool = True) -> dict
     pred_id = int(np.argmax(probs))
     ms = (time.perf_counter() - t0) * 1000.0
 
-    result = {
-        "label_id": pred_id,
-        "probs": probs,
-        "ms": ms,
-        "meta": m["meta"],
-        "viz_items": [],
-    }
+    result = {"label_id": pred_id, "probs": probs, "ms": ms, "meta": m["meta"], "viz_items": []}
     if with_viz:
-        result.update(
-            _build_glcm_sobel_viz(
-                img,
-                sobel_bins=m["sobel_bins"],
-                mag=mag,
-                orient_hist=orient_hist,
-                glcm_stats=glcm_stats,
-            )
-        )
+        result.update(_build_glcm_sobel_viz(img, sobel_bins=m["sobel_bins"], mag=mag, orient_hist=orient_hist, glcm_stats=glcm_stats))
     return result
 
 
 METHODS = [
-    ("LBP + SVM", "pp5_lbp_svm", load_lbp_svm, predict_lbp_svm),
+    ("LBP + SVM", "pp1_lbp_svm", load_lbp_svm, predict_lbp_svm),
     ("Custom 4-Block CNN", "pp2_custom_cnn", load_cnn, predict_cnn),
     ("GLCM + Sobel + LogReg", "pp3_glcm_sobel_logreg", load_glcm_sobel_logreg, predict_glcm_sobel_logreg),
 ]
 
 HOW = {
-    "LBP + SVM (TV1)": (
+    "PP1 — LBP + SVM": (
         "1) Tính mã LBP₈,₁ (P=8, R=1) và ánh xạ về 59 uniform bins.  \n"
-        "2) Chia ảnh 200x200 thành lưới 2x2 ô (4 × 59 = 236 chiều), chuẩn hóa L1 trên từng ô.  \n"
-        "3) Phân loại đa lớp bằng SVM nhân RBF (C=10, γ≈23.52) nạp trực tiếp từ `lbp_svm_model.npz`."
+        "2) Chia ảnh 200x200 thành lưới 2x2 ô (236 chiều), chuẩn hóa L1 trên từng ô.  \n"
+        "3) Phân loại đa lớp bằng SVM nhân RBF (C=10, γ≈23.52) nạp từ `results/pp1_lbp_svm/lbp_svm_model.npz`."
     ),
-    "Custom 4-Block CNN (TV2)": (
-        "1) Ảnh xám 1×200×200, chuẩn hóa z-score theo mean/std của tập Train (μ=0.5027, σ=0.2135).  \n"
-        "2) 4 khối tích chập (1→16→32→64→128) gồm Conv3x3 + BatchNorm + ReLU + MaxPool2d (360.678 tham số).  \n"
-        "3) AdaptiveAvgPool(4×4) → Dropout(0.4) → FC 2048→128→6 → Softmax, giải thích bằng Block 1 Feature Map & Grad-CAM."
+    "PP2 — Custom 4-Block CNN": (
+        "1) Ảnh xám 1×200×200 chuẩn hóa z-score theo mean/std tập Train (μ=0.5027, σ=0.2135).  \n"
+        "2) 4 khối tích chập (1→16→32→64→128) gồm Conv3×3 + BatchNorm + ReLU + MaxPool2d (360.678 tham số).  \n"
+        "3) AdaptiveAvgPool(4×4) → Dropout(0.4) → FC 2048→128→6 → Softmax, trực quan bằng Feature Map & Grad-CAM."
     ),
-    "GLCM + Sobel + Logistic Regression (TV3)": (
-        "1) Nhánh GLCM: lượng tử hóa 32 mức xám, quét 4 khoảng cách d∈{1,2,4,8} × 4 góc, rút mean & range của 6 đặc trưng Haralick (48 chiều).  \n"
+    "PP3 — GLCM + Sobel + Logistic Regression": (
+        "1) Nhánh GLCM: lượng tử hóa 32 mức xám, quét 4 khoảng cách d∈{1,2,4,8} × 4 góc, rút mean & range của 6 chỉ số Haralick (48 chiều).  \n"
         "2) Nhánh Sobel 3×3: tính biên độ |∇I|, histogram hướng 9 bin (0°–180°) và 3 thống kê biên độ (12 chiều).  \n"
-        "3) Ghép 60 chiều, chuẩn hóa Z-score và phân loại bằng Softmax Logistic Regression (C=10, 366 tham số) nạp từ `glcm_sobel_logreg_model.npz`."
+        "3) Ghép 60 chiều, chuẩn hóa Z-score và phân loại bằng Softmax Logistic Regression (C=10, 366 tham số)."
     ),
 }
 
 
 @st.cache_resource
 def get_model(key: str):
+    """Lưu bộ nhớ đệm mô hình đã nạp theo khóa phương pháp."""
     loader = next(m[2] for m in METHODS if m[1] == key)
     return loader()
 
 
 def _render_visuals(viz_items: list[dict], extra_chart=None, extra_chart_caption: str = "", extra_stats=None):
+    """Hiển thị ảnh bản đồ đặc trưng, biểu đồ hướng cạnh và chỉ số tóm tắt dưới kết quả dự đoán."""
     if len(viz_items) == 1:
         st.image(viz_items[0]["image"], caption=viz_items[0]["caption"], width=220)
     elif len(viz_items) >= 2:
@@ -549,10 +499,11 @@ def _render_visuals(viz_items: list[dict], extra_chart=None, extra_chart_caption
 
 
 def main():
+    """Khởi chạy giao diện demo Streamlit so sánh song song 3 phương pháp."""
     st.set_page_config(page_title="NEU-CLS Demo", layout="wide")
     st.title("Phân loại khuyết tật bề mặt thép (NEU-CLS)")
     st.caption(
-        "Demo phân loại 1 ảnh bề mặt thép vào 6 lớp khuyết tật (không có lớp không khuyết tật): "
+        "Demo phân loại 1 ảnh bề mặt thép vào 6 lớp khuyết tật: "
         + ", ".join(f"{c} ({CLASS_NAMES[c]})" for c in CLASS_CODES)
     )
 
@@ -560,39 +511,25 @@ def main():
     ctrl_col1, ctrl_col2 = st.columns([3, 2])
     with ctrl_col1:
         if test_samples:
-            input_mode = st.radio(
-                "Nguồn ảnh đầu vào",
-                ["Tải ảnh lên", "Chọn ảnh mẫu (tập Test)"],
-                horizontal=True,
-            )
+            input_mode = st.radio("Nguồn ảnh đầu vào", ["Tải ảnh lên", "Chọn ảnh mẫu (tập Test)"], horizontal=True)
         else:
             input_mode = "Tải ảnh lên"
     with ctrl_col2:
         show_viz = st.checkbox("Hiển thị trực quan hóa đặc trưng", value=True)
 
-    img_source = None
-    source_name = ""
-    true_code = None
-
+    img_source, source_name, true_code = None, "", None
     if input_mode == "Tải ảnh lên":
         uploaded = st.file_uploader("Tải lên ảnh bề mặt thép", type=["png", "jpg", "jpeg", "bmp"])
         if uploaded is not None:
-            img_source = uploaded
-            source_name = uploaded.name
+            img_source, source_name = uploaded, uploaded.name
     else:
         sel_col1, sel_col2 = st.columns(2)
         available_codes = [c for c in CLASS_CODES if c in test_samples]
         with sel_col1:
-            selected_code = st.selectbox(
-                "Lớp khuyết tật (tập Test)",
-                available_codes,
-                format_func=lambda c: f"{c} — {CLASS_NAMES[c]}",
-            )
+            selected_code = st.selectbox("Lớp khuyết tật (tập Test)", available_codes, format_func=lambda c: f"{c} — {CLASS_NAMES[c]}")
         with sel_col2:
             selected_file = st.selectbox("Ảnh mẫu", test_samples[selected_code])
-        img_source = DATA_DIR / selected_file
-        source_name = selected_file
-        true_code = selected_code
+        img_source, source_name, true_code = DATA_DIR / selected_file, selected_file, selected_code
 
     if img_source is None:
         st.info("Hãy tải ảnh lên hoặc chọn một ảnh mẫu từ tập Test để bắt đầu dự đoán.")
@@ -606,22 +543,19 @@ def main():
 
     if info["resized"]:
         w, h = info["orig_size"]
-        st.warning(
-            f"Ảnh gốc có kích thước {w}x{h} ({info['orig_mode']}): "
-            "đã chuyển sang grayscale và resize về 200x200 (bilinear)."
-        )
+        st.warning(f"Ảnh gốc kích thước {w}x{h} ({info['orig_mode']}): đã chuyển grayscale và resize về 200x200.")
 
     st.divider()
     prev_col, meta_col = st.columns([1, 3])
     with prev_col:
         st.image(img, caption="Ảnh đầu vào (Grayscale 200x200)", width=220)
     with meta_col:
-        st.markdown(f"**Tệp ảnh:** `{source_name}`")
         w, h = info["orig_size"]
+        st.markdown(f"**Tệp ảnh:** `{source_name}`")
         st.markdown(f"**Kích thước gốc:** `{w}x{h}` (`{info['orig_mode']}`) -> chuẩn hóa `200x200` grayscale")
         st.markdown(f"**Độ sáng (0..255):** trung bình `{img.mean():.1f}`, độ lệch chuẩn `{img.std():.1f}`")
         if true_code is not None:
-            st.markdown(f"**Nhãn thực tế (Ground Truth):** `{true_code}` — {CLASS_NAMES[true_code]}")
+            st.markdown(f"**Nhãn thực tế:** `{true_code}` — {CLASS_NAMES[true_code]}")
 
     st.divider()
     for col, (name, key, _, predict_fn) in zip(st.columns(len(METHODS)), METHODS):
@@ -632,7 +566,6 @@ def main():
                 st.info(err)
                 if key == "pp3_glcm_sobel_logreg" and show_viz:
                     preview = _build_glcm_sobel_viz(img)
-                    st.caption("Xem trước đặc trưng GLCM + Sobel trên ảnh đầu vào (đặt file trọng số TV3 để dự đoán lớp):")
                     _render_visuals(
                         preview["viz_items"],
                         extra_chart=preview["extra_chart"],
@@ -643,26 +576,18 @@ def main():
 
             res = predict_fn(model, img, with_viz=show_viz)
             pred_code = CLASS_CODES[res["label_id"]]
-            conf_str = (
-                f" ({res['probs'][res['label_id']] * 100:.1f}%)"
-                if res["probs"] is not None
-                else ""
-            )
+            conf_str = f" ({res['probs'][res['label_id']] * 100:.1f}%)" if res["probs"] is not None else ""
 
             if true_code is not None:
                 if pred_code == true_code:
                     st.success(f"**{pred_code}** — {CLASS_NAMES[pred_code]}{conf_str}  \n✓ Đúng nhãn")
                 else:
-                    st.error(
-                        f"**{pred_code}** — {CLASS_NAMES[pred_code]}{conf_str}  \n"
-                        f"✗ Sai nhãn (đáp án: {true_code})"
-                    )
+                    st.error(f"**{pred_code}** — {CLASS_NAMES[pred_code]}{conf_str}  \n✗ Sai nhãn (đáp án: {true_code})")
             else:
                 st.success(f"**{pred_code}** — {CLASS_NAMES[pred_code]}{conf_str}")
 
             if res["probs"] is not None:
                 st.bar_chart(pd.Series(res["probs"], index=CLASS_CODES), height=180)
-
             st.caption(f"Thời gian suy luận: {res['ms']:.1f} ms ({res['meta']})")
 
             if show_viz:
