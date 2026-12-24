@@ -1,9 +1,8 @@
 streamlit
 numpy
-scipy
 pillow
 pandas
 matplotlib
-scikit-learn   # needed by LBP + SVM, GLCM + Sobel + LogReg, and src/protocol_utils.py
-# Optional, only for the Custom 4-Block CNN column (without it the app shows a clear status message):
+scikit-learn   # needed by LBP + SVM and src/protocol_utils.py
+# Optional, only for the Custom 4-Block CNN column (CPU wheel: pip install --index-url https://download.pytorch.org/whl/cpu torch):
 # torch
