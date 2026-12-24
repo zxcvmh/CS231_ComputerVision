@@ -12,21 +12,26 @@ import streamlit as st
 from PIL import Image, UnidentifiedImageError
 from scipy.ndimage import sobel
 from sklearn.calibration import CalibratedClassifierCV
+from sklearn.metrics.pairwise import chi2_kernel, linear_kernel, rbf_kernel
 from sklearn.svm import SVC
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 NEUCLS_ROOT = REPO_ROOT / "neucls"
 RESULTS = NEUCLS_ROOT / "results"
 KAGGLE_DIR = NEUCLS_ROOT / "kaggle_dataset"
-DATA_DIR = REPO_ROOT / "data" / "neu-cls" / "NEU-CLS"
+DATA_DIR = (
+    KAGGLE_DIR / "NEU-CLS"
+    if (KAGGLE_DIR / "NEU-CLS").exists()
+    else REPO_ROOT / "data" / "neu-cls" / "NEU-CLS"
+)
 
 if str(KAGGLE_DIR) not in sys.path:
     sys.path.insert(0, str(KAGGLE_DIR))
 
 from shared_protocol_utils import (
+    _NEIGHBOR_OFFSETS,
     CLASS_CODES,
     CLASS_NAMES,
-    compute_uniform_lbp_map,
     extract_spatial_lbp,
 )
 
@@ -36,16 +41,32 @@ def _apply_colormap(norm_2d: np.ndarray, cmap_name: str) -> np.ndarray:
     return (rgba[..., :3] * 255.0).astype(np.uint8)
 
 
-def _draw_grid_overlay(rgb: np.ndarray, grid: tuple[int, int]) -> np.ndarray:
+def _compute_lbp_code_u8(img_u8: np.ndarray) -> np.ndarray:
+    """Raw 8-bit LBP code (0..255) for grayscale display; uniform bin IDs are unordered labels."""
+    padded = np.pad(img_u8, pad_width=1, mode="edge")
+    h, w = img_u8.shape
+    center = padded[1 : 1 + h, 1 : 1 + w]
+    code = np.zeros((h, w), dtype=np.uint8)
+    for bit_idx, (dy, dx) in enumerate(_NEIGHBOR_OFFSETS):
+        nbr = padded[1 + dy : 1 + dy + h, 1 + dx : 1 + dx + w]
+        code |= ((nbr >= center).astype(np.uint8) << bit_idx)
+    return code
+
+
+def _draw_grid_overlay(
+    rgb: np.ndarray,
+    grid: tuple[int, int],
+    color: tuple[int, int, int] = (30, 144, 255),
+) -> np.ndarray:
     out = rgb.copy()
     gh, gw = grid
     h, w = out.shape[:2]
     for r in range(1, gh):
         y = (r * h) // gh
-        out[max(0, y - 1) : min(h, y + 1), :] = 240
+        out[max(0, y - 1) : min(h, y + 1), :] = color
     for c in range(1, gw):
         x = (c * w) // gw
-        out[:, max(0, x - 1) : min(w, x + 1)] = 240
+        out[:, max(0, x - 1) : min(w, x + 1)] = color
     return out
 
 
@@ -211,97 +232,70 @@ def _find_first_existing(subdir: str, names: tuple[str, ...]) -> Path | None:
     return None
 
 
-def load_lbp_svm():
-    ckpt_path = _find_first_existing("pp5_lbp_svm", ("lbp_svm_model.joblib", "lbp_svm_model.pkl"))
-    if ckpt_path is not None:
-        try:
-            bundle = joblib.load(ckpt_path)
-            if isinstance(bundle, dict):
-                clf = bundle.get("model") or bundle.get("clf")
-                if clf is None:
-                    raise ValueError("Bundle thiếu khóa 'model' hoặc 'clf'.")
-                if "grid" in bundle:
-                    grid = tuple(bundle["grid"])
-                else:
-                    g = int(bundle.get("g", 2))
-                    grid = (g, g)
-                use_sqrt = bool(bundle.get("use_sqrt", True))
-                scaler = bundle.get("scaler")
-                meta = str(bundle.get("meta", f"g={grid[0]}x{grid[1]}, RBF-Hellinger"))
-            else:
-                clf = bundle
-                grid = (2, 2)
-                use_sqrt = True
-                scaler = None
-                meta = "g=2x2, RBF-Hellinger"
-            return {
-                "clf": clf,
-                "grid": grid,
-                "use_sqrt": use_sqrt,
-                "scaler": scaler,
-                "is_fallback": False,
-                "meta": meta,
-            }, None
-        except Exception as exc:
-            return None, f"Lỗi khi nạp checkpoint `{ckpt_path.name}`: {type(exc).__name__}: {exc}"
+def _svm_gram(xq: np.ndarray, xref: np.ndarray, kernel: str, gamma: float) -> np.ndarray:
+    if kernel == "chi2":
+        return chi2_kernel(xq, xref, gamma=gamma)
+    if kernel == "rbf":
+        return rbf_kernel(xq, xref, gamma=gamma)
+    return linear_kernel(xq, xref)
 
-    # Fast local fallback: pool existing 4x4 LBP histograms to exact 2x2 and fit RBF-Hellinger SVM (~1s)
-    npz_path = RESULTS / "pp1_lbp_knn" / "lbp_knn_model.npz"
+
+def load_lbp_svm():
+    npz_path = RESULTS / "pp5_lbp_svm" / "lbp_svm_model.npz"
     if not npz_path.exists():
-        return None, "Chưa có file trọng số (`neucls/results/pp5_lbp_svm/lbp_svm_model.joblib`)."
+        return None, "Chưa có file trọng số (`neucls/results/pp5_lbp_svm/lbp_svm_model.npz`)."
     try:
         d = np.load(npz_path, allow_pickle=False)
-        x_4x4 = d["X_train"].astype(np.float64).reshape(-1, 4, 4, 59)
-        x_2x2 = x_4x4.reshape(-1, 2, 2, 2, 2, 59).mean(axis=(2, 4)).reshape(-1, 236)
-        x_sqrt = np.sqrt(np.maximum(x_2x2, 0.0))
+        x_train = d["X_train"].astype(np.float64)
         y_train = d["y_train"].astype(int)
-        clf = CalibratedClassifierCV(
-            SVC(C=10.0, kernel="rbf", gamma=24.0, random_state=42),
+        g = int(d["g"][0])
+        kernel = str(d["kernel"][0])
+        c_val = float(d["C"][0])
+        gamma = float(d["gamma"][0])
+        k_tr = _svm_gram(x_train, x_train, kernel, gamma)
+        clf = SVC(C=c_val, kernel="precomputed", random_state=42).fit(k_tr, y_train)
+        cal = CalibratedClassifierCV(
+            SVC(C=c_val, kernel="precomputed", random_state=42),
             cv=5,
             ensemble=False,
-        ).fit(x_sqrt, y_train)
+        ).fit(k_tr, y_train)
+        meta = (
+            f"g={g}x{g}, kernel={kernel}, C={c_val:g}, γ={gamma:.2f}"
+            if kernel != "linear"
+            else f"g={g}x{g}, kernel=linear, C={c_val:g}"
+        )
         return {
+            "X": x_train,
+            "g": g,
+            "kernel": kernel,
+            "gamma": gamma,
             "clf": clf,
-            "grid": (2, 2),
-            "use_sqrt": True,
-            "scaler": None,
-            "is_fallback": True,
-            "meta": "g=2x2, RBF-Hellinger, C=10, γ=24",
+            "cal": cal,
+            "meta": meta,
         }, None
     except Exception as exc:
-        return None, f"Lỗi khi khởi tạo model LBP + SVM: {type(exc).__name__}: {exc}"
+        return None, f"Lỗi khi nạp checkpoint `{npz_path.name}`: {type(exc).__name__}: {exc}"
 
 
 def predict_lbp_svm(m, img: np.ndarray, with_viz: bool = True) -> dict:
     t0 = time.perf_counter()
-    feat = extract_spatial_lbp(img, grid=m["grid"]).astype(np.float64)
-    if m["use_sqrt"]:
-        feat = np.sqrt(np.maximum(feat, 0.0))
-    x = feat.reshape(1, -1)
-    if m["scaler"] is not None:
-        x = m["scaler"].transform(x)
-    pred_id = int(m["clf"].predict(x)[0])
-    probs = m["clf"].predict_proba(x)[0] if hasattr(m["clf"], "predict_proba") else None
+    q = extract_spatial_lbp(img, (m["g"], m["g"])).astype(np.float64)[None]
+    k_mat = _svm_gram(q, m["X"], m["kernel"], m["gamma"])
+    pred_id = int(m["clf"].predict(k_mat)[0])
+    probs = m["cal"].predict_proba(k_mat)[0]
     ms = (time.perf_counter() - t0) * 1000.0
 
     viz_items = []
     if with_viz:
-        lbp_map = compute_uniform_lbp_map(img)
-        lbp_rgb = _apply_colormap(lbp_map.astype(np.float32) / 58.0, "magma")
-        lbp_grid_rgb = _draw_grid_overlay(lbp_rgb, m["grid"])
+        code_u8 = _compute_lbp_code_u8(img)
+        code_rgb = np.stack([code_u8, code_u8, code_u8], axis=-1)
+        viz_rgb = _draw_grid_overlay(code_rgb, (m["g"], m["g"]))
         viz_items.append(
             {
-                "image": lbp_grid_rgb,
-                "caption": f"Bản đồ Uniform LBP + lưới {m['grid'][0]}x{m['grid'][1]} (59 bins/ô)",
+                "image": viz_rgb,
+                "caption": f"Ảnh mã LBP₈,₁ (8-bit) + lưới {m['g']}x{m['g']}",
             }
         )
-
-    fallback_note = (
-        "Đang dùng model fit tạm theo cấu hình slide (g=2, C=10, γ=24). "
-        "Đặt `lbp_svm_model.joblib` vào `neucls/results/pp5_lbp_svm/` để dùng checkpoint chính thức của TV1."
-        if m["is_fallback"]
-        else None
-    )
 
     return {
         "label_id": pred_id,
@@ -309,7 +303,6 @@ def predict_lbp_svm(m, img: np.ndarray, with_viz: bool = True) -> dict:
         "ms": ms,
         "meta": m["meta"],
         "viz_items": viz_items,
-        "fallback_note": fallback_note,
     }
 
 
@@ -503,8 +496,8 @@ METHODS = [
 HOW = {
     "LBP + SVM (TV1)": (
         "1) Tính mã LBP₈,₁ (P=8, R=1) và ánh xạ về 59 uniform bins.  \n"
-        "2) Chia ảnh 200x200 thành lưới 2x2 ô (4 × 59 = 236 chiều), chuẩn hóa L1 rồi lấy căn bậc 2 (biến đổi Hellinger).  \n"
-        "3) Phân loại đa lớp bằng SVM nhân RBF (One-vs-One, C=10, γ=24)."
+        "2) Chia ảnh 200x200 thành lưới 2x2 ô (4 × 59 = 236 chiều), chuẩn hóa L1 trên từng ô.  \n"
+        "3) Phân loại đa lớp bằng SVM nhân RBF (C=10, γ≈23.52) nạp trực tiếp từ `lbp_svm_model.npz`."
     ),
     "Custom 4-Block CNN (TV2)": (
         "1) Ảnh xám 1×200×200, chuẩn hóa z-score theo mean/std của tập Train (μ=0.5027, σ=0.2135).  \n"
@@ -658,8 +651,6 @@ def main():
                 st.bar_chart(pd.Series(res["probs"], index=CLASS_CODES), height=180)
 
             st.caption(f"Thời gian suy luận: {res['ms']:.1f} ms ({res['meta']})")
-            if res.get("fallback_note"):
-                st.caption(res["fallback_note"])
 
             if show_viz:
                 _render_visuals(
