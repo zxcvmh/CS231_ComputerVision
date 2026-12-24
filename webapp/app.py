@@ -1,9 +1,11 @@
 """Ứng dụng Web Demo Streamlit phân loại 1 ảnh khuyết tật bề mặt thép (NEU-CLS) song song theo 3 phương pháp."""
 
+import random
 import sys
 import time
 from pathlib import Path
 
+import altair as alt
 import matplotlib
 import numpy as np
 import pandas as pd
@@ -198,19 +200,19 @@ def _build_glcm_sobel_viz(
     mag: np.ndarray | None = None,
     orient_hist: np.ndarray | None = None,
     glcm_stats: dict[str, float] | None = None,
+    glcm_levels: int = 32,
+    glcm_distances: tuple[int, ...] = (1, 2, 4, 8),
 ) -> dict:
     """Tạo ảnh bản đồ biên Sobel, biểu đồ hướng cạnh và chỉ số GLCM để hiển thị trên giao diện."""
     if mag is None or orient_hist is None:
         mag, orient_hist, _ = compute_sobel_features(img, n_bins=sobel_bins)
     if glcm_stats is None:
-        _, glcm_stats = compute_glcm_summary(img)
+        _, glcm_stats = compute_glcm_summary(img, levels=glcm_levels, distances=glcm_distances)
     mag_norm = mag / (np.percentile(mag, 99.5) + 1e-8)
     sobel_rgb = _apply_colormap(mag_norm, "inferno")
-    bin_step = 180 // sobel_bins
-    orient_series = pd.Series(orient_hist, index=[f"{i * bin_step:03d}°" for i in range(sobel_bins)])
     return {
         "viz_items": [{"image": sobel_rgb, "caption": "Bản đồ biên độ cạnh Sobel |∇I|"}],
-        "extra_chart": orient_series,
+        "orient_hist": orient_hist,
         "extra_chart_caption": "Histogram năng lượng hướng cạnh Sobel (0°–180°)",
         "extra_stats": glcm_stats,
     }
@@ -291,7 +293,12 @@ def predict_lbp_svm(m, img: np.ndarray, with_viz: bool = True) -> dict:
             "caption": f"Ảnh mã LBP₈,₁ (8-bit) + lưới {m['g']}x{m['g']}",
         })
 
-    return {"label_id": pred_id, "probs": probs, "ms": ms, "meta": m["meta"], "viz_items": viz_items}
+    note = (
+        "Nhãn lấy theo biểu quyết OvO của SVM (khớp kết quả đánh giá); xác suất hiển thị được hiệu chỉnh riêng bằng Platt scaling."
+        if pred_id != int(np.argmax(probs))
+        else None
+    )
+    return {"label_id": pred_id, "probs": probs, "ms": ms, "meta": m["meta"], "viz_items": viz_items, "note": note}
 
 
 def load_cnn():
@@ -372,12 +379,14 @@ def predict_cnn(m, img: np.ndarray, with_viz: bool = True) -> dict:
         h_fwd = m["net"].block4.register_forward_hook(lambda _mod, _inp, out: acts.append(out.detach()))
         h_bwd = m["net"].block4.register_full_backward_hook(lambda _mod, _gi, go: grads.append(go[0].detach()))
         try:
-            logits = m["net"](x)
-            m["net"].zero_grad(set_to_none=True)
-            logits[0, pred_id].backward()
+            with t.enable_grad():
+                logits = m["net"](x)
+                m["net"].zero_grad(set_to_none=True)
+                logits[0, pred_id].backward()
         finally:
             h_fwd.remove()
             h_bwd.remove()
+            m["net"].zero_grad(set_to_none=True)
 
         weights = grads[0].mean(dim=(2, 3), keepdim=True)
         cam = t.relu((weights * acts[0]).sum(dim=1)).squeeze().numpy()
@@ -444,7 +453,17 @@ def predict_glcm_sobel_logreg(m, img: np.ndarray, with_viz: bool = True) -> dict
 
     result = {"label_id": pred_id, "probs": probs, "ms": ms, "meta": m["meta"], "viz_items": []}
     if with_viz:
-        result.update(_build_glcm_sobel_viz(img, sobel_bins=m["sobel_bins"], mag=mag, orient_hist=orient_hist, glcm_stats=glcm_stats))
+        result.update(
+            _build_glcm_sobel_viz(
+                img,
+                sobel_bins=m["sobel_bins"],
+                mag=mag,
+                orient_hist=orient_hist,
+                glcm_stats=glcm_stats,
+                glcm_levels=m["glcm_levels"],
+                glcm_distances=m["glcm_distances"],
+            )
+        )
     return result
 
 
@@ -480,7 +499,51 @@ def get_model(key: str):
     return loader()
 
 
-def _render_visuals(viz_items: list[dict], extra_chart=None, extra_chart_caption: str = "", extra_stats=None):
+def _render_prob_chart(probs: np.ndarray, pred_id: int):
+    """Vẽ biểu đồ xác suất 6 lớp cố định thứ tự CLASS_CODES và thang 0–100%."""
+    df = pd.DataFrame({
+        "Lớp": CLASS_CODES,
+        "Tên": [CLASS_NAMES[c] for c in CLASS_CODES],
+        "Xác suất (%)": np.round(probs * 100.0, 2),
+        "Được chọn": [i == pred_id for i in range(len(CLASS_CODES))],
+    })
+    chart = (
+        alt.Chart(df)
+        .mark_bar(cornerRadiusTopLeft=3, cornerRadiusTopRight=3)
+        .encode(
+            x=alt.X("Lớp:N", sort=CLASS_CODES, title=None, axis=alt.Axis(labelAngle=0)),
+            y=alt.Y("Xác suất (%):Q", scale=alt.Scale(domain=[0, 100]), title="Xác suất (%)"),
+            color=alt.condition(alt.datum["Được chọn"], alt.value("#1E6BD6"), alt.value("#CBD5E1")),
+            tooltip=["Lớp", "Tên", alt.Tooltip("Xác suất (%):Q", format=".1f")],
+        )
+        .properties(height=180)
+    )
+    st.altair_chart(chart, width="stretch")
+
+
+def _render_orient_chart(orient_hist: np.ndarray):
+    """Vẽ histogram năng lượng hướng cạnh Sobel (0°–180°) giữ đúng thứ tự góc."""
+    n_bins = len(orient_hist)
+    step = 180 // n_bins
+    labels = [f"{i * step}°–{(i + 1) * step}°" for i in range(n_bins)]
+    df = pd.DataFrame({
+        "Hướng cạnh": labels,
+        "Tỷ trọng (%)": np.round(orient_hist * 100.0, 2),
+    })
+    chart = (
+        alt.Chart(df)
+        .mark_bar(color="#0F766E", cornerRadiusTopLeft=2, cornerRadiusTopRight=2)
+        .encode(
+            x=alt.X("Hướng cạnh:N", sort=labels, title=None, axis=alt.Axis(labelAngle=-35)),
+            y=alt.Y("Tỷ trọng (%):Q", title="Tỷ trọng (%)"),
+            tooltip=["Hướng cạnh", alt.Tooltip("Tỷ trọng (%):Q", format=".1f")],
+        )
+        .properties(height=140)
+    )
+    st.altair_chart(chart, width="stretch")
+
+
+def _render_visuals(viz_items: list[dict], orient_hist=None, extra_chart_caption: str = "", extra_stats=None):
     """Hiển thị ảnh bản đồ đặc trưng, biểu đồ hướng cạnh và chỉ số tóm tắt dưới kết quả dự đoán."""
     if len(viz_items) == 1:
         st.image(viz_items[0]["image"], caption=viz_items[0]["caption"], width=220)
@@ -490,9 +553,9 @@ def _render_visuals(viz_items: list[dict], extra_chart=None, extra_chart_caption
             with c:
                 st.image(item["image"], caption=item["caption"], width=170)
 
-    if extra_chart is not None:
+    if orient_hist is not None:
         st.caption(extra_chart_caption)
-        st.bar_chart(extra_chart, height=140)
+        _render_orient_chart(orient_hist)
     if extra_stats:
         summary = " | ".join(f"**{k}:** {v:.3f}" for k, v in extra_stats.items())
         st.caption(f"GLCM (TB): {summary}")
@@ -523,12 +586,31 @@ def main():
         if uploaded is not None:
             img_source, source_name = uploaded, uploaded.name
     else:
-        sel_col1, sel_col2 = st.columns(2)
         available_codes = [c for c in CLASS_CODES if c in test_samples]
+        if st.session_state.get("sample_class") not in available_codes:
+            st.session_state["sample_class"] = available_codes[0]
+
+        def _pick_random_sample():
+            code = random.choice(available_codes)
+            st.session_state["sample_class"] = code
+            st.session_state["sample_file"] = random.choice(test_samples[code])
+
+        sel_col1, sel_col2, btn_col = st.columns([2, 2, 1], vertical_alignment="bottom")
         with sel_col1:
-            selected_code = st.selectbox("Lớp khuyết tật (tập Test)", available_codes, format_func=lambda c: f"{c} — {CLASS_NAMES[c]}")
+            selected_code = st.selectbox(
+                "Lớp khuyết tật (tập Test)",
+                available_codes,
+                key="sample_class",
+                format_func=lambda c: f"{c} — {CLASS_NAMES[c]}",
+            )
+        class_files = test_samples[selected_code]
+        if st.session_state.get("sample_file") not in class_files:
+            st.session_state["sample_file"] = class_files[0]
         with sel_col2:
-            selected_file = st.selectbox("Ảnh mẫu", test_samples[selected_code])
+            selected_file = st.selectbox("Ảnh mẫu", class_files, key="sample_file")
+        with btn_col:
+            st.button("Chọn ngẫu nhiên", on_click=_pick_random_sample, width="stretch")
+
         img_source, source_name, true_code = DATA_DIR / selected_file, selected_file, selected_code
 
     if img_source is None:
@@ -557,24 +639,49 @@ def main():
         if true_code is not None:
             st.markdown(f"**Nhãn thực tế:** `{true_code}` — {CLASS_NAMES[true_code]}")
 
+    method_outputs = []
+    for name, key, _, predict_fn in METHODS:
+        model, err = get_model(key)
+        if model is None:
+            method_outputs.append((name, key, None, err))
+        else:
+            method_outputs.append((name, key, predict_fn(model, img, with_viz=show_viz), None))
+
+    ready_preds = [(name, CLASS_CODES[res["label_id"]]) for name, _, res, _ in method_outputs if res is not None]
+    if ready_preds:
+        pred_codes = [c for _, c in ready_preds]
+        if len(set(pred_codes)) == 1:
+            consensus_code = pred_codes[0]
+            verdict = ""
+            if true_code is not None:
+                verdict = " — ✓ Đúng nhãn" if consensus_code == true_code else f" — ✗ Sai nhãn (đáp án: {true_code})"
+            st.caption(
+                f"**Tổng hợp ({len(ready_preds)}/{len(METHODS)} mô hình sẵn sàng):** "
+                f"Đồng thuận `{consensus_code}` ({CLASS_NAMES[consensus_code]}){verdict}"
+            )
+        else:
+            summary_parts = " | ".join(f"{name}: `{code}`" for name, code in ready_preds)
+            st.caption(
+                f"**Tổng hợp ({len(ready_preds)}/{len(METHODS)} mô hình sẵn sàng):** "
+                f"Dự đoán khác nhau — {summary_parts}"
+            )
+
     st.divider()
-    for col, (name, key, _, predict_fn) in zip(st.columns(len(METHODS)), METHODS):
+    for col, (name, key, res, err) in zip(st.columns(len(METHODS)), method_outputs):
         with col:
             st.subheader(name)
-            model, err = get_model(key)
-            if model is None:
+            if res is None:
                 st.info(err)
                 if key == "pp3_glcm_sobel_logreg" and show_viz:
                     preview = _build_glcm_sobel_viz(img)
                     _render_visuals(
                         preview["viz_items"],
-                        extra_chart=preview["extra_chart"],
+                        orient_hist=preview["orient_hist"],
                         extra_chart_caption=preview["extra_chart_caption"],
                         extra_stats=preview["extra_stats"],
                     )
                 continue
 
-            res = predict_fn(model, img, with_viz=show_viz)
             pred_code = CLASS_CODES[res["label_id"]]
             conf_str = f" ({res['probs'][res['label_id']] * 100:.1f}%)" if res["probs"] is not None else ""
 
@@ -587,13 +694,15 @@ def main():
                 st.success(f"**{pred_code}** — {CLASS_NAMES[pred_code]}{conf_str}")
 
             if res["probs"] is not None:
-                st.bar_chart(pd.Series(res["probs"], index=CLASS_CODES), height=180)
+                _render_prob_chart(res["probs"], res["label_id"])
             st.caption(f"Thời gian suy luận: {res['ms']:.1f} ms ({res['meta']})")
+            if res.get("note"):
+                st.caption(res["note"])
 
             if show_viz:
                 _render_visuals(
                     res.get("viz_items", []),
-                    extra_chart=res.get("extra_chart"),
+                    orient_hist=res.get("orient_hist"),
                     extra_chart_caption=res.get("extra_chart_caption", ""),
                     extra_stats=res.get("extra_stats"),
                 )

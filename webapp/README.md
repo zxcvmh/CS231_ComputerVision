@@ -15,6 +15,10 @@ streamlit run webapp/app.py
 `torch` là tùy chọn (chỉ cần cho cột **Custom 4-Block CNN**): nếu chưa cài `torch`, cột này hiển thị rõ hướng dẫn cài đặt thay vì làm lỗi ứng dụng.
 
 ## Đường dẫn file trọng số
-- **PP1:** `results/pp1_lbp_svm/lbp_svm_model.npz` (nạp từ `notebooks/pp1_lbp_svm.ipynb`).
+- **PP1:** `results/pp1_lbp_svm/lbp_svm_model.npz` (khớp 270/270 nhãn `preds_test.csv` từ `notebooks/pp1_lbp_svm.ipynb`).
 - **PP2:** `results/pp2_custom_cnn/custom_cnn_best.pth` (khớp kiến trúc `Custom4BlockCNN` trong `notebooks/pp2_custom_cnn.ipynb`).
-- **PP3:** `results/pp3_glcm_sobel_logreg/glcm_sobel_logreg_model.npz` (nạp từ `notebooks/pp3_glcm_sobel_logreg.ipynb`).
+- **PP3:** `results/pp3_glcm_sobel_logreg/glcm_sobel_logreg_model.npz` (khớp 270/270 nhãn `preds_test.csv` từ `notebooks/pp3_glcm_sobel_logreg.ipynb`).
+
+## Tính năng Demo
+- **Nguồn ảnh**: tải ảnh lên (`png/jpg/jpeg/bmp`) hoặc chọn ảnh mẫu từ tập Test (kèm nút **Chọn ngẫu nhiên** và đối chiếu nhãn thực tế).
+- **Tổng hợp & so sánh song song**: dòng tóm tắt đồng thuận giữa các mô hình sẵn sàng, biểu đồ xác suất 6 lớp cố định thứ tự `Cr..Sc` theo thang `0–100%`, thời gian suy luận (`ms`) và trực quan hóa đặc trưng từng phương pháp (mã `LBP₈,₁` + lưới `2×2`, Block 1 Feature Map + Grad-CAM `block4`, bản đồ biên Sobel `|∇I|` + histogram hướng cạnh + 4 chỉ số GLCM).

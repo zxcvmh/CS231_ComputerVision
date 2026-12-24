@@ -4,6 +4,6 @@ scipy
 pillow
 pandas
 matplotlib
-scikit-learn   # needed by LBP + SVM, GLCM + Sobel + LogReg, and shared_protocol_utils.py
+scikit-learn   # needed by LBP + SVM, GLCM + Sobel + LogReg, and src/protocol_utils.py
 # Optional, only for the Custom 4-Block CNN column (without it the app shows a clear status message):
 # torch
