@@ -4,7 +4,7 @@
 
 1. **LBP + SVM (TV1)**: Uniform `LBP₈,₁` (59 bins), lưới `2×2` (236 chiều, chuẩn hóa L1 từng ô), SVM nhân RBF (`C=10, γ≈23.52`).
 2. **Custom 4-Block CNN (TV2)**: `Custom4BlockCNN` (`1×200×200`, 360.678 tham số), kèm Block 1 Feature Map và Grad-CAM (`block4`).
-3. **GLCM + Sobel + Logistic Regression (TV3)**: GLCM đa khoảng cách/hướng (Contrast, Homogeneity, Energy, Correlation) + biên độ & histogram hướng cạnh Sobel `3×3` + Logistic Regression (Softmax).
+3. **GLCM + Sobel + Logistic Regression (TV3)**: GLCM (`32` mức xám, `d=(1,2,4,8)`, `4` góc, `6` thống kê Haralick = `48` chiều) + Sobel `3×3` (`9` bin hướng cạnh + `3` thống kê biên độ = `12` chiều) + Softmax Logistic Regression (`60` chiều, `366` tham số).
 
 ## Chạy ứng dụng
 ```bash
@@ -17,8 +17,7 @@ streamlit run webapp/app.py
 ## Đường dẫn & định dạng file trọng số
 - **TV1 — LBP + SVM**: `neucls/results/pp5_lbp_svm/lbp_svm_model.npz` (không dùng pickle, xuất trực tiếp từ `neucls/notebooks/05_lbp_svm_simple.ipynb` gồm `X_train`, `y_train`, `g`, `kernel`, `C`, `gamma`).
 - **TV2 — Custom 4-Block CNN**: `neucls/results/pp2_custom_cnn/custom_cnn_best.pth` (khớp kiến trúc `Custom4BlockCNN` trong `neucls/notebooks/cnn_4block_neu_cls.ipynb`).
-- **TV3 — GLCM + Sobel + Logistic Regression**: `neucls/results/pp3_glcm_sobel_logreg/glcm_sobel_logreg.joblib` (hoặc `.pkl`).
-  - Hỗ trợ trực tiếp một Pipeline/estimator `scikit-learn` hoặc dict `{"model": clf, "scaler": scaler, "glcm_levels": 16, "glcm_distances": (1, 2, 4), "glcm_angles": (0, 45, 90, 135), "sobel_bins": 18}`.
+- **TV3 — GLCM + Sobel + Logistic Regression**: `neucls/results/pp3_glcm_sobel_logreg/glcm_sobel_logreg_model.npz` (không dùng pickle, xuất trực tiếp từ `neucls/notebooks/pp3_glcm_sobel_logreg.ipynb` gồm `scaler_mean`, `scaler_scale`, `coef`, `intercept`, `glcm_levels=32`, `glcm_distances=(1,2,4,8)`, `sobel_bins=9`).
   - Khi chưa có file này, app vẫn hiển thị xem trước bản đồ biên độ cạnh Sobel `|∇I|`, histogram hướng cạnh và 4 chỉ số GLCM trên ảnh đầu vào.
 
 ## Luồng hoạt động (Demo)
