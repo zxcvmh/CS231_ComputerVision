@@ -1,1801 +1,1801 @@
 filename,class_code,class_name,label,split,train_50,train_25,is_exact_dup
-Cr_274.bmp,Cr,Crazing,0,train,False,False,False
-Cr_190.bmp,Cr,Crazing,0,train,False,False,False
-Cr_160.bmp,Cr,Crazing,0,train,True,False,False
-Cr_300.bmp,Cr,Crazing,0,train,False,False,False
-Cr_132.bmp,Cr,Crazing,0,train,False,False,False
-Cr_113.bmp,Cr,Crazing,0,train,True,False,False
-Cr_260.bmp,Cr,Crazing,0,train,False,False,False
-Cr_231.bmp,Cr,Crazing,0,train,False,False,False
-Cr_76.bmp,Cr,Crazing,0,train,False,False,False
-Cr_16.bmp,Cr,Crazing,0,train,True,True,False
-Cr_34.bmp,Cr,Crazing,0,train,False,False,False
-Cr_161.bmp,Cr,Crazing,0,train,True,False,False
-Cr_127.bmp,Cr,Crazing,0,train,True,False,False
-Cr_264.bmp,Cr,Crazing,0,train,False,False,False
-Cr_68.bmp,Cr,Crazing,0,train,False,False,False
-Cr_31.bmp,Cr,Crazing,0,train,True,True,False
-Cr_225.bmp,Cr,Crazing,0,train,True,True,False
-Cr_115.bmp,Cr,Crazing,0,train,False,False,False
-Cr_262.bmp,Cr,Crazing,0,train,True,True,False
-Cr_186.bmp,Cr,Crazing,0,train,True,False,False
-Cr_218.bmp,Cr,Crazing,0,train,False,False,False
-Cr_65.bmp,Cr,Crazing,0,train,False,False,False
-Cr_177.bmp,Cr,Crazing,0,train,True,False,False
-Cr_52.bmp,Cr,Crazing,0,train,False,False,False
-Cr_5.bmp,Cr,Crazing,0,train,True,True,False
-Cr_203.bmp,Cr,Crazing,0,train,True,True,False
-Cr_230.bmp,Cr,Crazing,0,train,True,False,False
-Cr_92.bmp,Cr,Crazing,0,train,False,False,False
-Cr_277.bmp,Cr,Crazing,0,train,True,False,False
-Cr_285.bmp,Cr,Crazing,0,train,True,False,False
-Cr_149.bmp,Cr,Crazing,0,train,True,True,False
-Cr_254.bmp,Cr,Crazing,0,train,True,False,False
-Cr_265.bmp,Cr,Crazing,0,train,False,False,False
-Cr_25.bmp,Cr,Crazing,0,train,True,False,False
-Cr_224.bmp,Cr,Crazing,0,train,False,False,False
-Cr_57.bmp,Cr,Crazing,0,train,True,False,False
-Cr_133.bmp,Cr,Crazing,0,train,True,False,False
-Cr_211.bmp,Cr,Crazing,0,train,False,False,False
-Cr_275.bmp,Cr,Crazing,0,train,True,True,False
-Cr_84.bmp,Cr,Crazing,0,train,False,False,False
-Cr_222.bmp,Cr,Crazing,0,train,False,False,False
-Cr_20.bmp,Cr,Crazing,0,train,True,False,False
-Cr_250.bmp,Cr,Crazing,0,train,True,False,False
-Cr_204.bmp,Cr,Crazing,0,train,False,False,False
-Cr_79.bmp,Cr,Crazing,0,train,False,False,False
-Cr_73.bmp,Cr,Crazing,0,train,True,True,False
-Cr_239.bmp,Cr,Crazing,0,train,True,False,False
-Cr_258.bmp,Cr,Crazing,0,train,False,False,False
-Cr_26.bmp,Cr,Crazing,0,train,False,False,False
-Cr_100.bmp,Cr,Crazing,0,train,False,False,False
-Cr_202.bmp,Cr,Crazing,0,train,False,False,False
-Cr_228.bmp,Cr,Crazing,0,train,True,False,False
-Cr_259.bmp,Cr,Crazing,0,train,False,False,False
-Cr_207.bmp,Cr,Crazing,0,train,False,False,False
-Cr_289.bmp,Cr,Crazing,0,train,False,False,False
-Cr_63.bmp,Cr,Crazing,0,train,True,True,False
-Cr_213.bmp,Cr,Crazing,0,train,True,False,False
-Cr_166.bmp,Cr,Crazing,0,train,False,False,False
-Cr_125.bmp,Cr,Crazing,0,train,False,False,False
-Cr_174.bmp,Cr,Crazing,0,train,False,False,False
-Cr_71.bmp,Cr,Crazing,0,train,True,True,False
-Cr_196.bmp,Cr,Crazing,0,train,True,False,False
-Cr_30.bmp,Cr,Crazing,0,train,False,False,False
-Cr_241.bmp,Cr,Crazing,0,train,False,False,False
-Cr_81.bmp,Cr,Crazing,0,train,False,False,False
-Cr_50.bmp,Cr,Crazing,0,train,True,False,False
-Cr_3.bmp,Cr,Crazing,0,train,True,False,False
-Cr_158.bmp,Cr,Crazing,0,train,True,True,False
-Cr_278.bmp,Cr,Crazing,0,train,True,True,False
-Cr_176.bmp,Cr,Crazing,0,train,True,True,False
-Cr_291.bmp,Cr,Crazing,0,train,False,False,False
-Cr_242.bmp,Cr,Crazing,0,train,False,False,False
-Cr_11.bmp,Cr,Crazing,0,train,False,False,False
-Cr_130.bmp,Cr,Crazing,0,train,True,True,False
-Cr_124.bmp,Cr,Crazing,0,train,False,False,False
-Cr_227.bmp,Cr,Crazing,0,train,True,True,False
-Cr_85.bmp,Cr,Crazing,0,train,True,False,False
-Cr_58.bmp,Cr,Crazing,0,train,True,False,False
-Cr_252.bmp,Cr,Crazing,0,train,True,False,False
-Cr_145.bmp,Cr,Crazing,0,train,True,False,False
-Cr_185.bmp,Cr,Crazing,0,train,False,False,False
-Cr_287.bmp,Cr,Crazing,0,train,False,False,False
-Cr_51.bmp,Cr,Crazing,0,train,True,True,False
-Cr_136.bmp,Cr,Crazing,0,train,False,False,False
-Cr_18.bmp,Cr,Crazing,0,train,True,True,False
-Cr_49.bmp,Cr,Crazing,0,train,True,False,False
-Cr_221.bmp,Cr,Crazing,0,train,True,True,False
-Cr_122.bmp,Cr,Crazing,0,train,False,False,False
-Cr_93.bmp,Cr,Crazing,0,train,False,False,False
-Cr_226.bmp,Cr,Crazing,0,train,False,False,False
-Cr_28.bmp,Cr,Crazing,0,train,True,False,False
 Cr_1.bmp,Cr,Crazing,0,train,False,False,False
-Cr_70.bmp,Cr,Crazing,0,train,False,False,False
-Cr_74.bmp,Cr,Crazing,0,train,True,True,False
-Cr_19.bmp,Cr,Crazing,0,train,False,False,False
-Cr_62.bmp,Cr,Crazing,0,train,True,True,False
-Cr_59.bmp,Cr,Crazing,0,train,True,True,False
-Cr_253.bmp,Cr,Crazing,0,train,True,False,False
-Cr_188.bmp,Cr,Crazing,0,train,True,False,False
-Cr_131.bmp,Cr,Crazing,0,train,False,False,False
-Cr_154.bmp,Cr,Crazing,0,train,True,True,False
-Cr_234.bmp,Cr,Crazing,0,train,True,True,False
-Cr_41.bmp,Cr,Crazing,0,train,False,False,False
-Cr_281.bmp,Cr,Crazing,0,train,False,False,False
-Cr_47.bmp,Cr,Crazing,0,train,True,True,False
-Cr_109.bmp,Cr,Crazing,0,train,False,False,False
-Cr_96.bmp,Cr,Crazing,0,train,False,False,False
-Cr_7.bmp,Cr,Crazing,0,train,False,False,False
-Cr_123.bmp,Cr,Crazing,0,train,True,True,False
-Cr_297.bmp,Cr,Crazing,0,train,True,True,False
-Cr_102.bmp,Cr,Crazing,0,train,False,False,False
-Cr_209.bmp,Cr,Crazing,0,train,True,False,False
-Cr_128.bmp,Cr,Crazing,0,train,True,False,False
-Cr_283.bmp,Cr,Crazing,0,train,False,False,False
-Cr_245.bmp,Cr,Crazing,0,train,False,False,False
-Cr_288.bmp,Cr,Crazing,0,train,True,False,False
-Cr_86.bmp,Cr,Crazing,0,train,False,False,False
-Cr_223.bmp,Cr,Crazing,0,train,True,False,False
-Cr_155.bmp,Cr,Crazing,0,train,True,False,False
-Cr_220.bmp,Cr,Crazing,0,train,True,False,False
-Cr_214.bmp,Cr,Crazing,0,train,False,False,False
-Cr_90.bmp,Cr,Crazing,0,train,False,False,False
-Cr_106.bmp,Cr,Crazing,0,train,True,False,False
-Cr_162.bmp,Cr,Crazing,0,train,False,False,False
-Cr_67.bmp,Cr,Crazing,0,train,True,False,False
-Cr_157.bmp,Cr,Crazing,0,train,True,True,False
-Cr_139.bmp,Cr,Crazing,0,train,True,True,False
-Cr_80.bmp,Cr,Crazing,0,train,True,False,False
-Cr_24.bmp,Cr,Crazing,0,train,True,False,False
-Cr_135.bmp,Cr,Crazing,0,train,False,False,False
-Cr_21.bmp,Cr,Crazing,0,train,False,False,False
-Cr_77.bmp,Cr,Crazing,0,train,False,False,False
-Cr_294.bmp,Cr,Crazing,0,train,True,True,False
-Cr_237.bmp,Cr,Crazing,0,train,False,False,False
-Cr_12.bmp,Cr,Crazing,0,train,False,False,False
-Cr_64.bmp,Cr,Crazing,0,train,True,False,False
-Cr_199.bmp,Cr,Crazing,0,train,True,True,False
-Cr_172.bmp,Cr,Crazing,0,train,False,False,False
-Cr_286.bmp,Cr,Crazing,0,train,True,False,False
-Cr_290.bmp,Cr,Crazing,0,train,True,False,False
-Cr_134.bmp,Cr,Crazing,0,train,True,False,False
-Cr_45.bmp,Cr,Crazing,0,train,True,False,False
-Cr_91.bmp,Cr,Crazing,0,train,True,True,False
-Cr_61.bmp,Cr,Crazing,0,train,True,False,False
-Cr_279.bmp,Cr,Crazing,0,train,False,False,False
-Cr_111.bmp,Cr,Crazing,0,train,False,False,False
-Cr_141.bmp,Cr,Crazing,0,train,True,False,False
-Cr_184.bmp,Cr,Crazing,0,train,True,True,False
-Cr_66.bmp,Cr,Crazing,0,train,False,False,False
-Cr_33.bmp,Cr,Crazing,0,train,False,False,False
-Cr_75.bmp,Cr,Crazing,0,train,True,True,False
-Cr_280.bmp,Cr,Crazing,0,train,False,False,False
-Cr_244.bmp,Cr,Crazing,0,train,False,False,False
-Cr_138.bmp,Cr,Crazing,0,train,False,False,False
-Cr_295.bmp,Cr,Crazing,0,train,False,False,False
-Cr_23.bmp,Cr,Crazing,0,train,True,True,False
-Cr_270.bmp,Cr,Crazing,0,train,True,True,False
-Cr_298.bmp,Cr,Crazing,0,train,False,False,False
-Cr_55.bmp,Cr,Crazing,0,train,False,False,False
-Cr_101.bmp,Cr,Crazing,0,train,True,True,False
-Cr_194.bmp,Cr,Crazing,0,train,False,False,False
-Cr_147.bmp,Cr,Crazing,0,train,False,False,False
-Cr_219.bmp,Cr,Crazing,0,train,True,True,False
 Cr_10.bmp,Cr,Crazing,0,train,False,False,False
-Cr_217.bmp,Cr,Crazing,0,train,False,False,False
-Cr_192.bmp,Cr,Crazing,0,train,True,True,False
-Cr_143.bmp,Cr,Crazing,0,train,False,False,False
-Cr_171.bmp,Cr,Crazing,0,train,True,False,False
-Cr_284.bmp,Cr,Crazing,0,train,True,True,False
-Cr_13.bmp,Cr,Crazing,0,train,False,False,False
-Cr_181.bmp,Cr,Crazing,0,train,True,False,False
-Cr_146.bmp,Cr,Crazing,0,train,False,False,False
-Cr_46.bmp,Cr,Crazing,0,train,True,True,False
+Cr_100.bmp,Cr,Crazing,0,test,False,False,False
+Cr_101.bmp,Cr,Crazing,0,test,False,False,False
+Cr_102.bmp,Cr,Crazing,0,test,False,False,False
+Cr_103.bmp,Cr,Crazing,0,test,False,False,False
+Cr_104.bmp,Cr,Crazing,0,train,True,False,False
+Cr_105.bmp,Cr,Crazing,0,train,False,False,False
+Cr_106.bmp,Cr,Crazing,0,train,False,False,False
+Cr_107.bmp,Cr,Crazing,0,train,True,False,False
+Cr_108.bmp,Cr,Crazing,0,train,False,False,False
+Cr_109.bmp,Cr,Crazing,0,train,False,False,False
+Cr_11.bmp,Cr,Crazing,0,train,False,False,False
 Cr_110.bmp,Cr,Crazing,0,train,True,True,False
-Cr_179.bmp,Cr,Crazing,0,train,False,False,False
-Cr_249.bmp,Cr,Crazing,0,train,False,False,False
-Cr_94.bmp,Cr,Crazing,0,train,False,False,False
-Cr_22.bmp,Cr,Crazing,0,train,False,False,False
-Cr_88.bmp,Cr,Crazing,0,train,True,False,False
-Cr_48.bmp,Cr,Crazing,0,train,False,False,False
-Cr_148.bmp,Cr,Crazing,0,train,True,True,False
-Cr_144.bmp,Cr,Crazing,0,train,False,False,False
-Cr_256.bmp,Cr,Crazing,0,train,True,True,False
-Cr_27.bmp,Cr,Crazing,0,train,True,True,False
-Cr_98.bmp,Cr,Crazing,0,train,False,False,False
-Cr_268.bmp,Cr,Crazing,0,train,False,False,False
-Cr_251.bmp,Cr,Crazing,0,train,False,False,False
-Cr_151.bmp,Cr,Crazing,0,train,True,True,False
-Cr_142.bmp,Cr,Crazing,0,train,False,False,False
-Cr_40.bmp,Cr,Crazing,0,train,False,False,False
-Cr_56.bmp,Cr,Crazing,0,train,False,False,False
-Cr_118.bmp,Cr,Crazing,0,train,False,False,False
-Cr_243.bmp,Cr,Crazing,0,train,True,True,False
-Cr_78.bmp,Cr,Crazing,0,train,False,False,False
-Cr_271.bmp,Cr,Crazing,0,train,False,False,False
-Cr_60.bmp,Cr,Crazing,0,train,False,False,False
-Cr_233.bmp,Cr,Crazing,0,train,True,True,False
-Cr_216.bmp,Cr,Crazing,0,train,True,True,False
-Cr_235.bmp,Cr,Crazing,0,train,False,False,False
-Cr_189.bmp,Cr,Crazing,0,train,True,True,False
-Cr_178.bmp,Cr,Crazing,0,train,True,True,False
-Cr_292.bmp,Cr,Crazing,0,train,False,False,False
-Cr_208.bmp,Cr,Crazing,0,train,False,False,False
-Cr_99.bmp,Cr,Crazing,0,train,True,False,False
-Cr_117.bmp,Cr,Crazing,0,train,True,False,False
-Cr_269.bmp,Cr,Crazing,0,train,True,False,False
-Cr_163.bmp,Cr,Crazing,0,train,False,False,False
-Cr_195.bmp,Cr,Crazing,0,train,True,True,False
-Cr_72.bmp,Cr,Crazing,0,train,True,False,False
-Cr_191.bmp,Cr,Crazing,0,train,False,False,False
-Cr_14.bmp,Cr,Crazing,0,val,False,False,False
-Cr_193.bmp,Cr,Crazing,0,val,False,False,False
-Cr_107.bmp,Cr,Crazing,0,val,False,False,False
-Cr_29.bmp,Cr,Crazing,0,val,False,False,False
-Cr_140.bmp,Cr,Crazing,0,val,False,False,False
-Cr_103.bmp,Cr,Crazing,0,val,False,False,False
-Cr_164.bmp,Cr,Crazing,0,val,False,False,False
-Cr_276.bmp,Cr,Crazing,0,val,False,False,False
-Cr_255.bmp,Cr,Crazing,0,val,False,False,False
-Cr_105.bmp,Cr,Crazing,0,val,False,False,False
-Cr_246.bmp,Cr,Crazing,0,val,False,False,False
-Cr_108.bmp,Cr,Crazing,0,val,False,False,False
-Cr_97.bmp,Cr,Crazing,0,val,False,False,False
-Cr_153.bmp,Cr,Crazing,0,val,False,False,False
-Cr_261.bmp,Cr,Crazing,0,val,False,False,False
-Cr_4.bmp,Cr,Crazing,0,val,False,False,False
-Cr_152.bmp,Cr,Crazing,0,val,False,False,False
-Cr_112.bmp,Cr,Crazing,0,val,False,False,False
-Cr_299.bmp,Cr,Crazing,0,val,False,False,False
-Cr_36.bmp,Cr,Crazing,0,val,False,False,False
-Cr_168.bmp,Cr,Crazing,0,val,False,False,False
-Cr_272.bmp,Cr,Crazing,0,val,False,False,False
-Cr_2.bmp,Cr,Crazing,0,val,False,False,False
-Cr_89.bmp,Cr,Crazing,0,val,False,False,False
-Cr_182.bmp,Cr,Crazing,0,val,False,False,False
+Cr_111.bmp,Cr,Crazing,0,train,False,False,False
+Cr_112.bmp,Cr,Crazing,0,train,True,False,False
+Cr_113.bmp,Cr,Crazing,0,val,False,False,False
+Cr_114.bmp,Cr,Crazing,0,train,True,False,False
+Cr_115.bmp,Cr,Crazing,0,train,False,False,False
+Cr_116.bmp,Cr,Crazing,0,train,False,False,False
+Cr_117.bmp,Cr,Crazing,0,train,True,True,False
+Cr_118.bmp,Cr,Crazing,0,train,True,True,False
+Cr_119.bmp,Cr,Crazing,0,train,False,False,False
+Cr_12.bmp,Cr,Crazing,0,train,True,True,False
+Cr_120.bmp,Cr,Crazing,0,train,True,False,False
+Cr_121.bmp,Cr,Crazing,0,train,False,False,False
+Cr_122.bmp,Cr,Crazing,0,train,False,False,False
+Cr_123.bmp,Cr,Crazing,0,test,False,False,False
+Cr_124.bmp,Cr,Crazing,0,train,True,False,False
+Cr_125.bmp,Cr,Crazing,0,test,False,False,False
+Cr_126.bmp,Cr,Crazing,0,train,False,False,False
+Cr_127.bmp,Cr,Crazing,0,train,True,True,False
+Cr_128.bmp,Cr,Crazing,0,train,True,True,False
 Cr_129.bmp,Cr,Crazing,0,val,False,False,False
-Cr_201.bmp,Cr,Crazing,0,val,False,False,False
-Cr_121.bmp,Cr,Crazing,0,val,False,False,False
-Cr_266.bmp,Cr,Crazing,0,val,False,False,False
-Cr_175.bmp,Cr,Crazing,0,val,False,False,False
-Cr_180.bmp,Cr,Crazing,0,val,False,False,False
-Cr_43.bmp,Cr,Crazing,0,val,False,False,False
-Cr_69.bmp,Cr,Crazing,0,val,False,False,False
-Cr_44.bmp,Cr,Crazing,0,val,False,False,False
-Cr_200.bmp,Cr,Crazing,0,val,False,False,False
-Cr_236.bmp,Cr,Crazing,0,val,False,False,False
-Cr_54.bmp,Cr,Crazing,0,val,False,False,False
-Cr_210.bmp,Cr,Crazing,0,val,False,False,False
-Cr_215.bmp,Cr,Crazing,0,val,False,False,False
-Cr_116.bmp,Cr,Crazing,0,val,False,False,False
-Cr_17.bmp,Cr,Crazing,0,val,False,False,False
-Cr_38.bmp,Cr,Crazing,0,val,False,False,False
-Cr_212.bmp,Cr,Crazing,0,val,False,False,False
-Cr_263.bmp,Cr,Crazing,0,val,False,False,False
-Cr_229.bmp,Cr,Crazing,0,val,False,False,False
-Cr_183.bmp,Cr,Crazing,0,test,False,False,False
-Cr_53.bmp,Cr,Crazing,0,test,False,False,False
-Cr_8.bmp,Cr,Crazing,0,test,False,False,False
-Cr_197.bmp,Cr,Crazing,0,test,False,False,False
-Cr_282.bmp,Cr,Crazing,0,test,False,False,False
-Cr_82.bmp,Cr,Crazing,0,test,False,False,False
-Cr_165.bmp,Cr,Crazing,0,test,False,False,False
-Cr_126.bmp,Cr,Crazing,0,test,False,False,False
-Cr_42.bmp,Cr,Crazing,0,test,False,False,False
-Cr_169.bmp,Cr,Crazing,0,test,False,False,False
-Cr_238.bmp,Cr,Crazing,0,test,False,False,False
-Cr_206.bmp,Cr,Crazing,0,test,False,False,False
-Cr_187.bmp,Cr,Crazing,0,test,False,False,False
-Cr_205.bmp,Cr,Crazing,0,test,False,False,False
-Cr_296.bmp,Cr,Crazing,0,test,False,False,False
-Cr_39.bmp,Cr,Crazing,0,test,False,False,False
-Cr_232.bmp,Cr,Crazing,0,test,False,False,False
-Cr_240.bmp,Cr,Crazing,0,test,False,False,False
-Cr_37.bmp,Cr,Crazing,0,test,False,False,False
-Cr_104.bmp,Cr,Crazing,0,test,False,False,False
-Cr_273.bmp,Cr,Crazing,0,test,False,False,False
-Cr_267.bmp,Cr,Crazing,0,test,False,False,False
-Cr_173.bmp,Cr,Crazing,0,test,False,False,False
-Cr_114.bmp,Cr,Crazing,0,test,False,False,False
-Cr_120.bmp,Cr,Crazing,0,test,False,False,False
-Cr_150.bmp,Cr,Crazing,0,test,False,False,False
-Cr_119.bmp,Cr,Crazing,0,test,False,False,False
-Cr_6.bmp,Cr,Crazing,0,test,False,False,False
-Cr_247.bmp,Cr,Crazing,0,test,False,False,False
-Cr_83.bmp,Cr,Crazing,0,test,False,False,False
-Cr_257.bmp,Cr,Crazing,0,test,False,False,False
-Cr_15.bmp,Cr,Crazing,0,test,False,False,False
-Cr_32.bmp,Cr,Crazing,0,test,False,False,False
-Cr_87.bmp,Cr,Crazing,0,test,False,False,False
-Cr_35.bmp,Cr,Crazing,0,test,False,False,False
-Cr_9.bmp,Cr,Crazing,0,test,False,False,False
-Cr_156.bmp,Cr,Crazing,0,test,False,False,False
-Cr_293.bmp,Cr,Crazing,0,test,False,False,False
-Cr_198.bmp,Cr,Crazing,0,test,False,False,False
-Cr_159.bmp,Cr,Crazing,0,test,False,False,False
-Cr_95.bmp,Cr,Crazing,0,test,False,False,False
-Cr_248.bmp,Cr,Crazing,0,test,False,False,False
-Cr_170.bmp,Cr,Crazing,0,test,False,False,False
+Cr_13.bmp,Cr,Crazing,0,train,True,False,False
+Cr_130.bmp,Cr,Crazing,0,val,False,False,False
+Cr_131.bmp,Cr,Crazing,0,train,False,False,False
+Cr_132.bmp,Cr,Crazing,0,train,True,False,False
+Cr_133.bmp,Cr,Crazing,0,train,True,False,False
+Cr_134.bmp,Cr,Crazing,0,train,True,True,False
+Cr_135.bmp,Cr,Crazing,0,train,True,False,False
+Cr_136.bmp,Cr,Crazing,0,test,False,False,False
 Cr_137.bmp,Cr,Crazing,0,test,False,False,False
-Cr_167.bmp,Cr,Crazing,0,test,False,False,False
-In_274.bmp,In,Inclusion,1,train,True,False,False
-In_190.bmp,In,Inclusion,1,train,False,False,False
-In_160.bmp,In,Inclusion,1,train,False,False,False
-In_300.bmp,In,Inclusion,1,train,True,False,False
-In_132.bmp,In,Inclusion,1,train,True,True,False
-In_113.bmp,In,Inclusion,1,train,True,False,False
-In_260.bmp,In,Inclusion,1,train,False,False,False
-In_231.bmp,In,Inclusion,1,train,False,False,False
-In_76.bmp,In,Inclusion,1,train,False,False,False
-In_16.bmp,In,Inclusion,1,train,True,True,False
-In_34.bmp,In,Inclusion,1,train,False,False,False
-In_161.bmp,In,Inclusion,1,train,True,True,False
-In_127.bmp,In,Inclusion,1,train,True,False,False
-In_264.bmp,In,Inclusion,1,train,True,True,False
-In_68.bmp,In,Inclusion,1,train,True,True,False
-In_31.bmp,In,Inclusion,1,train,True,True,False
-In_225.bmp,In,Inclusion,1,train,True,False,False
-In_115.bmp,In,Inclusion,1,train,True,False,False
-In_262.bmp,In,Inclusion,1,train,False,False,False
-In_186.bmp,In,Inclusion,1,train,True,False,False
-In_218.bmp,In,Inclusion,1,train,False,False,False
-In_65.bmp,In,Inclusion,1,train,False,False,False
-In_177.bmp,In,Inclusion,1,train,True,False,False
-In_52.bmp,In,Inclusion,1,train,False,False,False
-In_5.bmp,In,Inclusion,1,train,True,False,False
-In_203.bmp,In,Inclusion,1,train,True,False,False
-In_230.bmp,In,Inclusion,1,train,False,False,False
-In_92.bmp,In,Inclusion,1,train,False,False,False
-In_277.bmp,In,Inclusion,1,train,True,True,False
-In_285.bmp,In,Inclusion,1,train,False,False,False
-In_149.bmp,In,Inclusion,1,train,True,True,False
-In_254.bmp,In,Inclusion,1,train,True,False,False
-In_265.bmp,In,Inclusion,1,train,False,False,False
-In_25.bmp,In,Inclusion,1,train,True,True,False
-In_224.bmp,In,Inclusion,1,train,True,False,False
-In_57.bmp,In,Inclusion,1,train,True,False,False
-In_133.bmp,In,Inclusion,1,train,False,False,False
-In_211.bmp,In,Inclusion,1,train,False,False,False
-In_275.bmp,In,Inclusion,1,train,False,False,False
-In_84.bmp,In,Inclusion,1,train,True,True,False
-In_222.bmp,In,Inclusion,1,train,True,True,False
-In_20.bmp,In,Inclusion,1,train,False,False,False
-In_250.bmp,In,Inclusion,1,train,True,False,False
-In_204.bmp,In,Inclusion,1,train,True,False,False
-In_79.bmp,In,Inclusion,1,train,True,False,False
-In_73.bmp,In,Inclusion,1,train,True,False,False
-In_239.bmp,In,Inclusion,1,train,True,False,False
-In_258.bmp,In,Inclusion,1,train,False,False,False
-In_26.bmp,In,Inclusion,1,train,True,False,False
-In_100.bmp,In,Inclusion,1,train,True,False,False
-In_202.bmp,In,Inclusion,1,train,False,False,False
-In_228.bmp,In,Inclusion,1,train,False,False,False
-In_259.bmp,In,Inclusion,1,train,True,False,False
-In_207.bmp,In,Inclusion,1,train,False,False,False
-In_289.bmp,In,Inclusion,1,train,True,False,False
-In_63.bmp,In,Inclusion,1,train,True,True,False
-In_213.bmp,In,Inclusion,1,train,True,True,False
-In_166.bmp,In,Inclusion,1,train,True,False,False
-In_125.bmp,In,Inclusion,1,train,True,True,False
-In_174.bmp,In,Inclusion,1,train,False,False,False
-In_71.bmp,In,Inclusion,1,train,False,False,False
-In_196.bmp,In,Inclusion,1,train,True,True,False
-In_30.bmp,In,Inclusion,1,train,True,False,False
-In_241.bmp,In,Inclusion,1,train,False,False,False
-In_81.bmp,In,Inclusion,1,train,True,True,False
-In_50.bmp,In,Inclusion,1,train,True,False,False
-In_3.bmp,In,Inclusion,1,train,True,False,False
-In_158.bmp,In,Inclusion,1,train,False,False,False
-In_278.bmp,In,Inclusion,1,train,False,False,False
-In_176.bmp,In,Inclusion,1,train,False,False,False
-In_291.bmp,In,Inclusion,1,train,True,True,False
-In_242.bmp,In,Inclusion,1,train,True,True,False
-In_11.bmp,In,Inclusion,1,train,True,True,False
-In_130.bmp,In,Inclusion,1,train,True,True,False
-In_124.bmp,In,Inclusion,1,train,False,False,False
-In_227.bmp,In,Inclusion,1,train,True,True,False
-In_85.bmp,In,Inclusion,1,train,True,True,False
-In_58.bmp,In,Inclusion,1,train,True,False,False
-In_252.bmp,In,Inclusion,1,train,True,True,False
-In_145.bmp,In,Inclusion,1,train,True,True,False
-In_185.bmp,In,Inclusion,1,train,True,True,False
-In_287.bmp,In,Inclusion,1,train,False,False,False
-In_51.bmp,In,Inclusion,1,train,True,False,False
-In_136.bmp,In,Inclusion,1,train,False,False,False
-In_18.bmp,In,Inclusion,1,train,True,False,False
-In_49.bmp,In,Inclusion,1,train,True,False,False
-In_221.bmp,In,Inclusion,1,train,True,False,False
-In_122.bmp,In,Inclusion,1,train,True,False,False
-In_93.bmp,In,Inclusion,1,train,True,True,False
-In_226.bmp,In,Inclusion,1,train,False,False,False
-In_28.bmp,In,Inclusion,1,train,True,True,False
+Cr_138.bmp,Cr,Crazing,0,train,False,False,False
+Cr_139.bmp,Cr,Crazing,0,test,False,False,False
+Cr_14.bmp,Cr,Crazing,0,train,True,False,False
+Cr_140.bmp,Cr,Crazing,0,val,False,False,False
+Cr_141.bmp,Cr,Crazing,0,val,False,False,False
+Cr_142.bmp,Cr,Crazing,0,val,False,False,False
+Cr_143.bmp,Cr,Crazing,0,train,False,False,False
+Cr_144.bmp,Cr,Crazing,0,train,True,False,False
+Cr_145.bmp,Cr,Crazing,0,train,True,False,False
+Cr_146.bmp,Cr,Crazing,0,train,False,False,False
+Cr_147.bmp,Cr,Crazing,0,train,True,True,False
+Cr_148.bmp,Cr,Crazing,0,train,False,False,False
+Cr_149.bmp,Cr,Crazing,0,train,False,False,False
+Cr_15.bmp,Cr,Crazing,0,train,True,False,False
+Cr_150.bmp,Cr,Crazing,0,train,True,False,False
+Cr_151.bmp,Cr,Crazing,0,train,False,False,False
+Cr_152.bmp,Cr,Crazing,0,val,False,False,False
+Cr_153.bmp,Cr,Crazing,0,test,False,False,False
+Cr_154.bmp,Cr,Crazing,0,test,False,False,False
+Cr_155.bmp,Cr,Crazing,0,val,False,False,False
+Cr_156.bmp,Cr,Crazing,0,val,False,False,False
+Cr_157.bmp,Cr,Crazing,0,val,False,False,False
+Cr_158.bmp,Cr,Crazing,0,train,False,False,False
+Cr_159.bmp,Cr,Crazing,0,train,True,True,False
+Cr_16.bmp,Cr,Crazing,0,train,True,False,False
+Cr_160.bmp,Cr,Crazing,0,train,False,False,False
+Cr_161.bmp,Cr,Crazing,0,train,False,False,False
+Cr_162.bmp,Cr,Crazing,0,train,False,False,False
+Cr_163.bmp,Cr,Crazing,0,train,False,False,False
+Cr_164.bmp,Cr,Crazing,0,train,True,False,False
+Cr_165.bmp,Cr,Crazing,0,train,False,False,False
+Cr_166.bmp,Cr,Crazing,0,train,False,False,False
+Cr_167.bmp,Cr,Crazing,0,train,False,False,False
+Cr_168.bmp,Cr,Crazing,0,train,True,True,False
+Cr_169.bmp,Cr,Crazing,0,train,True,False,False
+Cr_17.bmp,Cr,Crazing,0,train,False,False,False
+Cr_170.bmp,Cr,Crazing,0,train,False,False,False
+Cr_171.bmp,Cr,Crazing,0,train,False,False,False
+Cr_172.bmp,Cr,Crazing,0,train,True,True,False
+Cr_173.bmp,Cr,Crazing,0,train,True,False,False
+Cr_174.bmp,Cr,Crazing,0,train,False,False,False
+Cr_175.bmp,Cr,Crazing,0,test,False,False,False
+Cr_176.bmp,Cr,Crazing,0,train,False,False,False
+Cr_177.bmp,Cr,Crazing,0,test,False,False,False
+Cr_178.bmp,Cr,Crazing,0,train,False,False,False
+Cr_179.bmp,Cr,Crazing,0,train,True,False,False
+Cr_18.bmp,Cr,Crazing,0,train,True,False,False
+Cr_180.bmp,Cr,Crazing,0,train,True,True,False
+Cr_181.bmp,Cr,Crazing,0,train,True,True,False
+Cr_182.bmp,Cr,Crazing,0,train,True,True,False
+Cr_183.bmp,Cr,Crazing,0,val,False,False,False
+Cr_184.bmp,Cr,Crazing,0,val,False,False,False
+Cr_185.bmp,Cr,Crazing,0,train,False,False,False
+Cr_186.bmp,Cr,Crazing,0,train,False,False,False
+Cr_187.bmp,Cr,Crazing,0,train,False,False,False
+Cr_188.bmp,Cr,Crazing,0,train,True,True,False
+Cr_189.bmp,Cr,Crazing,0,train,False,False,False
+Cr_19.bmp,Cr,Crazing,0,train,True,True,False
+Cr_190.bmp,Cr,Crazing,0,train,True,False,False
+Cr_191.bmp,Cr,Crazing,0,train,True,False,False
+Cr_192.bmp,Cr,Crazing,0,train,True,False,False
+Cr_193.bmp,Cr,Crazing,0,train,True,False,False
+Cr_194.bmp,Cr,Crazing,0,train,False,False,False
+Cr_195.bmp,Cr,Crazing,0,train,False,False,False
+Cr_196.bmp,Cr,Crazing,0,val,False,False,False
+Cr_197.bmp,Cr,Crazing,0,val,False,False,False
+Cr_198.bmp,Cr,Crazing,0,val,False,False,False
+Cr_199.bmp,Cr,Crazing,0,val,False,False,False
+Cr_2.bmp,Cr,Crazing,0,train,True,True,False
+Cr_20.bmp,Cr,Crazing,0,train,False,False,False
+Cr_200.bmp,Cr,Crazing,0,val,False,False,False
+Cr_201.bmp,Cr,Crazing,0,val,False,False,False
+Cr_202.bmp,Cr,Crazing,0,val,False,False,False
+Cr_203.bmp,Cr,Crazing,0,val,False,False,False
+Cr_204.bmp,Cr,Crazing,0,train,True,True,False
+Cr_205.bmp,Cr,Crazing,0,train,True,False,False
+Cr_206.bmp,Cr,Crazing,0,val,False,False,False
+Cr_207.bmp,Cr,Crazing,0,val,False,False,False
+Cr_208.bmp,Cr,Crazing,0,val,False,False,False
+Cr_209.bmp,Cr,Crazing,0,val,False,False,False
+Cr_21.bmp,Cr,Crazing,0,train,True,True,False
+Cr_210.bmp,Cr,Crazing,0,train,False,False,False
+Cr_211.bmp,Cr,Crazing,0,train,False,False,False
+Cr_212.bmp,Cr,Crazing,0,train,False,False,False
+Cr_213.bmp,Cr,Crazing,0,train,True,False,False
+Cr_214.bmp,Cr,Crazing,0,train,False,False,False
+Cr_215.bmp,Cr,Crazing,0,train,False,False,False
+Cr_216.bmp,Cr,Crazing,0,train,True,True,False
+Cr_217.bmp,Cr,Crazing,0,train,False,False,False
+Cr_218.bmp,Cr,Crazing,0,train,True,True,False
+Cr_219.bmp,Cr,Crazing,0,train,True,True,False
+Cr_22.bmp,Cr,Crazing,0,train,True,False,False
+Cr_220.bmp,Cr,Crazing,0,train,True,False,False
+Cr_221.bmp,Cr,Crazing,0,train,False,False,False
+Cr_222.bmp,Cr,Crazing,0,train,True,True,False
+Cr_223.bmp,Cr,Crazing,0,train,True,True,False
+Cr_224.bmp,Cr,Crazing,0,train,False,False,False
+Cr_225.bmp,Cr,Crazing,0,train,False,False,False
+Cr_226.bmp,Cr,Crazing,0,train,True,True,False
+Cr_227.bmp,Cr,Crazing,0,train,False,False,False
+Cr_228.bmp,Cr,Crazing,0,train,False,False,False
+Cr_229.bmp,Cr,Crazing,0,train,False,False,False
+Cr_23.bmp,Cr,Crazing,0,train,True,True,False
+Cr_230.bmp,Cr,Crazing,0,test,False,False,False
+Cr_231.bmp,Cr,Crazing,0,test,False,False,False
+Cr_232.bmp,Cr,Crazing,0,test,False,False,False
+Cr_233.bmp,Cr,Crazing,0,test,False,False,False
+Cr_234.bmp,Cr,Crazing,0,test,False,False,False
+Cr_235.bmp,Cr,Crazing,0,train,True,True,False
+Cr_236.bmp,Cr,Crazing,0,val,False,False,False
+Cr_237.bmp,Cr,Crazing,0,val,False,False,False
+Cr_238.bmp,Cr,Crazing,0,test,False,False,False
+Cr_239.bmp,Cr,Crazing,0,train,False,False,False
+Cr_24.bmp,Cr,Crazing,0,train,True,False,False
+Cr_240.bmp,Cr,Crazing,0,train,True,False,False
+Cr_241.bmp,Cr,Crazing,0,train,False,False,False
+Cr_242.bmp,Cr,Crazing,0,train,False,False,False
+Cr_243.bmp,Cr,Crazing,0,train,True,False,False
+Cr_244.bmp,Cr,Crazing,0,train,False,False,False
+Cr_245.bmp,Cr,Crazing,0,train,True,False,False
+Cr_246.bmp,Cr,Crazing,0,train,True,False,False
+Cr_247.bmp,Cr,Crazing,0,train,True,False,False
+Cr_248.bmp,Cr,Crazing,0,train,False,False,False
+Cr_249.bmp,Cr,Crazing,0,train,False,False,False
+Cr_25.bmp,Cr,Crazing,0,train,True,False,False
+Cr_250.bmp,Cr,Crazing,0,train,False,False,False
+Cr_251.bmp,Cr,Crazing,0,train,True,False,False
+Cr_252.bmp,Cr,Crazing,0,train,True,True,False
+Cr_253.bmp,Cr,Crazing,0,train,True,True,False
+Cr_254.bmp,Cr,Crazing,0,train,True,False,False
+Cr_255.bmp,Cr,Crazing,0,val,False,False,False
+Cr_256.bmp,Cr,Crazing,0,val,False,False,False
+Cr_257.bmp,Cr,Crazing,0,val,False,False,False
+Cr_258.bmp,Cr,Crazing,0,train,True,False,False
+Cr_259.bmp,Cr,Crazing,0,train,False,False,False
+Cr_26.bmp,Cr,Crazing,0,train,False,False,False
+Cr_260.bmp,Cr,Crazing,0,train,False,False,False
+Cr_261.bmp,Cr,Crazing,0,train,True,True,False
+Cr_262.bmp,Cr,Crazing,0,train,False,False,False
+Cr_263.bmp,Cr,Crazing,0,train,False,False,False
+Cr_264.bmp,Cr,Crazing,0,train,True,False,False
+Cr_265.bmp,Cr,Crazing,0,train,True,True,False
+Cr_266.bmp,Cr,Crazing,0,train,False,False,False
+Cr_267.bmp,Cr,Crazing,0,train,True,False,False
+Cr_268.bmp,Cr,Crazing,0,train,True,False,False
+Cr_269.bmp,Cr,Crazing,0,val,False,False,False
+Cr_27.bmp,Cr,Crazing,0,train,True,False,False
+Cr_270.bmp,Cr,Crazing,0,val,False,False,False
+Cr_271.bmp,Cr,Crazing,0,val,False,False,False
+Cr_272.bmp,Cr,Crazing,0,val,False,False,False
+Cr_273.bmp,Cr,Crazing,0,val,False,False,False
+Cr_274.bmp,Cr,Crazing,0,val,False,False,False
+Cr_275.bmp,Cr,Crazing,0,test,False,False,False
+Cr_276.bmp,Cr,Crazing,0,test,False,False,False
+Cr_277.bmp,Cr,Crazing,0,val,False,False,False
+Cr_278.bmp,Cr,Crazing,0,val,False,False,False
+Cr_279.bmp,Cr,Crazing,0,val,False,False,False
+Cr_28.bmp,Cr,Crazing,0,train,True,False,False
+Cr_280.bmp,Cr,Crazing,0,val,False,False,False
+Cr_281.bmp,Cr,Crazing,0,train,True,True,False
+Cr_282.bmp,Cr,Crazing,0,train,True,False,False
+Cr_283.bmp,Cr,Crazing,0,val,False,False,False
+Cr_284.bmp,Cr,Crazing,0,train,False,False,False
+Cr_285.bmp,Cr,Crazing,0,train,False,False,False
+Cr_286.bmp,Cr,Crazing,0,train,True,False,False
+Cr_287.bmp,Cr,Crazing,0,test,False,False,False
+Cr_288.bmp,Cr,Crazing,0,train,True,True,False
+Cr_289.bmp,Cr,Crazing,0,train,False,False,False
+Cr_29.bmp,Cr,Crazing,0,train,False,False,False
+Cr_290.bmp,Cr,Crazing,0,train,True,True,False
+Cr_291.bmp,Cr,Crazing,0,train,False,False,False
+Cr_292.bmp,Cr,Crazing,0,train,False,False,False
+Cr_293.bmp,Cr,Crazing,0,train,False,False,False
+Cr_294.bmp,Cr,Crazing,0,train,False,False,False
+Cr_295.bmp,Cr,Crazing,0,train,True,True,False
+Cr_296.bmp,Cr,Crazing,0,train,True,True,False
+Cr_297.bmp,Cr,Crazing,0,train,False,False,False
+Cr_298.bmp,Cr,Crazing,0,test,False,False,False
+Cr_299.bmp,Cr,Crazing,0,test,False,False,False
+Cr_3.bmp,Cr,Crazing,0,train,False,False,False
+Cr_30.bmp,Cr,Crazing,0,train,True,True,False
+Cr_300.bmp,Cr,Crazing,0,val,False,False,False
+Cr_31.bmp,Cr,Crazing,0,train,False,False,False
+Cr_32.bmp,Cr,Crazing,0,train,False,False,False
+Cr_33.bmp,Cr,Crazing,0,train,True,True,False
+Cr_34.bmp,Cr,Crazing,0,train,False,False,False
+Cr_35.bmp,Cr,Crazing,0,train,False,False,False
+Cr_36.bmp,Cr,Crazing,0,train,True,True,False
+Cr_37.bmp,Cr,Crazing,0,train,False,False,False
+Cr_38.bmp,Cr,Crazing,0,train,True,False,False
+Cr_39.bmp,Cr,Crazing,0,train,True,True,False
+Cr_4.bmp,Cr,Crazing,0,train,False,False,False
+Cr_40.bmp,Cr,Crazing,0,train,True,False,False
+Cr_41.bmp,Cr,Crazing,0,test,False,False,False
+Cr_42.bmp,Cr,Crazing,0,train,False,False,False
+Cr_43.bmp,Cr,Crazing,0,test,False,False,False
+Cr_44.bmp,Cr,Crazing,0,test,False,False,False
+Cr_45.bmp,Cr,Crazing,0,train,True,True,False
+Cr_46.bmp,Cr,Crazing,0,train,True,True,False
+Cr_47.bmp,Cr,Crazing,0,train,False,False,False
+Cr_48.bmp,Cr,Crazing,0,train,False,False,False
+Cr_49.bmp,Cr,Crazing,0,train,False,False,False
+Cr_5.bmp,Cr,Crazing,0,train,False,False,False
+Cr_50.bmp,Cr,Crazing,0,train,True,False,False
+Cr_51.bmp,Cr,Crazing,0,test,False,False,False
+Cr_52.bmp,Cr,Crazing,0,test,False,False,False
+Cr_53.bmp,Cr,Crazing,0,train,False,False,False
+Cr_54.bmp,Cr,Crazing,0,test,False,False,False
+Cr_55.bmp,Cr,Crazing,0,train,True,True,False
+Cr_56.bmp,Cr,Crazing,0,train,False,False,False
+Cr_57.bmp,Cr,Crazing,0,train,True,True,False
+Cr_58.bmp,Cr,Crazing,0,train,True,True,False
+Cr_59.bmp,Cr,Crazing,0,test,False,False,False
+Cr_6.bmp,Cr,Crazing,0,train,False,False,False
+Cr_60.bmp,Cr,Crazing,0,train,False,False,False
+Cr_61.bmp,Cr,Crazing,0,train,False,False,False
+Cr_62.bmp,Cr,Crazing,0,test,False,False,False
+Cr_63.bmp,Cr,Crazing,0,val,False,False,False
+Cr_64.bmp,Cr,Crazing,0,val,False,False,False
+Cr_65.bmp,Cr,Crazing,0,test,False,False,False
+Cr_66.bmp,Cr,Crazing,0,train,True,True,False
+Cr_67.bmp,Cr,Crazing,0,train,False,False,False
+Cr_68.bmp,Cr,Crazing,0,val,False,False,False
+Cr_69.bmp,Cr,Crazing,0,train,False,False,False
+Cr_7.bmp,Cr,Crazing,0,train,False,False,False
+Cr_70.bmp,Cr,Crazing,0,train,False,False,False
+Cr_71.bmp,Cr,Crazing,0,train,True,True,False
+Cr_72.bmp,Cr,Crazing,0,val,False,False,False
+Cr_73.bmp,Cr,Crazing,0,test,False,False,False
+Cr_74.bmp,Cr,Crazing,0,train,False,False,False
+Cr_75.bmp,Cr,Crazing,0,train,False,False,False
+Cr_76.bmp,Cr,Crazing,0,test,False,False,False
+Cr_77.bmp,Cr,Crazing,0,test,False,False,False
+Cr_78.bmp,Cr,Crazing,0,train,False,False,False
+Cr_79.bmp,Cr,Crazing,0,train,True,True,False
+Cr_8.bmp,Cr,Crazing,0,train,True,True,False
+Cr_80.bmp,Cr,Crazing,0,train,False,False,False
+Cr_81.bmp,Cr,Crazing,0,train,True,True,False
+Cr_82.bmp,Cr,Crazing,0,train,True,True,False
+Cr_83.bmp,Cr,Crazing,0,train,False,False,False
+Cr_84.bmp,Cr,Crazing,0,train,False,False,False
+Cr_85.bmp,Cr,Crazing,0,train,True,False,False
+Cr_86.bmp,Cr,Crazing,0,train,True,False,False
+Cr_87.bmp,Cr,Crazing,0,train,True,False,False
+Cr_88.bmp,Cr,Crazing,0,train,False,False,False
+Cr_89.bmp,Cr,Crazing,0,train,True,True,False
+Cr_9.bmp,Cr,Crazing,0,train,True,False,False
+Cr_90.bmp,Cr,Crazing,0,test,False,False,False
+Cr_91.bmp,Cr,Crazing,0,train,False,False,False
+Cr_92.bmp,Cr,Crazing,0,test,False,False,False
+Cr_93.bmp,Cr,Crazing,0,test,False,False,False
+Cr_94.bmp,Cr,Crazing,0,test,False,False,False
+Cr_95.bmp,Cr,Crazing,0,test,False,False,False
+Cr_96.bmp,Cr,Crazing,0,test,False,False,False
+Cr_97.bmp,Cr,Crazing,0,test,False,False,False
+Cr_98.bmp,Cr,Crazing,0,test,False,False,False
+Cr_99.bmp,Cr,Crazing,0,test,False,False,False
 In_1.bmp,In,Inclusion,1,train,True,False,False
-In_70.bmp,In,Inclusion,1,train,False,False,False
-In_74.bmp,In,Inclusion,1,train,True,True,False
-In_19.bmp,In,Inclusion,1,train,True,True,False
-In_62.bmp,In,Inclusion,1,train,False,False,False
-In_59.bmp,In,Inclusion,1,train,False,False,False
-In_253.bmp,In,Inclusion,1,train,False,False,False
-In_188.bmp,In,Inclusion,1,train,False,False,False
-In_131.bmp,In,Inclusion,1,train,True,True,False
-In_154.bmp,In,Inclusion,1,train,True,False,False
-In_234.bmp,In,Inclusion,1,train,False,False,False
-In_41.bmp,In,Inclusion,1,train,True,True,False
-In_281.bmp,In,Inclusion,1,train,False,False,False
-In_47.bmp,In,Inclusion,1,train,True,True,False
-In_109.bmp,In,Inclusion,1,train,True,True,False
-In_96.bmp,In,Inclusion,1,train,True,False,False
-In_7.bmp,In,Inclusion,1,train,True,True,False
-In_123.bmp,In,Inclusion,1,train,False,False,False
-In_297.bmp,In,Inclusion,1,train,False,False,False
-In_102.bmp,In,Inclusion,1,train,False,False,False
-In_209.bmp,In,Inclusion,1,train,False,False,False
-In_128.bmp,In,Inclusion,1,train,False,False,False
-In_283.bmp,In,Inclusion,1,train,False,False,False
-In_245.bmp,In,Inclusion,1,train,False,False,False
-In_288.bmp,In,Inclusion,1,train,False,False,False
-In_86.bmp,In,Inclusion,1,train,True,True,False
-In_223.bmp,In,Inclusion,1,train,True,False,False
-In_155.bmp,In,Inclusion,1,train,False,False,False
-In_220.bmp,In,Inclusion,1,train,False,False,False
-In_214.bmp,In,Inclusion,1,train,True,False,False
-In_90.bmp,In,Inclusion,1,train,True,True,False
-In_106.bmp,In,Inclusion,1,train,False,False,False
-In_162.bmp,In,Inclusion,1,train,False,False,False
-In_67.bmp,In,Inclusion,1,train,True,True,False
-In_157.bmp,In,Inclusion,1,train,False,False,False
-In_139.bmp,In,Inclusion,1,train,True,False,False
-In_80.bmp,In,Inclusion,1,train,False,False,False
-In_24.bmp,In,Inclusion,1,train,False,False,False
-In_135.bmp,In,Inclusion,1,train,True,False,False
-In_21.bmp,In,Inclusion,1,train,False,False,False
-In_77.bmp,In,Inclusion,1,train,True,True,False
-In_294.bmp,In,Inclusion,1,train,False,False,False
-In_237.bmp,In,Inclusion,1,train,False,False,False
-In_12.bmp,In,Inclusion,1,train,False,False,False
-In_64.bmp,In,Inclusion,1,train,False,False,False
-In_199.bmp,In,Inclusion,1,train,True,True,False
-In_172.bmp,In,Inclusion,1,train,False,False,False
-In_286.bmp,In,Inclusion,1,train,False,False,False
-In_290.bmp,In,Inclusion,1,train,False,False,False
-In_134.bmp,In,Inclusion,1,train,False,False,False
-In_45.bmp,In,Inclusion,1,train,True,False,False
-In_91.bmp,In,Inclusion,1,train,True,False,False
-In_61.bmp,In,Inclusion,1,train,False,False,False
-In_279.bmp,In,Inclusion,1,train,False,False,False
-In_111.bmp,In,Inclusion,1,train,True,False,False
-In_141.bmp,In,Inclusion,1,train,False,False,False
-In_184.bmp,In,Inclusion,1,train,False,False,False
-In_66.bmp,In,Inclusion,1,train,True,True,False
-In_33.bmp,In,Inclusion,1,train,True,True,False
-In_75.bmp,In,Inclusion,1,train,False,False,False
-In_280.bmp,In,Inclusion,1,train,True,True,False
-In_244.bmp,In,Inclusion,1,train,True,False,False
-In_138.bmp,In,Inclusion,1,train,False,False,False
-In_295.bmp,In,Inclusion,1,train,True,True,False
-In_23.bmp,In,Inclusion,1,train,False,False,False
-In_270.bmp,In,Inclusion,1,train,True,False,False
-In_298.bmp,In,Inclusion,1,train,True,False,False
-In_55.bmp,In,Inclusion,1,train,False,False,False
-In_101.bmp,In,Inclusion,1,train,False,False,False
-In_194.bmp,In,Inclusion,1,train,False,False,False
-In_147.bmp,In,Inclusion,1,train,True,False,False
-In_219.bmp,In,Inclusion,1,train,False,False,False
 In_10.bmp,In,Inclusion,1,train,False,False,False
-In_217.bmp,In,Inclusion,1,train,False,False,False
-In_192.bmp,In,Inclusion,1,train,True,True,False
-In_143.bmp,In,Inclusion,1,train,True,False,False
-In_171.bmp,In,Inclusion,1,train,False,False,False
-In_284.bmp,In,Inclusion,1,train,False,False,False
-In_13.bmp,In,Inclusion,1,train,True,False,False
-In_181.bmp,In,Inclusion,1,train,False,False,False
-In_146.bmp,In,Inclusion,1,train,False,False,False
-In_46.bmp,In,Inclusion,1,train,True,True,False
-In_110.bmp,In,Inclusion,1,train,False,False,False
-In_179.bmp,In,Inclusion,1,train,False,False,False
-In_249.bmp,In,Inclusion,1,train,False,False,False
-In_94.bmp,In,Inclusion,1,train,True,False,False
-In_22.bmp,In,Inclusion,1,train,False,False,False
-In_88.bmp,In,Inclusion,1,train,True,False,False
-In_48.bmp,In,Inclusion,1,train,False,False,False
-In_148.bmp,In,Inclusion,1,train,True,True,False
-In_144.bmp,In,Inclusion,1,train,True,False,False
-In_256.bmp,In,Inclusion,1,train,False,False,False
-In_27.bmp,In,Inclusion,1,train,False,False,False
-In_98.bmp,In,Inclusion,1,train,False,False,False
-In_268.bmp,In,Inclusion,1,train,False,False,False
-In_251.bmp,In,Inclusion,1,train,False,False,False
-In_151.bmp,In,Inclusion,1,train,True,False,False
-In_142.bmp,In,Inclusion,1,train,False,False,False
-In_40.bmp,In,Inclusion,1,train,True,True,False
-In_56.bmp,In,Inclusion,1,train,False,False,False
-In_118.bmp,In,Inclusion,1,train,True,True,False
-In_243.bmp,In,Inclusion,1,train,False,False,False
-In_78.bmp,In,Inclusion,1,train,True,True,False
-In_271.bmp,In,Inclusion,1,train,False,False,False
-In_60.bmp,In,Inclusion,1,train,False,False,False
-In_233.bmp,In,Inclusion,1,train,True,True,False
-In_216.bmp,In,Inclusion,1,train,False,False,False
-In_235.bmp,In,Inclusion,1,train,False,False,False
-In_189.bmp,In,Inclusion,1,train,False,False,False
-In_178.bmp,In,Inclusion,1,train,True,False,False
-In_292.bmp,In,Inclusion,1,train,False,False,False
-In_208.bmp,In,Inclusion,1,train,False,False,False
-In_99.bmp,In,Inclusion,1,train,True,True,False
-In_117.bmp,In,Inclusion,1,train,False,False,False
-In_269.bmp,In,Inclusion,1,train,True,True,False
-In_163.bmp,In,Inclusion,1,train,False,False,False
-In_195.bmp,In,Inclusion,1,train,False,False,False
-In_72.bmp,In,Inclusion,1,train,False,False,False
-In_191.bmp,In,Inclusion,1,train,False,False,False
-In_14.bmp,In,Inclusion,1,val,False,False,False
-In_193.bmp,In,Inclusion,1,val,False,False,False
+In_100.bmp,In,Inclusion,1,train,False,False,False
+In_101.bmp,In,Inclusion,1,train,True,False,False
+In_102.bmp,In,Inclusion,1,train,True,True,False
+In_103.bmp,In,Inclusion,1,train,True,False,False
+In_104.bmp,In,Inclusion,1,train,False,False,False
+In_105.bmp,In,Inclusion,1,train,False,False,False
+In_106.bmp,In,Inclusion,1,train,False,False,False
 In_107.bmp,In,Inclusion,1,val,False,False,False
-In_29.bmp,In,Inclusion,1,val,False,False,False
-In_140.bmp,In,Inclusion,1,val,False,False,False
-In_103.bmp,In,Inclusion,1,val,False,False,False
-In_164.bmp,In,Inclusion,1,val,False,False,False
-In_276.bmp,In,Inclusion,1,val,False,False,False
-In_255.bmp,In,Inclusion,1,val,False,False,False
-In_105.bmp,In,Inclusion,1,val,False,False,False
-In_246.bmp,In,Inclusion,1,val,False,False,False
-In_108.bmp,In,Inclusion,1,val,False,False,False
-In_97.bmp,In,Inclusion,1,val,False,False,False
-In_153.bmp,In,Inclusion,1,val,False,False,False
-In_261.bmp,In,Inclusion,1,val,False,False,False
-In_4.bmp,In,Inclusion,1,val,False,False,False
-In_152.bmp,In,Inclusion,1,val,False,False,False
-In_112.bmp,In,Inclusion,1,val,False,False,False
-In_299.bmp,In,Inclusion,1,val,False,False,False
-In_36.bmp,In,Inclusion,1,val,False,False,False
-In_168.bmp,In,Inclusion,1,val,False,False,False
-In_272.bmp,In,Inclusion,1,val,False,False,False
-In_2.bmp,In,Inclusion,1,val,False,False,False
-In_89.bmp,In,Inclusion,1,val,False,False,False
-In_182.bmp,In,Inclusion,1,val,False,False,False
-In_129.bmp,In,Inclusion,1,val,False,False,False
-In_201.bmp,In,Inclusion,1,val,False,False,False
-In_121.bmp,In,Inclusion,1,val,False,False,False
-In_266.bmp,In,Inclusion,1,val,False,False,False
-In_175.bmp,In,Inclusion,1,val,False,False,False
-In_180.bmp,In,Inclusion,1,val,False,False,False
-In_43.bmp,In,Inclusion,1,val,False,False,False
-In_69.bmp,In,Inclusion,1,val,False,False,False
-In_44.bmp,In,Inclusion,1,val,False,False,False
-In_200.bmp,In,Inclusion,1,val,False,False,False
-In_236.bmp,In,Inclusion,1,val,False,False,False
-In_54.bmp,In,Inclusion,1,val,False,False,False
-In_210.bmp,In,Inclusion,1,val,False,False,False
-In_215.bmp,In,Inclusion,1,val,False,False,False
-In_116.bmp,In,Inclusion,1,val,False,False,False
-In_17.bmp,In,Inclusion,1,val,False,False,False
-In_38.bmp,In,Inclusion,1,val,False,False,False
-In_212.bmp,In,Inclusion,1,val,False,False,False
-In_263.bmp,In,Inclusion,1,val,False,False,False
-In_229.bmp,In,Inclusion,1,val,False,False,False
-In_183.bmp,In,Inclusion,1,test,False,False,False
-In_53.bmp,In,Inclusion,1,test,False,False,False
-In_8.bmp,In,Inclusion,1,test,False,False,False
-In_197.bmp,In,Inclusion,1,test,False,False,False
-In_282.bmp,In,Inclusion,1,test,False,False,False
-In_82.bmp,In,Inclusion,1,test,False,False,False
-In_165.bmp,In,Inclusion,1,test,False,False,False
-In_126.bmp,In,Inclusion,1,test,False,False,False
-In_42.bmp,In,Inclusion,1,test,False,False,False
-In_169.bmp,In,Inclusion,1,test,False,False,False
-In_238.bmp,In,Inclusion,1,test,False,False,False
-In_206.bmp,In,Inclusion,1,test,False,False,False
-In_187.bmp,In,Inclusion,1,test,False,False,False
-In_205.bmp,In,Inclusion,1,test,False,False,False
-In_296.bmp,In,Inclusion,1,test,False,False,False
-In_39.bmp,In,Inclusion,1,test,False,False,False
-In_232.bmp,In,Inclusion,1,test,False,False,False
-In_240.bmp,In,Inclusion,1,test,False,False,False
-In_37.bmp,In,Inclusion,1,test,False,False,False
-In_104.bmp,In,Inclusion,1,test,False,False,False
-In_273.bmp,In,Inclusion,1,test,False,False,False
-In_267.bmp,In,Inclusion,1,test,False,False,False
-In_173.bmp,In,Inclusion,1,test,False,False,False
-In_114.bmp,In,Inclusion,1,test,False,False,False
-In_120.bmp,In,Inclusion,1,test,False,False,False
-In_150.bmp,In,Inclusion,1,test,False,False,False
-In_119.bmp,In,Inclusion,1,test,False,False,False
-In_6.bmp,In,Inclusion,1,test,False,False,False
-In_247.bmp,In,Inclusion,1,test,False,False,False
-In_83.bmp,In,Inclusion,1,test,False,False,False
-In_257.bmp,In,Inclusion,1,test,False,False,False
-In_15.bmp,In,Inclusion,1,test,False,False,False
-In_32.bmp,In,Inclusion,1,test,False,False,False
-In_87.bmp,In,Inclusion,1,test,False,False,False
-In_35.bmp,In,Inclusion,1,test,False,False,False
-In_9.bmp,In,Inclusion,1,test,False,False,False
-In_156.bmp,In,Inclusion,1,test,False,False,False
-In_293.bmp,In,Inclusion,1,test,False,False,False
-In_198.bmp,In,Inclusion,1,test,False,False,False
-In_159.bmp,In,Inclusion,1,test,False,False,False
-In_95.bmp,In,Inclusion,1,test,False,False,False
-In_248.bmp,In,Inclusion,1,test,False,False,False
-In_170.bmp,In,Inclusion,1,test,False,False,False
+In_108.bmp,In,Inclusion,1,train,True,True,False
+In_109.bmp,In,Inclusion,1,train,False,False,False
+In_11.bmp,In,Inclusion,1,val,False,False,False
+In_110.bmp,In,Inclusion,1,train,True,True,False
+In_111.bmp,In,Inclusion,1,train,True,False,False
+In_112.bmp,In,Inclusion,1,train,True,True,False
+In_113.bmp,In,Inclusion,1,train,True,True,False
+In_114.bmp,In,Inclusion,1,train,True,True,False
+In_115.bmp,In,Inclusion,1,train,True,False,False
+In_116.bmp,In,Inclusion,1,train,True,False,False
+In_117.bmp,In,Inclusion,1,train,False,False,False
+In_118.bmp,In,Inclusion,1,train,True,False,False
+In_119.bmp,In,Inclusion,1,train,False,False,False
+In_12.bmp,In,Inclusion,1,val,False,False,False
+In_120.bmp,In,Inclusion,1,train,False,False,False
+In_121.bmp,In,Inclusion,1,train,True,False,False
+In_122.bmp,In,Inclusion,1,train,False,False,False
+In_123.bmp,In,Inclusion,1,train,True,False,False
+In_124.bmp,In,Inclusion,1,train,True,False,False
+In_125.bmp,In,Inclusion,1,train,False,False,False
+In_126.bmp,In,Inclusion,1,train,False,False,False
+In_127.bmp,In,Inclusion,1,train,True,True,False
+In_128.bmp,In,Inclusion,1,train,False,False,False
+In_129.bmp,In,Inclusion,1,train,True,True,False
+In_13.bmp,In,Inclusion,1,val,False,False,False
+In_130.bmp,In,Inclusion,1,train,True,False,False
+In_131.bmp,In,Inclusion,1,train,False,False,False
+In_132.bmp,In,Inclusion,1,train,True,True,False
+In_133.bmp,In,Inclusion,1,train,True,False,False
+In_134.bmp,In,Inclusion,1,train,True,False,False
+In_135.bmp,In,Inclusion,1,train,False,False,False
+In_136.bmp,In,Inclusion,1,test,False,False,False
 In_137.bmp,In,Inclusion,1,test,False,False,False
-In_167.bmp,In,Inclusion,1,test,False,False,False
-Pa_101.bmp,Pa,Patches,2,train,False,False,True
-Pa_105.bmp,Pa,Patches,2,train,False,False,True
-Pa_31.bmp,Pa,Patches,2,train,True,True,False
-Pa_162.bmp,Pa,Patches,2,train,False,False,False
-Pa_30.bmp,Pa,Patches,2,train,True,False,False
-Pa_134.bmp,Pa,Patches,2,train,True,True,False
-Pa_115.bmp,Pa,Patches,2,train,True,True,False
-Pa_208.bmp,Pa,Patches,2,train,False,False,False
-Pa_49.bmp,Pa,Patches,2,train,True,False,False
-Pa_72.bmp,Pa,Patches,2,train,False,False,False
-Pa_161.bmp,Pa,Patches,2,train,True,False,False
-Pa_192.bmp,Pa,Patches,2,train,False,False,False
-Pa_163.bmp,Pa,Patches,2,train,True,False,False
-Pa_129.bmp,Pa,Patches,2,train,True,False,False
-Pa_267.bmp,Pa,Patches,2,train,True,True,False
-Pa_234.bmp,Pa,Patches,2,train,False,False,False
-Pa_300.bmp,Pa,Patches,2,train,True,False,False
-Pa_203.bmp,Pa,Patches,2,train,True,False,False
-Pa_117.bmp,Pa,Patches,2,train,True,False,False
-Pa_261.bmp,Pa,Patches,2,train,True,True,False
-Pa_188.bmp,Pa,Patches,2,train,False,False,False
-Pa_249.bmp,Pa,Patches,2,train,False,False,False
-Pa_92.bmp,Pa,Patches,2,train,False,False,False
-Pa_179.bmp,Pa,Patches,2,train,False,False,False
-Pa_51.bmp,Pa,Patches,2,train,True,False,False
-Pa_23.bmp,Pa,Patches,2,train,True,True,False
-Pa_285.bmp,Pa,Patches,2,train,True,True,False
-Pa_212.bmp,Pa,Patches,2,train,True,False,False
-Pa_226.bmp,Pa,Patches,2,train,False,False,False
-Pa_238.bmp,Pa,Patches,2,train,True,False,False
-Pa_284.bmp,Pa,Patches,2,train,True,True,False
-Pa_150.bmp,Pa,Patches,2,train,True,True,False
-Pa_28.bmp,Pa,Patches,2,train,False,False,False
-Pa_264.bmp,Pa,Patches,2,train,False,False,False
-Pa_262.bmp,Pa,Patches,2,train,False,False,False
-Pa_224.bmp,Pa,Patches,2,train,False,False,False
-Pa_56.bmp,Pa,Patches,2,train,False,False,False
-Pa_135.bmp,Pa,Patches,2,train,True,False,False
-Pa_213.bmp,Pa,Patches,2,train,False,False,False
-Pa_274.bmp,Pa,Patches,2,train,True,True,False
-Pa_68.bmp,Pa,Patches,2,train,True,True,False
-Pa_283.bmp,Pa,Patches,2,train,True,False,False
-Pa_201.bmp,Pa,Patches,2,train,False,False,False
-Pa_25.bmp,Pa,Patches,2,train,False,False,False
-Pa_206.bmp,Pa,Patches,2,train,True,True,False
-Pa_79.bmp,Pa,Patches,2,train,False,False,False
-Pa_73.bmp,Pa,Patches,2,train,False,False,False
-Pa_50.bmp,Pa,Patches,2,train,False,False,False
-Pa_259.bmp,Pa,Patches,2,train,False,False,False
-Pa_100.bmp,Pa,Patches,2,train,True,True,False
-Pa_204.bmp,Pa,Patches,2,train,True,True,False
-Pa_26.bmp,Pa,Patches,2,train,True,False,False
-Pa_263.bmp,Pa,Patches,2,train,True,False,False
-Pa_209.bmp,Pa,Patches,2,train,True,True,False
-Pa_33.bmp,Pa,Patches,2,train,True,False,False
-Pa_63.bmp,Pa,Patches,2,train,True,True,False
-Pa_215.bmp,Pa,Patches,2,train,True,False,False
-Pa_168.bmp,Pa,Patches,2,train,False,False,False
-Pa_127.bmp,Pa,Patches,2,train,True,False,False
-Pa_176.bmp,Pa,Patches,2,train,True,True,False
-Pa_47.bmp,Pa,Patches,2,train,True,False,False
-Pa_198.bmp,Pa,Patches,2,train,False,False,False
-Pa_89.bmp,Pa,Patches,2,train,True,True,False
-Pa_295.bmp,Pa,Patches,2,train,False,False,False
-Pa_55.bmp,Pa,Patches,2,train,False,False,False
-Pa_298.bmp,Pa,Patches,2,train,True,True,False
-Pa_293.bmp,Pa,Patches,2,train,False,False,False
-Pa_16.bmp,Pa,Patches,2,train,True,True,False
-Pa_277.bmp,Pa,Patches,2,train,False,False,False
-Pa_178.bmp,Pa,Patches,2,train,True,True,False
-Pa_290.bmp,Pa,Patches,2,train,True,False,False
-Pa_111.bmp,Pa,Patches,2,train,True,False,False
-Pa_132.bmp,Pa,Patches,2,train,False,False,False
-Pa_126.bmp,Pa,Patches,2,train,False,False,False
-Pa_229.bmp,Pa,Patches,2,train,False,False,False
-Pa_95.bmp,Pa,Patches,2,train,False,False,False
-Pa_57.bmp,Pa,Patches,2,train,True,True,False
-Pa_251.bmp,Pa,Patches,2,train,True,False,False
-Pa_147.bmp,Pa,Patches,2,train,True,False,False
-Pa_187.bmp,Pa,Patches,2,train,False,False,False
-Pa_38.bmp,Pa,Patches,2,train,False,False,False
-Pa_65.bmp,Pa,Patches,2,train,False,False,False
-Pa_138.bmp,Pa,Patches,2,train,True,True,False
-Pa_181.bmp,Pa,Patches,2,train,False,False,False
-Pa_37.bmp,Pa,Patches,2,train,False,False,False
-Pa_223.bmp,Pa,Patches,2,train,False,False,False
-Pa_124.bmp,Pa,Patches,2,train,True,False,False
-Pa_93.bmp,Pa,Patches,2,train,True,True,False
-Pa_228.bmp,Pa,Patches,2,train,False,False,False
-Pa_279.bmp,Pa,Patches,2,train,False,False,False
-Pa_1.bmp,Pa,Patches,2,train,True,True,False
-Pa_70.bmp,Pa,Patches,2,train,True,False,False
-Pa_76.bmp,Pa,Patches,2,train,False,False,False
-Pa_191.bmp,Pa,Patches,2,train,False,False,False
-Pa_86.bmp,Pa,Patches,2,train,False,False,False
-Pa_81.bmp,Pa,Patches,2,train,False,False,False
-Pa_255.bmp,Pa,Patches,2,train,True,True,False
-Pa_19.bmp,Pa,Patches,2,train,True,True,False
-Pa_133.bmp,Pa,Patches,2,train,False,False,False
-Pa_156.bmp,Pa,Patches,2,train,False,False,False
-Pa_236.bmp,Pa,Patches,2,train,False,False,False
-Pa_40.bmp,Pa,Patches,2,train,True,False,False
-Pa_39.bmp,Pa,Patches,2,train,False,False,False
-Pa_46.bmp,Pa,Patches,2,train,True,False,False
-Pa_110.bmp,Pa,Patches,2,train,False,False,False
-Pa_96.bmp,Pa,Patches,2,train,True,False,False
-Pa_7.bmp,Pa,Patches,2,train,True,True,False
-Pa_125.bmp,Pa,Patches,2,train,True,True,False
-Pa_299.bmp,Pa,Patches,2,train,True,False,False
-Pa_103.bmp,Pa,Patches,2,train,True,False,False
-Pa_210.bmp,Pa,Patches,2,train,True,True,False
-Pa_13.bmp,Pa,Patches,2,train,False,False,False
-Pa_45.bmp,Pa,Patches,2,train,False,False,False
-Pa_247.bmp,Pa,Patches,2,train,False,False,False
-Pa_287.bmp,Pa,Patches,2,train,False,False,False
-Pa_60.bmp,Pa,Patches,2,train,True,True,False
-Pa_225.bmp,Pa,Patches,2,train,False,False,False
-Pa_157.bmp,Pa,Patches,2,train,False,False,False
-Pa_222.bmp,Pa,Patches,2,train,True,False,False
-Pa_216.bmp,Pa,Patches,2,train,False,False,False
-Pa_90.bmp,Pa,Patches,2,train,False,False,False
-Pa_108.bmp,Pa,Patches,2,train,False,False,False
-Pa_164.bmp,Pa,Patches,2,train,True,True,False
-Pa_67.bmp,Pa,Patches,2,train,False,False,False
-Pa_159.bmp,Pa,Patches,2,train,False,False,False
-Pa_140.bmp,Pa,Patches,2,train,False,False,False
-Pa_4.bmp,Pa,Patches,2,train,True,True,False
-Pa_241.bmp,Pa,Patches,2,train,False,False,False
-Pa_137.bmp,Pa,Patches,2,train,False,False,False
-Pa_211.bmp,Pa,Patches,2,train,False,False,False
-Pa_77.bmp,Pa,Patches,2,train,True,False,False
-Pa_296.bmp,Pa,Patches,2,train,True,False,False
-Pa_239.bmp,Pa,Patches,2,train,True,False,False
-Pa_121.bmp,Pa,Patches,2,train,True,True,False
-Pa_64.bmp,Pa,Patches,2,train,True,False,False
-Pa_20.bmp,Pa,Patches,2,train,True,False,False
-Pa_174.bmp,Pa,Patches,2,train,True,True,False
-Pa_288.bmp,Pa,Patches,2,train,False,False,False
-Pa_292.bmp,Pa,Patches,2,train,False,False,False
-Pa_136.bmp,Pa,Patches,2,train,False,False,False
-Pa_44.bmp,Pa,Patches,2,train,False,False,False
-Pa_91.bmp,Pa,Patches,2,train,False,False,False
-Pa_61.bmp,Pa,Patches,2,train,True,True,False
-Pa_280.bmp,Pa,Patches,2,train,False,False,False
-Pa_113.bmp,Pa,Patches,2,train,False,False,False
-Pa_143.bmp,Pa,Patches,2,train,True,False,False
-Pa_186.bmp,Pa,Patches,2,train,False,False,False
-Pa_66.bmp,Pa,Patches,2,train,True,False,False
-Pa_35.bmp,Pa,Patches,2,train,True,False,False
-Pa_75.bmp,Pa,Patches,2,train,True,True,False
-Pa_282.bmp,Pa,Patches,2,train,True,True,False
-Pa_246.bmp,Pa,Patches,2,train,False,False,False
-Pa_14.bmp,Pa,Patches,2,train,False,False,False
-Pa_297.bmp,Pa,Patches,2,train,False,False,False
-Pa_231.bmp,Pa,Patches,2,train,True,True,False
-Pa_272.bmp,Pa,Patches,2,train,True,False,False
-Pa_3.bmp,Pa,Patches,2,train,True,False,False
-Pa_54.bmp,Pa,Patches,2,train,True,True,False
-Pa_102.bmp,Pa,Patches,2,train,True,False,False
-Pa_196.bmp,Pa,Patches,2,train,True,False,False
-Pa_149.bmp,Pa,Patches,2,train,True,True,False
-Pa_220.bmp,Pa,Patches,2,train,True,True,False
-Pa_10.bmp,Pa,Patches,2,train,False,False,False
-Pa_219.bmp,Pa,Patches,2,train,True,False,False
-Pa_194.bmp,Pa,Patches,2,train,True,True,False
-Pa_145.bmp,Pa,Patches,2,train,True,False,False
-Pa_248.bmp,Pa,Patches,2,train,True,True,False
-Pa_173.bmp,Pa,Patches,2,train,False,False,False
-Pa_286.bmp,Pa,Patches,2,train,True,False,False
-Pa_131.bmp,Pa,Patches,2,train,True,True,False
-Pa_183.bmp,Pa,Patches,2,train,True,True,False
-Pa_148.bmp,Pa,Patches,2,train,True,True,False
-Pa_48.bmp,Pa,Patches,2,train,False,False,False
-Pa_112.bmp,Pa,Patches,2,train,False,False,False
-Pa_180.bmp,Pa,Patches,2,train,False,False,False
-Pa_250.bmp,Pa,Patches,2,train,False,False,False
-Pa_94.bmp,Pa,Patches,2,train,False,False,False
-Pa_221.bmp,Pa,Patches,2,train,False,False,False
-Pa_88.bmp,Pa,Patches,2,train,False,False,False
-Pa_5.bmp,Pa,Patches,2,train,True,True,False
-Pa_15.bmp,Pa,Patches,2,train,False,False,False
-Pa_146.bmp,Pa,Patches,2,train,True,False,False
-Pa_258.bmp,Pa,Patches,2,train,True,True,False
-Pa_271.bmp,Pa,Patches,2,train,True,False,False
-Pa_98.bmp,Pa,Patches,2,train,False,False,False
-Pa_27.bmp,Pa,Patches,2,train,False,False,False
-Pa_253.bmp,Pa,Patches,2,train,False,False,False
-Pa_153.bmp,Pa,Patches,2,train,True,False,False
-Pa_144.bmp,Pa,Patches,2,train,False,False,False
-Pa_42.bmp,Pa,Patches,2,train,False,False,False
-Pa_58.bmp,Pa,Patches,2,train,False,False,False
-Pa_12.bmp,Pa,Patches,2,train,False,False,False
-Pa_245.bmp,Pa,Patches,2,train,False,False,False
-Pa_8.bmp,Pa,Patches,2,train,True,True,False
-Pa_273.bmp,Pa,Patches,2,train,False,False,False
-Pa_62.bmp,Pa,Patches,2,train,False,False,False
-Pa_235.bmp,Pa,Patches,2,train,True,False,False
-Pa_218.bmp,Pa,Patches,2,train,True,False,False
-Pa_237.bmp,Pa,Patches,2,train,False,False,False
-Pa_190.bmp,Pa,Patches,2,train,True,True,False
-Pa_18.bmp,Pa,Patches,2,train,False,False,False
-Pa_294.bmp,Pa,Patches,2,train,True,False,False
-Pa_21.bmp,Pa,Patches,2,train,True,True,False
-Pa_99.bmp,Pa,Patches,2,train,True,False,False
-Pa_119.bmp,Pa,Patches,2,train,False,False,False
-Pa_270.bmp,Pa,Patches,2,train,False,False,False
-Pa_165.bmp,Pa,Patches,2,train,False,False,False
-Pa_197.bmp,Pa,Patches,2,train,False,False,False
-Pa_74.bmp,Pa,Patches,2,train,False,False,False
-Pa_193.bmp,Pa,Patches,2,train,False,False,False
-Pa_24.bmp,Pa,Patches,2,val,False,False,False
-Pa_139.bmp,Pa,Patches,2,val,False,False,False
-Pa_109.bmp,Pa,Patches,2,val,False,False,False
-Pa_199.bmp,Pa,Patches,2,val,False,False,False
-Pa_200.bmp,Pa,Patches,2,val,False,False,False
-Pa_104.bmp,Pa,Patches,2,val,False,False,False
-Pa_114.bmp,Pa,Patches,2,val,False,False,False
-Pa_185.bmp,Pa,Patches,2,val,False,False,False
-Pa_128.bmp,Pa,Patches,2,val,False,False,False
-Pa_202.bmp,Pa,Patches,2,val,False,False,False
-Pa_257.bmp,Pa,Patches,2,val,False,False,False
-Pa_242.bmp,Pa,Patches,2,val,False,False,False
-Pa_84.bmp,Pa,Patches,2,val,False,False,False
-Pa_17.bmp,Pa,Patches,2,val,False,False,False
-Pa_230.bmp,Pa,Patches,2,val,False,False,False
-Pa_29.bmp,Pa,Patches,2,val,False,False,False
-Pa_265.bmp,Pa,Patches,2,val,False,False,False
-Pa_11.bmp,Pa,Patches,2,val,False,False,False
-Pa_155.bmp,Pa,Patches,2,val,False,False,False
-Pa_71.bmp,Pa,Patches,2,val,False,False,False
-Pa_175.bmp,Pa,Patches,2,val,False,False,False
-Pa_289.bmp,Pa,Patches,2,val,False,False,False
-Pa_269.bmp,Pa,Patches,2,val,False,False,False
-Pa_83.bmp,Pa,Patches,2,val,False,False,False
-Pa_123.bmp,Pa,Patches,2,val,False,False,False
-Pa_130.bmp,Pa,Patches,2,val,False,False,False
-Pa_22.bmp,Pa,Patches,2,val,False,False,False
-Pa_154.bmp,Pa,Patches,2,val,False,False,False
-Pa_232.bmp,Pa,Patches,2,val,False,False,False
-Pa_160.bmp,Pa,Patches,2,val,False,False,False
-Pa_275.bmp,Pa,Patches,2,val,False,False,False
-Pa_80.bmp,Pa,Patches,2,val,False,False,False
-Pa_69.bmp,Pa,Patches,2,val,False,False,False
-Pa_177.bmp,Pa,Patches,2,val,False,False,False
-Pa_195.bmp,Pa,Patches,2,val,False,False,False
-Pa_6.bmp,Pa,Patches,2,val,False,False,False
-Pa_142.bmp,Pa,Patches,2,val,False,False,False
-Pa_172.bmp,Pa,Patches,2,val,False,False,False
-Pa_243.bmp,Pa,Patches,2,val,False,False,False
-Pa_78.bmp,Pa,Patches,2,val,False,False,False
-Pa_240.bmp,Pa,Patches,2,val,False,False,False
-Pa_106.bmp,Pa,Patches,2,val,False,False,False
-Pa_43.bmp,Pa,Patches,2,val,False,False,False
-Pa_152.bmp,Pa,Patches,2,val,False,False,False
-Pa_268.bmp,Pa,Patches,2,val,False,False,False
-Pa_169.bmp,Pa,Patches,2,test,False,False,False
-Pa_52.bmp,Pa,Patches,2,test,False,False,False
-Pa_167.bmp,Pa,Patches,2,test,False,False,False
-Pa_214.bmp,Pa,Patches,2,test,False,False,False
-Pa_244.bmp,Pa,Patches,2,test,False,False,False
-Pa_82.bmp,Pa,Patches,2,test,False,False,False
-Pa_184.bmp,Pa,Patches,2,test,False,False,False
-Pa_120.bmp,Pa,Patches,2,test,False,False,False
-Pa_189.bmp,Pa,Patches,2,test,False,False,False
-Pa_217.bmp,Pa,Patches,2,test,False,False,False
-Pa_118.bmp,Pa,Patches,2,test,False,False,False
-Pa_107.bmp,Pa,Patches,2,test,False,False,False
-Pa_36.bmp,Pa,Patches,2,test,False,False,False
-Pa_166.bmp,Pa,Patches,2,test,False,False,False
-Pa_266.bmp,Pa,Patches,2,test,False,False,False
-Pa_170.bmp,Pa,Patches,2,test,False,False,False
-Pa_158.bmp,Pa,Patches,2,test,False,False,False
-Pa_34.bmp,Pa,Patches,2,test,False,False,False
-Pa_260.bmp,Pa,Patches,2,test,False,False,False
-Pa_254.bmp,Pa,Patches,2,test,False,False,False
-Pa_281.bmp,Pa,Patches,2,test,False,False,False
-Pa_87.bmp,Pa,Patches,2,test,False,False,False
-Pa_171.bmp,Pa,Patches,2,test,False,False,False
-Pa_116.bmp,Pa,Patches,2,test,False,False,False
-Pa_122.bmp,Pa,Patches,2,test,False,False,False
-Pa_276.bmp,Pa,Patches,2,test,False,False,False
-Pa_59.bmp,Pa,Patches,2,test,False,False,False
-Pa_151.bmp,Pa,Patches,2,test,False,False,False
-Pa_85.bmp,Pa,Patches,2,test,False,False,False
-Pa_32.bmp,Pa,Patches,2,test,False,False,False
-Pa_256.bmp,Pa,Patches,2,test,False,False,False
-Pa_291.bmp,Pa,Patches,2,test,False,False,False
-Pa_41.bmp,Pa,Patches,2,test,False,False,False
-Pa_207.bmp,Pa,Patches,2,test,False,False,False
-Pa_9.bmp,Pa,Patches,2,test,False,False,False
-Pa_233.bmp,Pa,Patches,2,test,False,False,False
-Pa_278.bmp,Pa,Patches,2,test,False,False,False
-Pa_141.bmp,Pa,Patches,2,test,False,False,False
-Pa_2.bmp,Pa,Patches,2,test,False,False,False
-Pa_97.bmp,Pa,Patches,2,test,False,False,False
-Pa_205.bmp,Pa,Patches,2,test,False,False,False
-Pa_227.bmp,Pa,Patches,2,test,False,False,False
-Pa_182.bmp,Pa,Patches,2,test,False,False,False
-Pa_252.bmp,Pa,Patches,2,test,False,False,False
-Pa_53.bmp,Pa,Patches,2,test,False,False,False
-PS_274.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_190.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_160.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_300.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_132.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_113.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_260.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_231.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_76.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_16.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_34.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_161.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_127.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_264.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_68.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_31.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_225.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_115.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_262.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_186.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_218.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_65.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_177.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_52.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_5.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_203.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_230.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_92.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_277.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_285.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_149.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_254.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_265.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_25.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_224.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_57.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_133.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_211.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_275.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_84.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_222.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_20.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_250.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_204.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_79.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_73.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_239.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_258.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_26.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_100.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_202.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_228.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_259.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_207.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_289.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_63.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_213.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_166.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_125.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_174.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_71.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_196.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_30.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_241.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_81.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_50.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_3.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_158.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_278.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_176.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_291.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_242.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_11.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_130.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_124.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_227.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_85.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_58.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_252.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_145.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_185.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_287.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_51.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_136.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_18.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_49.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_221.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_122.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_93.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_226.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_28.bmp,PS,Pitted Surface,3,train,True,False,False
+In_138.bmp,In,Inclusion,1,train,False,False,False
+In_139.bmp,In,Inclusion,1,train,False,False,False
+In_14.bmp,In,Inclusion,1,val,False,False,False
+In_140.bmp,In,Inclusion,1,train,True,True,False
+In_141.bmp,In,Inclusion,1,train,True,True,False
+In_142.bmp,In,Inclusion,1,train,False,False,False
+In_143.bmp,In,Inclusion,1,train,True,False,False
+In_144.bmp,In,Inclusion,1,train,True,False,False
+In_145.bmp,In,Inclusion,1,train,True,False,False
+In_146.bmp,In,Inclusion,1,train,True,False,False
+In_147.bmp,In,Inclusion,1,train,True,False,False
+In_148.bmp,In,Inclusion,1,train,False,False,False
+In_149.bmp,In,Inclusion,1,train,True,False,False
+In_15.bmp,In,Inclusion,1,val,False,False,False
+In_150.bmp,In,Inclusion,1,train,True,False,False
+In_151.bmp,In,Inclusion,1,train,False,False,False
+In_152.bmp,In,Inclusion,1,train,False,False,False
+In_153.bmp,In,Inclusion,1,train,True,False,False
+In_154.bmp,In,Inclusion,1,train,False,False,False
+In_155.bmp,In,Inclusion,1,train,True,False,False
+In_156.bmp,In,Inclusion,1,train,True,True,False
+In_157.bmp,In,Inclusion,1,val,False,False,False
+In_158.bmp,In,Inclusion,1,val,False,False,False
+In_159.bmp,In,Inclusion,1,test,False,False,False
+In_16.bmp,In,Inclusion,1,val,False,False,False
+In_160.bmp,In,Inclusion,1,train,True,True,False
+In_161.bmp,In,Inclusion,1,train,True,False,False
+In_162.bmp,In,Inclusion,1,train,True,True,False
+In_163.bmp,In,Inclusion,1,train,False,False,False
+In_164.bmp,In,Inclusion,1,train,False,False,False
+In_165.bmp,In,Inclusion,1,train,True,True,False
+In_166.bmp,In,Inclusion,1,train,True,False,False
+In_167.bmp,In,Inclusion,1,train,False,False,False
+In_168.bmp,In,Inclusion,1,train,True,True,False
+In_169.bmp,In,Inclusion,1,train,True,False,False
+In_17.bmp,In,Inclusion,1,val,False,False,False
+In_170.bmp,In,Inclusion,1,train,True,False,False
+In_171.bmp,In,Inclusion,1,train,False,False,False
+In_172.bmp,In,Inclusion,1,train,False,False,False
+In_173.bmp,In,Inclusion,1,train,False,False,False
+In_174.bmp,In,Inclusion,1,train,True,True,False
+In_175.bmp,In,Inclusion,1,val,False,False,False
+In_176.bmp,In,Inclusion,1,val,False,False,False
+In_177.bmp,In,Inclusion,1,train,True,True,False
+In_178.bmp,In,Inclusion,1,val,False,False,False
+In_179.bmp,In,Inclusion,1,train,True,True,False
+In_18.bmp,In,Inclusion,1,val,False,False,False
+In_180.bmp,In,Inclusion,1,train,True,True,False
+In_181.bmp,In,Inclusion,1,train,False,False,False
+In_182.bmp,In,Inclusion,1,train,True,True,False
+In_183.bmp,In,Inclusion,1,train,True,True,False
+In_184.bmp,In,Inclusion,1,test,False,False,False
+In_185.bmp,In,Inclusion,1,test,False,False,False
+In_186.bmp,In,Inclusion,1,test,False,False,False
+In_187.bmp,In,Inclusion,1,test,False,False,False
+In_188.bmp,In,Inclusion,1,test,False,False,False
+In_189.bmp,In,Inclusion,1,test,False,False,False
+In_19.bmp,In,Inclusion,1,val,False,False,False
+In_190.bmp,In,Inclusion,1,train,True,False,False
+In_191.bmp,In,Inclusion,1,train,True,True,False
+In_192.bmp,In,Inclusion,1,train,True,True,False
+In_193.bmp,In,Inclusion,1,train,True,True,False
+In_194.bmp,In,Inclusion,1,train,False,False,False
+In_195.bmp,In,Inclusion,1,train,True,False,False
+In_196.bmp,In,Inclusion,1,train,False,False,False
+In_197.bmp,In,Inclusion,1,train,True,False,False
+In_198.bmp,In,Inclusion,1,train,True,False,False
+In_199.bmp,In,Inclusion,1,train,True,False,False
+In_2.bmp,In,Inclusion,1,train,True,False,False
+In_20.bmp,In,Inclusion,1,train,True,True,False
+In_200.bmp,In,Inclusion,1,val,False,False,False
+In_201.bmp,In,Inclusion,1,train,False,False,False
+In_202.bmp,In,Inclusion,1,train,True,True,False
+In_203.bmp,In,Inclusion,1,test,False,False,False
+In_204.bmp,In,Inclusion,1,test,False,False,False
+In_205.bmp,In,Inclusion,1,test,False,False,False
+In_206.bmp,In,Inclusion,1,test,False,False,False
+In_207.bmp,In,Inclusion,1,train,True,False,False
+In_208.bmp,In,Inclusion,1,train,False,False,False
+In_209.bmp,In,Inclusion,1,train,True,True,False
+In_21.bmp,In,Inclusion,1,train,True,True,False
+In_210.bmp,In,Inclusion,1,train,False,False,False
+In_211.bmp,In,Inclusion,1,train,False,False,False
+In_212.bmp,In,Inclusion,1,val,False,False,False
+In_213.bmp,In,Inclusion,1,train,False,False,False
+In_214.bmp,In,Inclusion,1,val,False,False,False
+In_215.bmp,In,Inclusion,1,train,False,False,False
+In_216.bmp,In,Inclusion,1,train,True,True,False
+In_217.bmp,In,Inclusion,1,train,True,False,False
+In_218.bmp,In,Inclusion,1,train,False,False,False
+In_219.bmp,In,Inclusion,1,train,True,True,False
+In_22.bmp,In,Inclusion,1,train,False,False,False
+In_220.bmp,In,Inclusion,1,test,False,False,False
+In_221.bmp,In,Inclusion,1,test,False,False,False
+In_222.bmp,In,Inclusion,1,test,False,False,False
+In_223.bmp,In,Inclusion,1,train,True,True,False
+In_224.bmp,In,Inclusion,1,train,True,True,False
+In_225.bmp,In,Inclusion,1,train,True,False,False
+In_226.bmp,In,Inclusion,1,train,True,True,False
+In_227.bmp,In,Inclusion,1,train,False,False,False
+In_228.bmp,In,Inclusion,1,train,False,False,False
+In_229.bmp,In,Inclusion,1,train,False,False,False
+In_23.bmp,In,Inclusion,1,train,False,False,False
+In_230.bmp,In,Inclusion,1,val,False,False,False
+In_231.bmp,In,Inclusion,1,train,False,False,False
+In_232.bmp,In,Inclusion,1,train,False,False,False
+In_233.bmp,In,Inclusion,1,train,False,False,False
+In_234.bmp,In,Inclusion,1,train,False,False,False
+In_235.bmp,In,Inclusion,1,train,True,True,False
+In_236.bmp,In,Inclusion,1,train,True,False,False
+In_237.bmp,In,Inclusion,1,train,False,False,False
+In_238.bmp,In,Inclusion,1,train,False,False,False
+In_239.bmp,In,Inclusion,1,train,True,False,False
+In_24.bmp,In,Inclusion,1,train,True,True,False
+In_240.bmp,In,Inclusion,1,train,False,False,False
+In_241.bmp,In,Inclusion,1,train,False,False,False
+In_242.bmp,In,Inclusion,1,train,True,True,False
+In_243.bmp,In,Inclusion,1,train,False,False,False
+In_244.bmp,In,Inclusion,1,train,True,False,False
+In_245.bmp,In,Inclusion,1,train,False,False,False
+In_246.bmp,In,Inclusion,1,train,False,False,False
+In_247.bmp,In,Inclusion,1,train,True,False,False
+In_248.bmp,In,Inclusion,1,train,False,False,False
+In_249.bmp,In,Inclusion,1,train,True,True,False
+In_25.bmp,In,Inclusion,1,train,False,False,False
+In_250.bmp,In,Inclusion,1,train,False,False,False
+In_251.bmp,In,Inclusion,1,train,False,False,False
+In_252.bmp,In,Inclusion,1,train,False,False,False
+In_253.bmp,In,Inclusion,1,train,True,True,False
+In_254.bmp,In,Inclusion,1,train,False,False,False
+In_255.bmp,In,Inclusion,1,train,False,False,False
+In_256.bmp,In,Inclusion,1,train,False,False,False
+In_257.bmp,In,Inclusion,1,train,False,False,False
+In_258.bmp,In,Inclusion,1,test,False,False,False
+In_259.bmp,In,Inclusion,1,train,True,False,False
+In_26.bmp,In,Inclusion,1,val,False,False,False
+In_260.bmp,In,Inclusion,1,val,False,False,False
+In_261.bmp,In,Inclusion,1,val,False,False,False
+In_262.bmp,In,Inclusion,1,train,True,False,False
+In_263.bmp,In,Inclusion,1,test,False,False,False
+In_264.bmp,In,Inclusion,1,train,False,False,False
+In_265.bmp,In,Inclusion,1,test,False,False,False
+In_266.bmp,In,Inclusion,1,train,False,False,False
+In_267.bmp,In,Inclusion,1,train,True,False,False
+In_268.bmp,In,Inclusion,1,train,False,False,False
+In_269.bmp,In,Inclusion,1,val,False,False,False
+In_27.bmp,In,Inclusion,1,val,False,False,False
+In_270.bmp,In,Inclusion,1,train,False,False,False
+In_271.bmp,In,Inclusion,1,train,True,True,False
+In_272.bmp,In,Inclusion,1,test,False,False,False
+In_273.bmp,In,Inclusion,1,test,False,False,False
+In_274.bmp,In,Inclusion,1,val,False,False,False
+In_275.bmp,In,Inclusion,1,train,True,True,False
+In_276.bmp,In,Inclusion,1,val,False,False,False
+In_277.bmp,In,Inclusion,1,train,False,False,False
+In_278.bmp,In,Inclusion,1,test,False,False,False
+In_279.bmp,In,Inclusion,1,train,True,True,False
+In_28.bmp,In,Inclusion,1,val,False,False,False
+In_280.bmp,In,Inclusion,1,train,True,False,False
+In_281.bmp,In,Inclusion,1,test,False,False,False
+In_282.bmp,In,Inclusion,1,train,False,False,False
+In_283.bmp,In,Inclusion,1,train,True,True,False
+In_284.bmp,In,Inclusion,1,val,False,False,False
+In_285.bmp,In,Inclusion,1,train,False,False,False
+In_286.bmp,In,Inclusion,1,test,False,False,False
+In_287.bmp,In,Inclusion,1,val,False,False,False
+In_288.bmp,In,Inclusion,1,test,False,False,False
+In_289.bmp,In,Inclusion,1,test,False,False,False
+In_29.bmp,In,Inclusion,1,val,False,False,False
+In_290.bmp,In,Inclusion,1,train,True,False,False
+In_291.bmp,In,Inclusion,1,train,True,False,False
+In_292.bmp,In,Inclusion,1,val,False,False,False
+In_293.bmp,In,Inclusion,1,train,False,False,False
+In_294.bmp,In,Inclusion,1,train,False,False,False
+In_295.bmp,In,Inclusion,1,val,False,False,False
+In_296.bmp,In,Inclusion,1,train,False,False,False
+In_297.bmp,In,Inclusion,1,train,True,False,False
+In_298.bmp,In,Inclusion,1,train,False,False,False
+In_299.bmp,In,Inclusion,1,train,False,False,False
+In_3.bmp,In,Inclusion,1,train,False,False,False
+In_30.bmp,In,Inclusion,1,train,True,True,False
+In_300.bmp,In,Inclusion,1,test,False,False,False
+In_31.bmp,In,Inclusion,1,val,False,False,False
+In_32.bmp,In,Inclusion,1,train,True,False,False
+In_33.bmp,In,Inclusion,1,train,False,False,False
+In_34.bmp,In,Inclusion,1,test,False,False,False
+In_35.bmp,In,Inclusion,1,train,False,False,False
+In_36.bmp,In,Inclusion,1,train,True,False,False
+In_37.bmp,In,Inclusion,1,train,False,False,False
+In_38.bmp,In,Inclusion,1,train,False,False,False
+In_39.bmp,In,Inclusion,1,train,True,True,False
+In_4.bmp,In,Inclusion,1,train,False,False,False
+In_40.bmp,In,Inclusion,1,val,False,False,False
+In_41.bmp,In,Inclusion,1,train,False,False,False
+In_42.bmp,In,Inclusion,1,train,False,False,False
+In_43.bmp,In,Inclusion,1,val,False,False,False
+In_44.bmp,In,Inclusion,1,val,False,False,False
+In_45.bmp,In,Inclusion,1,val,False,False,False
+In_46.bmp,In,Inclusion,1,train,True,False,False
+In_47.bmp,In,Inclusion,1,train,False,False,False
+In_48.bmp,In,Inclusion,1,train,True,False,False
+In_49.bmp,In,Inclusion,1,train,False,False,False
+In_5.bmp,In,Inclusion,1,train,True,True,False
+In_50.bmp,In,Inclusion,1,train,True,False,False
+In_51.bmp,In,Inclusion,1,train,False,False,False
+In_52.bmp,In,Inclusion,1,train,False,False,False
+In_53.bmp,In,Inclusion,1,train,False,False,False
+In_54.bmp,In,Inclusion,1,train,False,False,False
+In_55.bmp,In,Inclusion,1,train,False,False,False
+In_56.bmp,In,Inclusion,1,train,True,False,False
+In_57.bmp,In,Inclusion,1,test,False,False,False
+In_58.bmp,In,Inclusion,1,test,False,False,False
+In_59.bmp,In,Inclusion,1,test,False,False,False
+In_6.bmp,In,Inclusion,1,train,False,False,False
+In_60.bmp,In,Inclusion,1,test,False,False,False
+In_61.bmp,In,Inclusion,1,test,False,False,False
+In_62.bmp,In,Inclusion,1,test,False,False,False
+In_63.bmp,In,Inclusion,1,train,True,True,False
+In_64.bmp,In,Inclusion,1,test,False,False,False
+In_65.bmp,In,Inclusion,1,test,False,False,False
+In_66.bmp,In,Inclusion,1,test,False,False,False
+In_67.bmp,In,Inclusion,1,val,False,False,False
+In_68.bmp,In,Inclusion,1,val,False,False,False
+In_69.bmp,In,Inclusion,1,val,False,False,False
+In_7.bmp,In,Inclusion,1,train,False,False,False
+In_70.bmp,In,Inclusion,1,train,True,True,False
+In_71.bmp,In,Inclusion,1,train,False,False,False
+In_72.bmp,In,Inclusion,1,val,False,False,False
+In_73.bmp,In,Inclusion,1,test,False,False,False
+In_74.bmp,In,Inclusion,1,test,False,False,False
+In_75.bmp,In,Inclusion,1,test,False,False,False
+In_76.bmp,In,Inclusion,1,test,False,False,False
+In_77.bmp,In,Inclusion,1,test,False,False,False
+In_78.bmp,In,Inclusion,1,test,False,False,False
+In_79.bmp,In,Inclusion,1,test,False,False,False
+In_8.bmp,In,Inclusion,1,train,True,True,False
+In_80.bmp,In,Inclusion,1,test,False,False,False
+In_81.bmp,In,Inclusion,1,train,False,False,False
+In_82.bmp,In,Inclusion,1,train,False,False,False
+In_83.bmp,In,Inclusion,1,train,True,True,False
+In_84.bmp,In,Inclusion,1,train,False,False,False
+In_85.bmp,In,Inclusion,1,train,False,False,False
+In_86.bmp,In,Inclusion,1,train,False,False,False
+In_87.bmp,In,Inclusion,1,train,True,False,False
+In_88.bmp,In,Inclusion,1,train,False,False,False
+In_89.bmp,In,Inclusion,1,train,False,False,False
+In_9.bmp,In,Inclusion,1,train,True,True,False
+In_90.bmp,In,Inclusion,1,train,False,False,False
+In_91.bmp,In,Inclusion,1,train,True,True,False
+In_92.bmp,In,Inclusion,1,train,False,False,False
+In_93.bmp,In,Inclusion,1,val,False,False,False
+In_94.bmp,In,Inclusion,1,val,False,False,False
+In_95.bmp,In,Inclusion,1,val,False,False,False
+In_96.bmp,In,Inclusion,1,train,False,False,False
+In_97.bmp,In,Inclusion,1,val,False,False,False
+In_98.bmp,In,Inclusion,1,train,False,False,False
+In_99.bmp,In,Inclusion,1,train,False,False,False
 PS_1.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_70.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_74.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_19.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_62.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_59.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_253.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_188.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_131.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_154.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_234.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_41.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_281.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_47.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_109.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_96.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_7.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_123.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_297.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_102.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_209.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_128.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_283.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_245.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_288.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_86.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_223.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_155.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_220.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_214.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_90.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_106.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_162.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_67.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_157.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_139.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_80.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_24.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_135.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_21.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_77.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_294.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_237.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_12.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_64.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_199.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_172.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_286.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_290.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_134.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_45.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_91.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_61.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_279.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_111.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_141.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_184.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_66.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_33.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_75.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_280.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_244.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_138.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_295.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_23.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_270.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_298.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_55.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_10.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_100.bmp,PS,Pitted Surface,3,train,True,False,False
 PS_101.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_194.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_147.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_219.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_10.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_217.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_192.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_143.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_171.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_284.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_13.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_181.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_146.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_46.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_110.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_179.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_249.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_94.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_22.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_88.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_48.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_148.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_144.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_256.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_27.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_98.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_268.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_251.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_151.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_142.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_40.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_56.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_118.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_243.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_78.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_271.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_60.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_233.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_216.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_235.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_189.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_178.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_292.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_208.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_99.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_117.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_269.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_163.bmp,PS,Pitted Surface,3,train,True,True,False
-PS_195.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_72.bmp,PS,Pitted Surface,3,train,True,False,False
-PS_191.bmp,PS,Pitted Surface,3,train,False,False,False
-PS_14.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_193.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_107.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_29.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_140.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_103.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_164.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_276.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_255.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_105.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_246.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_108.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_97.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_153.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_261.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_4.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_152.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_102.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_103.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_104.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_105.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_106.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_107.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_108.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_109.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_11.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_110.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_111.bmp,PS,Pitted Surface,3,train,False,False,False
 PS_112.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_299.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_36.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_168.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_272.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_2.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_89.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_182.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_129.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_201.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_121.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_266.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_175.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_180.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_43.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_69.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_44.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_200.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_236.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_54.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_210.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_215.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_116.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_17.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_38.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_212.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_263.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_229.bmp,PS,Pitted Surface,3,val,False,False,False
-PS_183.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_53.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_8.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_197.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_282.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_82.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_165.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_126.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_42.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_169.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_238.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_206.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_187.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_205.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_296.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_39.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_232.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_240.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_37.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_104.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_273.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_267.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_173.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_113.bmp,PS,Pitted Surface,3,test,False,False,False
 PS_114.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_120.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_150.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_119.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_6.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_247.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_83.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_257.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_15.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_32.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_87.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_35.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_9.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_156.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_293.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_198.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_115.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_116.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_117.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_118.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_119.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_12.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_120.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_121.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_122.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_123.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_124.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_125.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_126.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_127.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_128.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_129.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_13.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_130.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_131.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_132.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_133.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_134.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_135.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_136.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_137.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_138.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_139.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_14.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_140.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_141.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_142.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_143.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_144.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_145.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_146.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_147.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_148.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_149.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_15.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_150.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_151.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_152.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_153.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_154.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_155.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_156.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_157.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_158.bmp,PS,Pitted Surface,3,test,False,False,False
 PS_159.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_95.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_248.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_170.bmp,PS,Pitted Surface,3,test,False,False,False
-PS_137.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_16.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_160.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_161.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_162.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_163.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_164.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_165.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_166.bmp,PS,Pitted Surface,3,test,False,False,False
 PS_167.bmp,PS,Pitted Surface,3,test,False,False,False
-RS_274.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_190.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_160.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_300.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_132.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_113.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_260.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_231.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_76.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_16.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_34.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_161.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_127.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_264.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_68.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_31.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_225.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_115.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_262.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_186.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_218.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_65.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_177.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_52.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_5.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_203.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_230.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_92.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_277.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_285.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_149.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_254.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_265.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_25.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_224.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_57.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_133.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_211.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_275.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_84.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_222.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_20.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_250.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_204.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_79.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_73.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_239.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_258.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_26.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_100.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_202.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_228.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_259.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_207.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_289.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_63.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_213.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_166.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_125.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_174.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_71.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_196.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_30.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_241.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_81.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_50.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_3.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_158.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_278.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_176.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_291.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_242.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_11.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_130.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_124.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_227.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_85.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_58.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_252.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_145.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_185.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_287.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_51.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_136.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_18.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_49.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_221.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_122.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_93.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_226.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_28.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_1.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_70.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_74.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_19.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_62.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_59.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_253.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_188.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_131.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_154.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_234.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_41.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_281.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_47.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_109.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_96.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_7.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_123.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_297.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_102.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_209.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_128.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_283.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_245.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_288.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_86.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_223.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_155.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_220.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_214.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_90.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_106.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_162.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_67.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_157.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_139.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_80.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_24.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_135.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_21.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_77.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_294.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_237.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_12.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_64.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_199.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_172.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_286.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_290.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_134.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_45.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_91.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_61.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_279.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_111.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_141.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_184.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_66.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_33.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_75.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_280.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_244.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_138.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_295.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_23.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_270.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_298.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_55.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_101.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_194.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_147.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_219.bmp,RS,Rolled-in Scale,4,train,True,False,False
+PS_168.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_169.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_17.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_170.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_171.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_172.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_173.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_174.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_175.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_176.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_177.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_178.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_179.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_18.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_180.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_181.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_182.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_183.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_184.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_185.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_186.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_187.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_188.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_189.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_19.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_190.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_191.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_192.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_193.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_194.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_195.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_196.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_197.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_198.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_199.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_2.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_20.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_200.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_201.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_202.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_203.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_204.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_205.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_206.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_207.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_208.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_209.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_21.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_210.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_211.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_212.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_213.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_214.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_215.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_216.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_217.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_218.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_219.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_22.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_220.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_221.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_222.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_223.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_224.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_225.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_226.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_227.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_228.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_229.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_23.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_230.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_231.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_232.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_233.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_234.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_235.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_236.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_237.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_238.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_239.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_24.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_240.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_241.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_242.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_243.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_244.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_245.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_246.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_247.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_248.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_249.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_25.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_250.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_251.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_252.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_253.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_254.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_255.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_256.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_257.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_258.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_259.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_26.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_260.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_261.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_262.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_263.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_264.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_265.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_266.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_267.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_268.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_269.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_27.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_270.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_271.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_272.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_273.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_274.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_275.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_276.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_277.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_278.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_279.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_28.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_280.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_281.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_282.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_283.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_284.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_285.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_286.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_287.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_288.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_289.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_29.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_290.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_291.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_292.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_293.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_294.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_295.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_296.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_297.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_298.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_299.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_3.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_30.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_300.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_31.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_32.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_33.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_34.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_35.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_36.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_37.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_38.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_39.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_4.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_40.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_41.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_42.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_43.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_44.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_45.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_46.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_47.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_48.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_49.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_5.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_50.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_51.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_52.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_53.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_54.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_55.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_56.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_57.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_58.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_59.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_6.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_60.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_61.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_62.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_63.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_64.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_65.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_66.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_67.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_68.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_69.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_7.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_70.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_71.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_72.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_73.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_74.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_75.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_76.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_77.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_78.bmp,PS,Pitted Surface,3,test,False,False,False
+PS_79.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_8.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_80.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_81.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_82.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_83.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_84.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_85.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_86.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_87.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_88.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_89.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_9.bmp,PS,Pitted Surface,3,val,False,False,False
+PS_90.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_91.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_92.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_93.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_94.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_95.bmp,PS,Pitted Surface,3,train,False,False,False
+PS_96.bmp,PS,Pitted Surface,3,train,True,True,False
+PS_97.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_98.bmp,PS,Pitted Surface,3,train,True,False,False
+PS_99.bmp,PS,Pitted Surface,3,train,False,False,False
+Pa_1.bmp,Pa,Patches,2,val,False,False,False
+Pa_10.bmp,Pa,Patches,2,train,False,False,False
+Pa_100.bmp,Pa,Patches,2,train,False,False,False
+Pa_101.bmp,Pa,Patches,2,train,True,True,True
+Pa_102.bmp,Pa,Patches,2,test,False,False,False
+Pa_103.bmp,Pa,Patches,2,val,False,False,False
+Pa_104.bmp,Pa,Patches,2,train,False,False,False
+Pa_105.bmp,Pa,Patches,2,train,True,False,True
+Pa_106.bmp,Pa,Patches,2,train,True,True,False
+Pa_107.bmp,Pa,Patches,2,train,True,True,False
+Pa_108.bmp,Pa,Patches,2,test,False,False,False
+Pa_109.bmp,Pa,Patches,2,train,False,False,False
+Pa_11.bmp,Pa,Patches,2,train,True,False,False
+Pa_110.bmp,Pa,Patches,2,test,False,False,False
+Pa_111.bmp,Pa,Patches,2,test,False,False,False
+Pa_112.bmp,Pa,Patches,2,test,False,False,False
+Pa_113.bmp,Pa,Patches,2,test,False,False,False
+Pa_114.bmp,Pa,Patches,2,test,False,False,False
+Pa_115.bmp,Pa,Patches,2,train,False,False,False
+Pa_116.bmp,Pa,Patches,2,train,True,False,False
+Pa_117.bmp,Pa,Patches,2,train,False,False,False
+Pa_118.bmp,Pa,Patches,2,train,True,False,False
+Pa_119.bmp,Pa,Patches,2,train,True,False,False
+Pa_12.bmp,Pa,Patches,2,test,False,False,False
+Pa_120.bmp,Pa,Patches,2,train,True,True,False
+Pa_121.bmp,Pa,Patches,2,train,False,False,False
+Pa_122.bmp,Pa,Patches,2,test,False,False,False
+Pa_123.bmp,Pa,Patches,2,test,False,False,False
+Pa_124.bmp,Pa,Patches,2,test,False,False,False
+Pa_125.bmp,Pa,Patches,2,test,False,False,False
+Pa_126.bmp,Pa,Patches,2,train,True,False,False
+Pa_127.bmp,Pa,Patches,2,train,True,False,False
+Pa_128.bmp,Pa,Patches,2,train,True,False,False
+Pa_129.bmp,Pa,Patches,2,test,False,False,False
+Pa_13.bmp,Pa,Patches,2,train,True,True,False
+Pa_130.bmp,Pa,Patches,2,train,False,False,False
+Pa_131.bmp,Pa,Patches,2,train,False,False,False
+Pa_132.bmp,Pa,Patches,2,train,False,False,False
+Pa_133.bmp,Pa,Patches,2,train,False,False,False
+Pa_134.bmp,Pa,Patches,2,train,True,False,False
+Pa_135.bmp,Pa,Patches,2,train,True,True,False
+Pa_136.bmp,Pa,Patches,2,val,False,False,False
+Pa_137.bmp,Pa,Patches,2,test,False,False,False
+Pa_138.bmp,Pa,Patches,2,test,False,False,False
+Pa_139.bmp,Pa,Patches,2,train,True,True,False
+Pa_14.bmp,Pa,Patches,2,train,True,False,False
+Pa_140.bmp,Pa,Patches,2,train,False,False,False
+Pa_141.bmp,Pa,Patches,2,train,True,False,False
+Pa_142.bmp,Pa,Patches,2,train,True,True,False
+Pa_143.bmp,Pa,Patches,2,train,True,True,False
+Pa_144.bmp,Pa,Patches,2,train,False,False,False
+Pa_145.bmp,Pa,Patches,2,train,False,False,False
+Pa_146.bmp,Pa,Patches,2,train,False,False,False
+Pa_147.bmp,Pa,Patches,2,train,False,False,False
+Pa_148.bmp,Pa,Patches,2,train,False,False,False
+Pa_149.bmp,Pa,Patches,2,val,False,False,False
+Pa_15.bmp,Pa,Patches,2,val,False,False,False
+Pa_150.bmp,Pa,Patches,2,train,True,False,False
+Pa_151.bmp,Pa,Patches,2,val,False,False,False
+Pa_152.bmp,Pa,Patches,2,val,False,False,False
+Pa_153.bmp,Pa,Patches,2,test,False,False,False
+Pa_154.bmp,Pa,Patches,2,test,False,False,False
+Pa_155.bmp,Pa,Patches,2,train,False,False,False
+Pa_156.bmp,Pa,Patches,2,test,False,False,False
+Pa_157.bmp,Pa,Patches,2,train,True,True,False
+Pa_158.bmp,Pa,Patches,2,train,True,True,False
+Pa_159.bmp,Pa,Patches,2,train,True,False,False
+Pa_16.bmp,Pa,Patches,2,val,False,False,False
+Pa_160.bmp,Pa,Patches,2,train,False,False,False
+Pa_161.bmp,Pa,Patches,2,train,False,False,False
+Pa_162.bmp,Pa,Patches,2,train,True,True,False
+Pa_163.bmp,Pa,Patches,2,val,False,False,False
+Pa_164.bmp,Pa,Patches,2,val,False,False,False
+Pa_165.bmp,Pa,Patches,2,train,False,False,False
+Pa_166.bmp,Pa,Patches,2,train,False,False,False
+Pa_167.bmp,Pa,Patches,2,train,False,False,False
+Pa_168.bmp,Pa,Patches,2,train,False,False,False
+Pa_169.bmp,Pa,Patches,2,train,True,True,False
+Pa_17.bmp,Pa,Patches,2,train,True,True,False
+Pa_170.bmp,Pa,Patches,2,train,True,False,False
+Pa_171.bmp,Pa,Patches,2,train,True,False,False
+Pa_172.bmp,Pa,Patches,2,train,True,True,False
+Pa_173.bmp,Pa,Patches,2,train,True,False,False
+Pa_174.bmp,Pa,Patches,2,train,True,True,False
+Pa_175.bmp,Pa,Patches,2,train,True,False,False
+Pa_176.bmp,Pa,Patches,2,train,False,False,False
+Pa_177.bmp,Pa,Patches,2,train,True,False,False
+Pa_178.bmp,Pa,Patches,2,train,True,True,False
+Pa_179.bmp,Pa,Patches,2,val,False,False,False
+Pa_18.bmp,Pa,Patches,2,train,True,False,False
+Pa_180.bmp,Pa,Patches,2,train,False,False,False
+Pa_181.bmp,Pa,Patches,2,train,True,True,False
+Pa_182.bmp,Pa,Patches,2,test,False,False,False
+Pa_183.bmp,Pa,Patches,2,test,False,False,False
+Pa_184.bmp,Pa,Patches,2,test,False,False,False
+Pa_185.bmp,Pa,Patches,2,test,False,False,False
+Pa_186.bmp,Pa,Patches,2,train,False,False,False
+Pa_187.bmp,Pa,Patches,2,train,False,False,False
+Pa_188.bmp,Pa,Patches,2,train,True,True,False
+Pa_189.bmp,Pa,Patches,2,test,False,False,False
+Pa_19.bmp,Pa,Patches,2,train,False,False,False
+Pa_190.bmp,Pa,Patches,2,train,True,True,False
+Pa_191.bmp,Pa,Patches,2,test,False,False,False
+Pa_192.bmp,Pa,Patches,2,train,False,False,False
+Pa_193.bmp,Pa,Patches,2,test,False,False,False
+Pa_194.bmp,Pa,Patches,2,train,True,True,False
+Pa_195.bmp,Pa,Patches,2,test,False,False,False
+Pa_196.bmp,Pa,Patches,2,train,True,False,False
+Pa_197.bmp,Pa,Patches,2,train,True,False,False
+Pa_198.bmp,Pa,Patches,2,val,False,False,False
+Pa_199.bmp,Pa,Patches,2,train,False,False,False
+Pa_2.bmp,Pa,Patches,2,train,False,False,False
+Pa_20.bmp,Pa,Patches,2,train,False,False,False
+Pa_200.bmp,Pa,Patches,2,val,False,False,False
+Pa_201.bmp,Pa,Patches,2,train,False,False,False
+Pa_202.bmp,Pa,Patches,2,train,True,True,False
+Pa_203.bmp,Pa,Patches,2,val,False,False,False
+Pa_204.bmp,Pa,Patches,2,train,True,False,False
+Pa_205.bmp,Pa,Patches,2,train,True,False,False
+Pa_206.bmp,Pa,Patches,2,train,False,False,False
+Pa_207.bmp,Pa,Patches,2,train,False,False,False
+Pa_208.bmp,Pa,Patches,2,train,False,False,False
+Pa_209.bmp,Pa,Patches,2,train,True,True,False
+Pa_21.bmp,Pa,Patches,2,train,False,False,False
+Pa_210.bmp,Pa,Patches,2,train,False,False,False
+Pa_211.bmp,Pa,Patches,2,train,False,False,False
+Pa_212.bmp,Pa,Patches,2,train,True,False,False
+Pa_213.bmp,Pa,Patches,2,train,True,True,False
+Pa_214.bmp,Pa,Patches,2,train,False,False,False
+Pa_215.bmp,Pa,Patches,2,train,False,False,False
+Pa_216.bmp,Pa,Patches,2,train,True,True,False
+Pa_217.bmp,Pa,Patches,2,train,True,False,False
+Pa_218.bmp,Pa,Patches,2,train,False,False,False
+Pa_219.bmp,Pa,Patches,2,train,False,False,False
+Pa_22.bmp,Pa,Patches,2,train,False,False,False
+Pa_220.bmp,Pa,Patches,2,train,False,False,False
+Pa_221.bmp,Pa,Patches,2,train,True,True,False
+Pa_222.bmp,Pa,Patches,2,train,True,True,False
+Pa_223.bmp,Pa,Patches,2,train,False,False,False
+Pa_224.bmp,Pa,Patches,2,train,False,False,False
+Pa_225.bmp,Pa,Patches,2,test,False,False,False
+Pa_226.bmp,Pa,Patches,2,train,False,False,False
+Pa_227.bmp,Pa,Patches,2,train,True,False,False
+Pa_228.bmp,Pa,Patches,2,train,False,False,False
+Pa_229.bmp,Pa,Patches,2,train,True,False,False
+Pa_23.bmp,Pa,Patches,2,train,False,False,False
+Pa_230.bmp,Pa,Patches,2,train,True,False,False
+Pa_231.bmp,Pa,Patches,2,train,True,True,False
+Pa_232.bmp,Pa,Patches,2,val,False,False,False
+Pa_233.bmp,Pa,Patches,2,train,True,True,False
+Pa_234.bmp,Pa,Patches,2,train,True,False,False
+Pa_235.bmp,Pa,Patches,2,train,True,False,False
+Pa_236.bmp,Pa,Patches,2,test,False,False,False
+Pa_237.bmp,Pa,Patches,2,train,True,True,False
+Pa_238.bmp,Pa,Patches,2,val,False,False,False
+Pa_239.bmp,Pa,Patches,2,train,False,False,False
+Pa_24.bmp,Pa,Patches,2,train,False,False,False
+Pa_240.bmp,Pa,Patches,2,train,False,False,False
+Pa_241.bmp,Pa,Patches,2,train,False,False,False
+Pa_242.bmp,Pa,Patches,2,test,False,False,False
+Pa_243.bmp,Pa,Patches,2,test,False,False,False
+Pa_244.bmp,Pa,Patches,2,val,False,False,False
+Pa_245.bmp,Pa,Patches,2,val,False,False,False
+Pa_246.bmp,Pa,Patches,2,val,False,False,False
+Pa_247.bmp,Pa,Patches,2,train,True,True,False
+Pa_248.bmp,Pa,Patches,2,val,False,False,False
+Pa_249.bmp,Pa,Patches,2,train,False,False,False
+Pa_25.bmp,Pa,Patches,2,val,False,False,False
+Pa_250.bmp,Pa,Patches,2,train,False,False,False
+Pa_251.bmp,Pa,Patches,2,train,True,False,False
+Pa_252.bmp,Pa,Patches,2,test,False,False,False
+Pa_253.bmp,Pa,Patches,2,train,False,False,False
+Pa_254.bmp,Pa,Patches,2,train,False,False,False
+Pa_255.bmp,Pa,Patches,2,val,False,False,False
+Pa_256.bmp,Pa,Patches,2,train,False,False,False
+Pa_257.bmp,Pa,Patches,2,test,False,False,False
+Pa_258.bmp,Pa,Patches,2,train,True,True,False
+Pa_259.bmp,Pa,Patches,2,train,False,False,False
+Pa_26.bmp,Pa,Patches,2,val,False,False,False
+Pa_260.bmp,Pa,Patches,2,train,False,False,False
+Pa_261.bmp,Pa,Patches,2,test,False,False,False
+Pa_262.bmp,Pa,Patches,2,test,False,False,False
+Pa_263.bmp,Pa,Patches,2,train,False,False,False
+Pa_264.bmp,Pa,Patches,2,train,True,True,False
+Pa_265.bmp,Pa,Patches,2,val,False,False,False
+Pa_266.bmp,Pa,Patches,2,train,False,False,False
+Pa_267.bmp,Pa,Patches,2,train,False,False,False
+Pa_268.bmp,Pa,Patches,2,val,False,False,False
+Pa_269.bmp,Pa,Patches,2,train,False,False,False
+Pa_27.bmp,Pa,Patches,2,val,False,False,False
+Pa_270.bmp,Pa,Patches,2,train,True,False,False
+Pa_271.bmp,Pa,Patches,2,val,False,False,False
+Pa_272.bmp,Pa,Patches,2,val,False,False,False
+Pa_273.bmp,Pa,Patches,2,train,True,False,False
+Pa_274.bmp,Pa,Patches,2,train,True,False,False
+Pa_275.bmp,Pa,Patches,2,train,True,True,False
+Pa_276.bmp,Pa,Patches,2,train,True,False,False
+Pa_277.bmp,Pa,Patches,2,train,True,False,False
+Pa_278.bmp,Pa,Patches,2,val,False,False,False
+Pa_279.bmp,Pa,Patches,2,test,False,False,False
+Pa_28.bmp,Pa,Patches,2,val,False,False,False
+Pa_280.bmp,Pa,Patches,2,test,False,False,False
+Pa_281.bmp,Pa,Patches,2,val,False,False,False
+Pa_282.bmp,Pa,Patches,2,train,True,True,False
+Pa_283.bmp,Pa,Patches,2,train,False,False,False
+Pa_284.bmp,Pa,Patches,2,train,False,False,False
+Pa_285.bmp,Pa,Patches,2,train,False,False,False
+Pa_286.bmp,Pa,Patches,2,train,False,False,False
+Pa_287.bmp,Pa,Patches,2,train,False,False,False
+Pa_288.bmp,Pa,Patches,2,train,True,True,False
+Pa_289.bmp,Pa,Patches,2,train,False,False,False
+Pa_29.bmp,Pa,Patches,2,train,False,False,False
+Pa_290.bmp,Pa,Patches,2,test,False,False,False
+Pa_291.bmp,Pa,Patches,2,train,True,False,False
+Pa_292.bmp,Pa,Patches,2,train,False,False,False
+Pa_293.bmp,Pa,Patches,2,train,True,False,False
+Pa_294.bmp,Pa,Patches,2,train,True,False,False
+Pa_295.bmp,Pa,Patches,2,train,True,True,False
+Pa_296.bmp,Pa,Patches,2,val,False,False,False
+Pa_297.bmp,Pa,Patches,2,test,False,False,False
+Pa_298.bmp,Pa,Patches,2,train,True,True,False
+Pa_299.bmp,Pa,Patches,2,train,False,False,False
+Pa_3.bmp,Pa,Patches,2,val,False,False,False
+Pa_30.bmp,Pa,Patches,2,train,False,False,False
+Pa_300.bmp,Pa,Patches,2,test,False,False,False
+Pa_31.bmp,Pa,Patches,2,val,False,False,False
+Pa_32.bmp,Pa,Patches,2,train,False,False,False
+Pa_33.bmp,Pa,Patches,2,val,False,False,False
+Pa_34.bmp,Pa,Patches,2,val,False,False,False
+Pa_35.bmp,Pa,Patches,2,val,False,False,False
+Pa_36.bmp,Pa,Patches,2,val,False,False,False
+Pa_37.bmp,Pa,Patches,2,val,False,False,False
+Pa_38.bmp,Pa,Patches,2,val,False,False,False
+Pa_39.bmp,Pa,Patches,2,test,False,False,False
+Pa_4.bmp,Pa,Patches,2,train,True,True,False
+Pa_40.bmp,Pa,Patches,2,train,True,False,False
+Pa_41.bmp,Pa,Patches,2,train,True,False,False
+Pa_42.bmp,Pa,Patches,2,train,True,True,False
+Pa_43.bmp,Pa,Patches,2,train,True,False,False
+Pa_44.bmp,Pa,Patches,2,train,True,False,False
+Pa_45.bmp,Pa,Patches,2,train,True,True,False
+Pa_46.bmp,Pa,Patches,2,val,False,False,False
+Pa_47.bmp,Pa,Patches,2,train,True,True,False
+Pa_48.bmp,Pa,Patches,2,train,False,False,False
+Pa_49.bmp,Pa,Patches,2,train,True,False,False
+Pa_5.bmp,Pa,Patches,2,train,True,True,False
+Pa_50.bmp,Pa,Patches,2,train,True,False,False
+Pa_51.bmp,Pa,Patches,2,train,True,True,False
+Pa_52.bmp,Pa,Patches,2,train,False,False,False
+Pa_53.bmp,Pa,Patches,2,train,True,False,False
+Pa_54.bmp,Pa,Patches,2,train,True,True,False
+Pa_55.bmp,Pa,Patches,2,train,True,True,False
+Pa_56.bmp,Pa,Patches,2,test,False,False,False
+Pa_57.bmp,Pa,Patches,2,train,True,True,False
+Pa_58.bmp,Pa,Patches,2,train,False,False,False
+Pa_59.bmp,Pa,Patches,2,train,False,False,False
+Pa_6.bmp,Pa,Patches,2,train,False,False,False
+Pa_60.bmp,Pa,Patches,2,train,False,False,False
+Pa_61.bmp,Pa,Patches,2,train,False,False,False
+Pa_62.bmp,Pa,Patches,2,val,False,False,False
+Pa_63.bmp,Pa,Patches,2,train,False,False,False
+Pa_64.bmp,Pa,Patches,2,train,False,False,False
+Pa_65.bmp,Pa,Patches,2,train,True,True,False
+Pa_66.bmp,Pa,Patches,2,test,False,False,False
+Pa_67.bmp,Pa,Patches,2,test,False,False,False
+Pa_68.bmp,Pa,Patches,2,test,False,False,False
+Pa_69.bmp,Pa,Patches,2,train,False,False,False
+Pa_7.bmp,Pa,Patches,2,val,False,False,False
+Pa_70.bmp,Pa,Patches,2,train,True,False,False
+Pa_71.bmp,Pa,Patches,2,train,True,True,False
+Pa_72.bmp,Pa,Patches,2,train,True,False,False
+Pa_73.bmp,Pa,Patches,2,train,False,False,False
+Pa_74.bmp,Pa,Patches,2,train,False,False,False
+Pa_75.bmp,Pa,Patches,2,val,False,False,False
+Pa_76.bmp,Pa,Patches,2,test,False,False,False
+Pa_77.bmp,Pa,Patches,2,val,False,False,False
+Pa_78.bmp,Pa,Patches,2,train,False,False,False
+Pa_79.bmp,Pa,Patches,2,train,True,False,False
+Pa_8.bmp,Pa,Patches,2,train,False,False,False
+Pa_80.bmp,Pa,Patches,2,train,False,False,False
+Pa_81.bmp,Pa,Patches,2,train,False,False,False
+Pa_82.bmp,Pa,Patches,2,train,False,False,False
+Pa_83.bmp,Pa,Patches,2,train,False,False,False
+Pa_84.bmp,Pa,Patches,2,train,True,True,False
+Pa_85.bmp,Pa,Patches,2,train,False,False,False
+Pa_86.bmp,Pa,Patches,2,train,False,False,False
+Pa_87.bmp,Pa,Patches,2,train,True,False,False
+Pa_88.bmp,Pa,Patches,2,train,True,False,False
+Pa_89.bmp,Pa,Patches,2,train,False,False,False
+Pa_9.bmp,Pa,Patches,2,train,True,True,False
+Pa_90.bmp,Pa,Patches,2,train,False,False,False
+Pa_91.bmp,Pa,Patches,2,train,True,False,False
+Pa_92.bmp,Pa,Patches,2,train,True,True,False
+Pa_93.bmp,Pa,Patches,2,train,True,False,False
+Pa_94.bmp,Pa,Patches,2,train,False,False,False
+Pa_95.bmp,Pa,Patches,2,train,False,False,False
+Pa_96.bmp,Pa,Patches,2,train,False,False,False
+Pa_97.bmp,Pa,Patches,2,train,False,False,False
+Pa_98.bmp,Pa,Patches,2,train,False,False,False
+Pa_99.bmp,Pa,Patches,2,train,False,False,False
+RS_1.bmp,RS,Rolled-in Scale,4,test,False,False,False
 RS_10.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_217.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_192.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_143.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_171.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_284.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_13.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_181.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_146.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_46.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_110.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_179.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_249.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_94.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_22.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_88.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_48.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_148.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_144.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_256.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_27.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_98.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_268.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_251.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_151.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_142.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_40.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_56.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_100.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_101.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_102.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_103.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_104.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_105.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_106.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_107.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_108.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_109.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_11.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_110.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_111.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_112.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_113.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_114.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_115.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_116.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_117.bmp,RS,Rolled-in Scale,4,train,False,False,False
 RS_118.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_243.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_78.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_271.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_60.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_233.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_216.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_235.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_189.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_178.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_292.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_208.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_99.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_117.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_269.bmp,RS,Rolled-in Scale,4,train,True,False,False
-RS_163.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_195.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_72.bmp,RS,Rolled-in Scale,4,train,False,False,False
-RS_191.bmp,RS,Rolled-in Scale,4,train,True,True,False
-RS_14.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_193.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_107.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_29.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_119.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_12.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_120.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_121.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_122.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_123.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_124.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_125.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_126.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_127.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_128.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_129.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_13.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_130.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_131.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_132.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_133.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_134.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_135.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_136.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_137.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_138.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_139.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_14.bmp,RS,Rolled-in Scale,4,test,False,False,False
 RS_140.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_103.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_164.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_276.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_255.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_105.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_246.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_108.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_97.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_153.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_261.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_4.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_152.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_112.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_299.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_36.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_168.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_272.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_2.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_89.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_182.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_129.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_201.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_121.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_266.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_175.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_180.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_43.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_69.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_44.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_200.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_236.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_54.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_210.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_215.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_116.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_17.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_38.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_212.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_263.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_229.bmp,RS,Rolled-in Scale,4,val,False,False,False
-RS_183.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_53.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_8.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_197.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_282.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_82.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_165.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_126.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_42.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_169.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_238.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_206.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_187.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_205.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_296.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_39.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_232.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_240.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_37.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_104.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_273.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_267.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_173.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_114.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_120.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_150.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_119.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_6.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_247.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_83.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_257.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_15.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_32.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_87.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_35.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_9.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_141.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_142.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_143.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_144.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_145.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_146.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_147.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_148.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_149.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_15.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_150.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_151.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_152.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_153.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_154.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_155.bmp,RS,Rolled-in Scale,4,train,True,False,False
 RS_156.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_293.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_198.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_159.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_157.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_158.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_159.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_16.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_160.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_161.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_162.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_163.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_164.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_165.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_166.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_167.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_168.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_169.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_17.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_170.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_171.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_172.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_173.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_174.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_175.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_176.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_177.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_178.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_179.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_18.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_180.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_181.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_182.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_183.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_184.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_185.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_186.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_187.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_188.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_189.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_19.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_190.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_191.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_192.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_193.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_194.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_195.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_196.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_197.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_198.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_199.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_2.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_20.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_200.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_201.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_202.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_203.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_204.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_205.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_206.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_207.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_208.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_209.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_21.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_210.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_211.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_212.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_213.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_214.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_215.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_216.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_217.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_218.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_219.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_22.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_220.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_221.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_222.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_223.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_224.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_225.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_226.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_227.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_228.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_229.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_23.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_230.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_231.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_232.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_233.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_234.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_235.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_236.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_237.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_238.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_239.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_24.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_240.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_241.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_242.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_243.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_244.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_245.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_246.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_247.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_248.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_249.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_25.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_250.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_251.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_252.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_253.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_254.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_255.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_256.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_257.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_258.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_259.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_26.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_260.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_261.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_262.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_263.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_264.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_265.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_266.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_267.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_268.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_269.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_27.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_270.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_271.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_272.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_273.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_274.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_275.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_276.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_277.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_278.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_279.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_28.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_280.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_281.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_282.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_283.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_284.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_285.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_286.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_287.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_288.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_289.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_29.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_290.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_291.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_292.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_293.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_294.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_295.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_296.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_297.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_298.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_299.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_3.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_30.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_300.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_31.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_32.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_33.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_34.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_35.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_36.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_37.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_38.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_39.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_4.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_40.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_41.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_42.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_43.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_44.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_45.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_46.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_47.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_48.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_49.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_5.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_50.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_51.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_52.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_53.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_54.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_55.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_56.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_57.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_58.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_59.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_6.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_60.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_61.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_62.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_63.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_64.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_65.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_66.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_67.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_68.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_69.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_7.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_70.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_71.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_72.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_73.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_74.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_75.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_76.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_77.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_78.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_79.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_8.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_80.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_81.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_82.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_83.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_84.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_85.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_86.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_87.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_88.bmp,RS,Rolled-in Scale,4,train,True,True,False
+RS_89.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_9.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_90.bmp,RS,Rolled-in Scale,4,train,True,False,False
+RS_91.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_92.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_93.bmp,RS,Rolled-in Scale,4,val,False,False,False
+RS_94.bmp,RS,Rolled-in Scale,4,val,False,False,False
 RS_95.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_248.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_170.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_137.bmp,RS,Rolled-in Scale,4,test,False,False,False
-RS_167.bmp,RS,Rolled-in Scale,4,test,False,False,False
-Sc_274.bmp,Sc,Scratches,5,train,False,False,False
-Sc_190.bmp,Sc,Scratches,5,train,True,True,False
-Sc_160.bmp,Sc,Scratches,5,train,True,False,False
-Sc_300.bmp,Sc,Scratches,5,train,True,False,False
-Sc_132.bmp,Sc,Scratches,5,train,False,False,False
-Sc_113.bmp,Sc,Scratches,5,train,True,True,False
-Sc_260.bmp,Sc,Scratches,5,train,True,False,False
-Sc_231.bmp,Sc,Scratches,5,train,True,False,False
-Sc_76.bmp,Sc,Scratches,5,train,True,True,False
-Sc_16.bmp,Sc,Scratches,5,train,True,False,False
-Sc_34.bmp,Sc,Scratches,5,train,False,False,False
-Sc_161.bmp,Sc,Scratches,5,train,True,True,False
-Sc_127.bmp,Sc,Scratches,5,train,True,False,False
-Sc_264.bmp,Sc,Scratches,5,train,True,True,False
-Sc_68.bmp,Sc,Scratches,5,train,True,True,False
-Sc_31.bmp,Sc,Scratches,5,train,True,False,False
-Sc_225.bmp,Sc,Scratches,5,train,False,False,False
-Sc_115.bmp,Sc,Scratches,5,train,True,False,False
-Sc_262.bmp,Sc,Scratches,5,train,True,False,False
-Sc_186.bmp,Sc,Scratches,5,train,False,False,False
-Sc_218.bmp,Sc,Scratches,5,train,True,True,False
-Sc_65.bmp,Sc,Scratches,5,train,False,False,False
-Sc_177.bmp,Sc,Scratches,5,train,False,False,False
-Sc_52.bmp,Sc,Scratches,5,train,True,False,False
-Sc_5.bmp,Sc,Scratches,5,train,False,False,False
-Sc_203.bmp,Sc,Scratches,5,train,False,False,False
-Sc_230.bmp,Sc,Scratches,5,train,False,False,False
-Sc_92.bmp,Sc,Scratches,5,train,False,False,False
-Sc_277.bmp,Sc,Scratches,5,train,False,False,False
-Sc_285.bmp,Sc,Scratches,5,train,True,False,False
-Sc_149.bmp,Sc,Scratches,5,train,False,False,False
-Sc_254.bmp,Sc,Scratches,5,train,True,False,False
-Sc_265.bmp,Sc,Scratches,5,train,False,False,False
-Sc_25.bmp,Sc,Scratches,5,train,True,False,False
-Sc_224.bmp,Sc,Scratches,5,train,False,False,False
-Sc_57.bmp,Sc,Scratches,5,train,False,False,False
-Sc_133.bmp,Sc,Scratches,5,train,False,False,False
-Sc_211.bmp,Sc,Scratches,5,train,False,False,False
-Sc_275.bmp,Sc,Scratches,5,train,True,True,False
-Sc_84.bmp,Sc,Scratches,5,train,False,False,False
-Sc_222.bmp,Sc,Scratches,5,train,False,False,False
-Sc_20.bmp,Sc,Scratches,5,train,True,True,False
-Sc_250.bmp,Sc,Scratches,5,train,False,False,False
-Sc_204.bmp,Sc,Scratches,5,train,True,True,False
-Sc_79.bmp,Sc,Scratches,5,train,True,False,False
-Sc_73.bmp,Sc,Scratches,5,train,False,False,False
-Sc_239.bmp,Sc,Scratches,5,train,False,False,False
-Sc_258.bmp,Sc,Scratches,5,train,True,True,False
-Sc_26.bmp,Sc,Scratches,5,train,False,False,False
-Sc_100.bmp,Sc,Scratches,5,train,True,False,False
-Sc_202.bmp,Sc,Scratches,5,train,False,False,False
-Sc_228.bmp,Sc,Scratches,5,train,True,True,False
-Sc_259.bmp,Sc,Scratches,5,train,False,False,False
-Sc_207.bmp,Sc,Scratches,5,train,True,False,False
-Sc_289.bmp,Sc,Scratches,5,train,False,False,False
-Sc_63.bmp,Sc,Scratches,5,train,True,False,False
-Sc_213.bmp,Sc,Scratches,5,train,False,False,False
-Sc_166.bmp,Sc,Scratches,5,train,True,True,False
-Sc_125.bmp,Sc,Scratches,5,train,True,True,False
-Sc_174.bmp,Sc,Scratches,5,train,False,False,False
-Sc_71.bmp,Sc,Scratches,5,train,False,False,False
-Sc_196.bmp,Sc,Scratches,5,train,True,False,False
-Sc_30.bmp,Sc,Scratches,5,train,False,False,False
-Sc_241.bmp,Sc,Scratches,5,train,True,True,False
-Sc_81.bmp,Sc,Scratches,5,train,True,False,False
-Sc_50.bmp,Sc,Scratches,5,train,True,False,False
-Sc_3.bmp,Sc,Scratches,5,train,True,True,False
-Sc_158.bmp,Sc,Scratches,5,train,False,False,False
-Sc_278.bmp,Sc,Scratches,5,train,False,False,False
-Sc_176.bmp,Sc,Scratches,5,train,True,True,False
-Sc_291.bmp,Sc,Scratches,5,train,False,False,False
-Sc_242.bmp,Sc,Scratches,5,train,False,False,False
-Sc_11.bmp,Sc,Scratches,5,train,True,False,False
-Sc_130.bmp,Sc,Scratches,5,train,False,False,False
-Sc_124.bmp,Sc,Scratches,5,train,False,False,False
-Sc_227.bmp,Sc,Scratches,5,train,False,False,False
-Sc_85.bmp,Sc,Scratches,5,train,True,False,False
-Sc_58.bmp,Sc,Scratches,5,train,True,False,False
-Sc_252.bmp,Sc,Scratches,5,train,True,True,False
-Sc_145.bmp,Sc,Scratches,5,train,True,False,False
-Sc_185.bmp,Sc,Scratches,5,train,False,False,False
-Sc_287.bmp,Sc,Scratches,5,train,True,True,False
-Sc_51.bmp,Sc,Scratches,5,train,True,False,False
-Sc_136.bmp,Sc,Scratches,5,train,False,False,False
-Sc_18.bmp,Sc,Scratches,5,train,False,False,False
-Sc_49.bmp,Sc,Scratches,5,train,False,False,False
-Sc_221.bmp,Sc,Scratches,5,train,True,False,False
-Sc_122.bmp,Sc,Scratches,5,train,False,False,False
-Sc_93.bmp,Sc,Scratches,5,train,True,True,False
-Sc_226.bmp,Sc,Scratches,5,train,False,False,False
-Sc_28.bmp,Sc,Scratches,5,train,False,False,False
+RS_96.bmp,RS,Rolled-in Scale,4,test,False,False,False
+RS_97.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_98.bmp,RS,Rolled-in Scale,4,train,False,False,False
+RS_99.bmp,RS,Rolled-in Scale,4,train,True,True,False
 Sc_1.bmp,Sc,Scratches,5,train,False,False,False
-Sc_70.bmp,Sc,Scratches,5,train,True,False,False
-Sc_74.bmp,Sc,Scratches,5,train,True,False,False
-Sc_19.bmp,Sc,Scratches,5,train,False,False,False
-Sc_62.bmp,Sc,Scratches,5,train,True,False,False
-Sc_59.bmp,Sc,Scratches,5,train,True,False,False
-Sc_253.bmp,Sc,Scratches,5,train,True,True,False
-Sc_188.bmp,Sc,Scratches,5,train,True,False,False
-Sc_131.bmp,Sc,Scratches,5,train,False,False,False
-Sc_154.bmp,Sc,Scratches,5,train,False,False,False
-Sc_234.bmp,Sc,Scratches,5,train,True,True,False
-Sc_41.bmp,Sc,Scratches,5,train,True,True,False
-Sc_281.bmp,Sc,Scratches,5,train,False,False,False
-Sc_47.bmp,Sc,Scratches,5,train,False,False,False
-Sc_109.bmp,Sc,Scratches,5,train,False,False,False
-Sc_96.bmp,Sc,Scratches,5,train,False,False,False
-Sc_7.bmp,Sc,Scratches,5,train,False,False,False
-Sc_123.bmp,Sc,Scratches,5,train,True,False,False
-Sc_297.bmp,Sc,Scratches,5,train,False,False,False
-Sc_102.bmp,Sc,Scratches,5,train,False,False,False
-Sc_209.bmp,Sc,Scratches,5,train,True,True,False
-Sc_128.bmp,Sc,Scratches,5,train,False,False,False
-Sc_283.bmp,Sc,Scratches,5,train,False,False,False
-Sc_245.bmp,Sc,Scratches,5,train,False,False,False
-Sc_288.bmp,Sc,Scratches,5,train,True,True,False
-Sc_86.bmp,Sc,Scratches,5,train,False,False,False
-Sc_223.bmp,Sc,Scratches,5,train,False,False,False
-Sc_155.bmp,Sc,Scratches,5,train,True,False,False
-Sc_220.bmp,Sc,Scratches,5,train,False,False,False
-Sc_214.bmp,Sc,Scratches,5,train,True,True,False
-Sc_90.bmp,Sc,Scratches,5,train,False,False,False
-Sc_106.bmp,Sc,Scratches,5,train,True,True,False
-Sc_162.bmp,Sc,Scratches,5,train,True,False,False
-Sc_67.bmp,Sc,Scratches,5,train,False,False,False
-Sc_157.bmp,Sc,Scratches,5,train,True,False,False
-Sc_139.bmp,Sc,Scratches,5,train,False,False,False
-Sc_80.bmp,Sc,Scratches,5,train,False,False,False
-Sc_24.bmp,Sc,Scratches,5,train,True,True,False
-Sc_135.bmp,Sc,Scratches,5,train,False,False,False
-Sc_21.bmp,Sc,Scratches,5,train,True,False,False
-Sc_77.bmp,Sc,Scratches,5,train,True,True,False
-Sc_294.bmp,Sc,Scratches,5,train,False,False,False
-Sc_237.bmp,Sc,Scratches,5,train,False,False,False
-Sc_12.bmp,Sc,Scratches,5,train,True,True,False
-Sc_64.bmp,Sc,Scratches,5,train,False,False,False
-Sc_199.bmp,Sc,Scratches,5,train,False,False,False
-Sc_172.bmp,Sc,Scratches,5,train,True,True,False
-Sc_286.bmp,Sc,Scratches,5,train,False,False,False
-Sc_290.bmp,Sc,Scratches,5,train,False,False,False
-Sc_134.bmp,Sc,Scratches,5,train,False,False,False
-Sc_45.bmp,Sc,Scratches,5,train,True,False,False
-Sc_91.bmp,Sc,Scratches,5,train,False,False,False
-Sc_61.bmp,Sc,Scratches,5,train,True,True,False
-Sc_279.bmp,Sc,Scratches,5,train,True,True,False
-Sc_111.bmp,Sc,Scratches,5,train,True,False,False
-Sc_141.bmp,Sc,Scratches,5,train,True,True,False
-Sc_184.bmp,Sc,Scratches,5,train,False,False,False
-Sc_66.bmp,Sc,Scratches,5,train,False,False,False
-Sc_33.bmp,Sc,Scratches,5,train,True,False,False
-Sc_75.bmp,Sc,Scratches,5,train,False,False,False
-Sc_280.bmp,Sc,Scratches,5,train,True,True,False
-Sc_244.bmp,Sc,Scratches,5,train,False,False,False
-Sc_138.bmp,Sc,Scratches,5,train,False,False,False
-Sc_295.bmp,Sc,Scratches,5,train,False,False,False
-Sc_23.bmp,Sc,Scratches,5,train,True,True,False
-Sc_270.bmp,Sc,Scratches,5,train,False,False,False
-Sc_298.bmp,Sc,Scratches,5,train,False,False,False
-Sc_55.bmp,Sc,Scratches,5,train,True,True,False
-Sc_101.bmp,Sc,Scratches,5,train,True,True,False
-Sc_194.bmp,Sc,Scratches,5,train,True,False,False
-Sc_147.bmp,Sc,Scratches,5,train,False,False,False
-Sc_219.bmp,Sc,Scratches,5,train,True,False,False
-Sc_10.bmp,Sc,Scratches,5,train,False,False,False
-Sc_217.bmp,Sc,Scratches,5,train,True,True,False
-Sc_192.bmp,Sc,Scratches,5,train,True,True,False
-Sc_143.bmp,Sc,Scratches,5,train,False,False,False
-Sc_171.bmp,Sc,Scratches,5,train,True,False,False
-Sc_284.bmp,Sc,Scratches,5,train,False,False,False
-Sc_13.bmp,Sc,Scratches,5,train,True,False,False
-Sc_181.bmp,Sc,Scratches,5,train,False,False,False
-Sc_146.bmp,Sc,Scratches,5,train,True,True,False
-Sc_46.bmp,Sc,Scratches,5,train,False,False,False
-Sc_110.bmp,Sc,Scratches,5,train,True,True,False
-Sc_179.bmp,Sc,Scratches,5,train,True,True,False
-Sc_249.bmp,Sc,Scratches,5,train,True,False,False
-Sc_94.bmp,Sc,Scratches,5,train,True,True,False
-Sc_22.bmp,Sc,Scratches,5,train,False,False,False
-Sc_88.bmp,Sc,Scratches,5,train,True,True,False
-Sc_48.bmp,Sc,Scratches,5,train,False,False,False
-Sc_148.bmp,Sc,Scratches,5,train,True,True,False
-Sc_144.bmp,Sc,Scratches,5,train,False,False,False
-Sc_256.bmp,Sc,Scratches,5,train,False,False,False
-Sc_27.bmp,Sc,Scratches,5,train,False,False,False
-Sc_98.bmp,Sc,Scratches,5,train,False,False,False
-Sc_268.bmp,Sc,Scratches,5,train,True,False,False
-Sc_251.bmp,Sc,Scratches,5,train,True,False,False
-Sc_151.bmp,Sc,Scratches,5,train,True,True,False
-Sc_142.bmp,Sc,Scratches,5,train,False,False,False
-Sc_40.bmp,Sc,Scratches,5,train,False,False,False
-Sc_56.bmp,Sc,Scratches,5,train,True,False,False
-Sc_118.bmp,Sc,Scratches,5,train,False,False,False
-Sc_243.bmp,Sc,Scratches,5,train,True,False,False
-Sc_78.bmp,Sc,Scratches,5,train,True,False,False
-Sc_271.bmp,Sc,Scratches,5,train,True,True,False
-Sc_60.bmp,Sc,Scratches,5,train,True,True,False
-Sc_233.bmp,Sc,Scratches,5,train,False,False,False
-Sc_216.bmp,Sc,Scratches,5,train,True,True,False
-Sc_235.bmp,Sc,Scratches,5,train,False,False,False
-Sc_189.bmp,Sc,Scratches,5,train,False,False,False
-Sc_178.bmp,Sc,Scratches,5,train,True,False,False
-Sc_292.bmp,Sc,Scratches,5,train,True,False,False
-Sc_208.bmp,Sc,Scratches,5,train,False,False,False
-Sc_99.bmp,Sc,Scratches,5,train,True,True,False
-Sc_117.bmp,Sc,Scratches,5,train,True,False,False
-Sc_269.bmp,Sc,Scratches,5,train,False,False,False
-Sc_163.bmp,Sc,Scratches,5,train,False,False,False
-Sc_195.bmp,Sc,Scratches,5,train,False,False,False
-Sc_72.bmp,Sc,Scratches,5,train,True,True,False
-Sc_191.bmp,Sc,Scratches,5,train,True,False,False
-Sc_14.bmp,Sc,Scratches,5,val,False,False,False
-Sc_193.bmp,Sc,Scratches,5,val,False,False,False
-Sc_107.bmp,Sc,Scratches,5,val,False,False,False
-Sc_29.bmp,Sc,Scratches,5,val,False,False,False
-Sc_140.bmp,Sc,Scratches,5,val,False,False,False
+Sc_10.bmp,Sc,Scratches,5,train,True,True,False
+Sc_100.bmp,Sc,Scratches,5,val,False,False,False
+Sc_101.bmp,Sc,Scratches,5,test,False,False,False
+Sc_102.bmp,Sc,Scratches,5,test,False,False,False
 Sc_103.bmp,Sc,Scratches,5,val,False,False,False
-Sc_164.bmp,Sc,Scratches,5,val,False,False,False
-Sc_276.bmp,Sc,Scratches,5,val,False,False,False
-Sc_255.bmp,Sc,Scratches,5,val,False,False,False
-Sc_105.bmp,Sc,Scratches,5,val,False,False,False
-Sc_246.bmp,Sc,Scratches,5,val,False,False,False
-Sc_108.bmp,Sc,Scratches,5,val,False,False,False
-Sc_97.bmp,Sc,Scratches,5,val,False,False,False
-Sc_153.bmp,Sc,Scratches,5,val,False,False,False
-Sc_261.bmp,Sc,Scratches,5,val,False,False,False
-Sc_4.bmp,Sc,Scratches,5,val,False,False,False
-Sc_152.bmp,Sc,Scratches,5,val,False,False,False
-Sc_112.bmp,Sc,Scratches,5,val,False,False,False
-Sc_299.bmp,Sc,Scratches,5,val,False,False,False
-Sc_36.bmp,Sc,Scratches,5,val,False,False,False
-Sc_168.bmp,Sc,Scratches,5,val,False,False,False
-Sc_272.bmp,Sc,Scratches,5,val,False,False,False
-Sc_2.bmp,Sc,Scratches,5,val,False,False,False
-Sc_89.bmp,Sc,Scratches,5,val,False,False,False
-Sc_182.bmp,Sc,Scratches,5,val,False,False,False
-Sc_129.bmp,Sc,Scratches,5,val,False,False,False
-Sc_201.bmp,Sc,Scratches,5,val,False,False,False
-Sc_121.bmp,Sc,Scratches,5,val,False,False,False
-Sc_266.bmp,Sc,Scratches,5,val,False,False,False
-Sc_175.bmp,Sc,Scratches,5,val,False,False,False
-Sc_180.bmp,Sc,Scratches,5,val,False,False,False
-Sc_43.bmp,Sc,Scratches,5,val,False,False,False
-Sc_69.bmp,Sc,Scratches,5,val,False,False,False
-Sc_44.bmp,Sc,Scratches,5,val,False,False,False
-Sc_200.bmp,Sc,Scratches,5,val,False,False,False
-Sc_236.bmp,Sc,Scratches,5,val,False,False,False
-Sc_54.bmp,Sc,Scratches,5,val,False,False,False
-Sc_210.bmp,Sc,Scratches,5,val,False,False,False
-Sc_215.bmp,Sc,Scratches,5,val,False,False,False
-Sc_116.bmp,Sc,Scratches,5,val,False,False,False
-Sc_17.bmp,Sc,Scratches,5,val,False,False,False
-Sc_38.bmp,Sc,Scratches,5,val,False,False,False
-Sc_212.bmp,Sc,Scratches,5,val,False,False,False
-Sc_263.bmp,Sc,Scratches,5,val,False,False,False
-Sc_229.bmp,Sc,Scratches,5,val,False,False,False
-Sc_183.bmp,Sc,Scratches,5,test,False,False,False
-Sc_53.bmp,Sc,Scratches,5,test,False,False,False
-Sc_8.bmp,Sc,Scratches,5,test,False,False,False
-Sc_197.bmp,Sc,Scratches,5,test,False,False,False
-Sc_282.bmp,Sc,Scratches,5,test,False,False,False
-Sc_82.bmp,Sc,Scratches,5,test,False,False,False
-Sc_165.bmp,Sc,Scratches,5,test,False,False,False
-Sc_126.bmp,Sc,Scratches,5,test,False,False,False
-Sc_42.bmp,Sc,Scratches,5,test,False,False,False
-Sc_169.bmp,Sc,Scratches,5,test,False,False,False
-Sc_238.bmp,Sc,Scratches,5,test,False,False,False
-Sc_206.bmp,Sc,Scratches,5,test,False,False,False
-Sc_187.bmp,Sc,Scratches,5,test,False,False,False
-Sc_205.bmp,Sc,Scratches,5,test,False,False,False
-Sc_296.bmp,Sc,Scratches,5,test,False,False,False
-Sc_39.bmp,Sc,Scratches,5,test,False,False,False
-Sc_232.bmp,Sc,Scratches,5,test,False,False,False
-Sc_240.bmp,Sc,Scratches,5,test,False,False,False
-Sc_37.bmp,Sc,Scratches,5,test,False,False,False
 Sc_104.bmp,Sc,Scratches,5,test,False,False,False
-Sc_273.bmp,Sc,Scratches,5,test,False,False,False
-Sc_267.bmp,Sc,Scratches,5,test,False,False,False
-Sc_173.bmp,Sc,Scratches,5,test,False,False,False
-Sc_114.bmp,Sc,Scratches,5,test,False,False,False
-Sc_120.bmp,Sc,Scratches,5,test,False,False,False
-Sc_150.bmp,Sc,Scratches,5,test,False,False,False
-Sc_119.bmp,Sc,Scratches,5,test,False,False,False
-Sc_6.bmp,Sc,Scratches,5,test,False,False,False
+Sc_105.bmp,Sc,Scratches,5,val,False,False,False
+Sc_106.bmp,Sc,Scratches,5,train,True,False,False
+Sc_107.bmp,Sc,Scratches,5,test,False,False,False
+Sc_108.bmp,Sc,Scratches,5,train,True,False,False
+Sc_109.bmp,Sc,Scratches,5,train,False,False,False
+Sc_11.bmp,Sc,Scratches,5,train,True,True,False
+Sc_110.bmp,Sc,Scratches,5,train,True,False,False
+Sc_111.bmp,Sc,Scratches,5,train,True,False,False
+Sc_112.bmp,Sc,Scratches,5,train,True,True,False
+Sc_113.bmp,Sc,Scratches,5,train,True,False,False
+Sc_114.bmp,Sc,Scratches,5,train,False,False,False
+Sc_115.bmp,Sc,Scratches,5,train,True,True,False
+Sc_116.bmp,Sc,Scratches,5,train,True,False,False
+Sc_117.bmp,Sc,Scratches,5,train,True,True,False
+Sc_118.bmp,Sc,Scratches,5,train,True,True,False
+Sc_119.bmp,Sc,Scratches,5,train,True,False,False
+Sc_12.bmp,Sc,Scratches,5,train,False,False,False
+Sc_120.bmp,Sc,Scratches,5,train,True,False,False
+Sc_121.bmp,Sc,Scratches,5,train,True,False,False
+Sc_122.bmp,Sc,Scratches,5,train,False,False,False
+Sc_123.bmp,Sc,Scratches,5,train,True,True,False
+Sc_124.bmp,Sc,Scratches,5,train,False,False,False
+Sc_125.bmp,Sc,Scratches,5,train,False,False,False
+Sc_126.bmp,Sc,Scratches,5,train,True,False,False
+Sc_127.bmp,Sc,Scratches,5,train,False,False,False
+Sc_128.bmp,Sc,Scratches,5,train,False,False,False
+Sc_129.bmp,Sc,Scratches,5,train,False,False,False
+Sc_13.bmp,Sc,Scratches,5,train,False,False,False
+Sc_130.bmp,Sc,Scratches,5,train,False,False,False
+Sc_131.bmp,Sc,Scratches,5,train,True,False,False
+Sc_132.bmp,Sc,Scratches,5,train,False,False,False
+Sc_133.bmp,Sc,Scratches,5,train,True,False,False
+Sc_134.bmp,Sc,Scratches,5,train,False,False,False
+Sc_135.bmp,Sc,Scratches,5,train,True,False,False
+Sc_136.bmp,Sc,Scratches,5,train,False,False,False
+Sc_137.bmp,Sc,Scratches,5,train,False,False,False
+Sc_138.bmp,Sc,Scratches,5,train,False,False,False
+Sc_139.bmp,Sc,Scratches,5,train,False,False,False
+Sc_14.bmp,Sc,Scratches,5,train,True,True,False
+Sc_140.bmp,Sc,Scratches,5,train,False,False,False
+Sc_141.bmp,Sc,Scratches,5,train,False,False,False
+Sc_142.bmp,Sc,Scratches,5,train,True,True,False
+Sc_143.bmp,Sc,Scratches,5,train,False,False,False
+Sc_144.bmp,Sc,Scratches,5,train,True,True,False
+Sc_145.bmp,Sc,Scratches,5,train,True,False,False
+Sc_146.bmp,Sc,Scratches,5,train,False,False,False
+Sc_147.bmp,Sc,Scratches,5,train,False,False,False
+Sc_148.bmp,Sc,Scratches,5,train,True,True,False
+Sc_149.bmp,Sc,Scratches,5,train,False,False,False
+Sc_15.bmp,Sc,Scratches,5,train,True,False,False
+Sc_150.bmp,Sc,Scratches,5,train,False,False,False
+Sc_151.bmp,Sc,Scratches,5,val,False,False,False
+Sc_152.bmp,Sc,Scratches,5,val,False,False,False
+Sc_153.bmp,Sc,Scratches,5,val,False,False,False
+Sc_154.bmp,Sc,Scratches,5,val,False,False,False
+Sc_155.bmp,Sc,Scratches,5,val,False,False,False
+Sc_156.bmp,Sc,Scratches,5,val,False,False,False
+Sc_157.bmp,Sc,Scratches,5,val,False,False,False
+Sc_158.bmp,Sc,Scratches,5,val,False,False,False
+Sc_159.bmp,Sc,Scratches,5,val,False,False,False
+Sc_16.bmp,Sc,Scratches,5,train,True,True,False
+Sc_160.bmp,Sc,Scratches,5,val,False,False,False
+Sc_161.bmp,Sc,Scratches,5,val,False,False,False
+Sc_162.bmp,Sc,Scratches,5,val,False,False,False
+Sc_163.bmp,Sc,Scratches,5,val,False,False,False
+Sc_164.bmp,Sc,Scratches,5,val,False,False,False
+Sc_165.bmp,Sc,Scratches,5,val,False,False,False
+Sc_166.bmp,Sc,Scratches,5,val,False,False,False
+Sc_167.bmp,Sc,Scratches,5,val,False,False,False
+Sc_168.bmp,Sc,Scratches,5,val,False,False,False
+Sc_169.bmp,Sc,Scratches,5,train,False,False,False
+Sc_17.bmp,Sc,Scratches,5,val,False,False,False
+Sc_170.bmp,Sc,Scratches,5,train,True,False,False
+Sc_171.bmp,Sc,Scratches,5,val,False,False,False
+Sc_172.bmp,Sc,Scratches,5,val,False,False,False
+Sc_173.bmp,Sc,Scratches,5,train,False,False,False
+Sc_174.bmp,Sc,Scratches,5,val,False,False,False
+Sc_175.bmp,Sc,Scratches,5,train,True,False,False
+Sc_176.bmp,Sc,Scratches,5,train,False,False,False
+Sc_177.bmp,Sc,Scratches,5,train,True,True,False
+Sc_178.bmp,Sc,Scratches,5,train,True,True,False
+Sc_179.bmp,Sc,Scratches,5,train,False,False,False
+Sc_18.bmp,Sc,Scratches,5,val,False,False,False
+Sc_180.bmp,Sc,Scratches,5,train,False,False,False
+Sc_181.bmp,Sc,Scratches,5,train,True,False,False
+Sc_182.bmp,Sc,Scratches,5,train,False,False,False
+Sc_183.bmp,Sc,Scratches,5,train,True,True,False
+Sc_184.bmp,Sc,Scratches,5,train,True,False,False
+Sc_185.bmp,Sc,Scratches,5,train,True,False,False
+Sc_186.bmp,Sc,Scratches,5,train,True,True,False
+Sc_187.bmp,Sc,Scratches,5,train,False,False,False
+Sc_188.bmp,Sc,Scratches,5,train,False,False,False
+Sc_189.bmp,Sc,Scratches,5,train,True,True,False
+Sc_19.bmp,Sc,Scratches,5,val,False,False,False
+Sc_190.bmp,Sc,Scratches,5,train,False,False,False
+Sc_191.bmp,Sc,Scratches,5,train,False,False,False
+Sc_192.bmp,Sc,Scratches,5,train,True,False,False
+Sc_193.bmp,Sc,Scratches,5,train,False,False,False
+Sc_194.bmp,Sc,Scratches,5,train,False,False,False
+Sc_195.bmp,Sc,Scratches,5,train,False,False,False
+Sc_196.bmp,Sc,Scratches,5,train,True,False,False
+Sc_197.bmp,Sc,Scratches,5,train,True,False,False
+Sc_198.bmp,Sc,Scratches,5,train,True,True,False
+Sc_199.bmp,Sc,Scratches,5,train,True,False,False
+Sc_2.bmp,Sc,Scratches,5,train,False,False,False
+Sc_20.bmp,Sc,Scratches,5,train,True,True,False
+Sc_200.bmp,Sc,Scratches,5,train,True,False,False
+Sc_201.bmp,Sc,Scratches,5,train,False,False,False
+Sc_202.bmp,Sc,Scratches,5,train,False,False,False
+Sc_203.bmp,Sc,Scratches,5,train,False,False,False
+Sc_204.bmp,Sc,Scratches,5,train,True,False,False
+Sc_205.bmp,Sc,Scratches,5,train,False,False,False
+Sc_206.bmp,Sc,Scratches,5,test,False,False,False
+Sc_207.bmp,Sc,Scratches,5,test,False,False,False
+Sc_208.bmp,Sc,Scratches,5,train,True,True,False
+Sc_209.bmp,Sc,Scratches,5,test,False,False,False
+Sc_21.bmp,Sc,Scratches,5,train,False,False,False
+Sc_210.bmp,Sc,Scratches,5,test,False,False,False
+Sc_211.bmp,Sc,Scratches,5,test,False,False,False
+Sc_212.bmp,Sc,Scratches,5,test,False,False,False
+Sc_213.bmp,Sc,Scratches,5,test,False,False,False
+Sc_214.bmp,Sc,Scratches,5,test,False,False,False
+Sc_215.bmp,Sc,Scratches,5,test,False,False,False
+Sc_216.bmp,Sc,Scratches,5,test,False,False,False
+Sc_217.bmp,Sc,Scratches,5,test,False,False,False
+Sc_218.bmp,Sc,Scratches,5,test,False,False,False
+Sc_219.bmp,Sc,Scratches,5,test,False,False,False
+Sc_22.bmp,Sc,Scratches,5,train,False,False,False
+Sc_220.bmp,Sc,Scratches,5,val,False,False,False
+Sc_221.bmp,Sc,Scratches,5,val,False,False,False
+Sc_222.bmp,Sc,Scratches,5,val,False,False,False
+Sc_223.bmp,Sc,Scratches,5,val,False,False,False
+Sc_224.bmp,Sc,Scratches,5,val,False,False,False
+Sc_225.bmp,Sc,Scratches,5,test,False,False,False
+Sc_226.bmp,Sc,Scratches,5,val,False,False,False
+Sc_227.bmp,Sc,Scratches,5,test,False,False,False
+Sc_228.bmp,Sc,Scratches,5,val,False,False,False
+Sc_229.bmp,Sc,Scratches,5,train,False,False,False
+Sc_23.bmp,Sc,Scratches,5,train,True,False,False
+Sc_230.bmp,Sc,Scratches,5,test,False,False,False
+Sc_231.bmp,Sc,Scratches,5,test,False,False,False
+Sc_232.bmp,Sc,Scratches,5,val,False,False,False
+Sc_233.bmp,Sc,Scratches,5,train,True,False,False
+Sc_234.bmp,Sc,Scratches,5,train,False,False,False
+Sc_235.bmp,Sc,Scratches,5,train,True,False,False
+Sc_236.bmp,Sc,Scratches,5,train,True,False,False
+Sc_237.bmp,Sc,Scratches,5,test,False,False,False
+Sc_238.bmp,Sc,Scratches,5,train,True,True,False
+Sc_239.bmp,Sc,Scratches,5,train,True,False,False
+Sc_24.bmp,Sc,Scratches,5,train,False,False,False
+Sc_240.bmp,Sc,Scratches,5,train,False,False,False
+Sc_241.bmp,Sc,Scratches,5,train,True,True,False
+Sc_242.bmp,Sc,Scratches,5,train,True,True,False
+Sc_243.bmp,Sc,Scratches,5,train,False,False,False
+Sc_244.bmp,Sc,Scratches,5,train,False,False,False
+Sc_245.bmp,Sc,Scratches,5,train,False,False,False
+Sc_246.bmp,Sc,Scratches,5,test,False,False,False
 Sc_247.bmp,Sc,Scratches,5,test,False,False,False
-Sc_83.bmp,Sc,Scratches,5,test,False,False,False
-Sc_257.bmp,Sc,Scratches,5,test,False,False,False
-Sc_15.bmp,Sc,Scratches,5,test,False,False,False
-Sc_32.bmp,Sc,Scratches,5,test,False,False,False
-Sc_87.bmp,Sc,Scratches,5,test,False,False,False
-Sc_35.bmp,Sc,Scratches,5,test,False,False,False
-Sc_9.bmp,Sc,Scratches,5,test,False,False,False
-Sc_156.bmp,Sc,Scratches,5,test,False,False,False
+Sc_248.bmp,Sc,Scratches,5,val,False,False,False
+Sc_249.bmp,Sc,Scratches,5,train,False,False,False
+Sc_25.bmp,Sc,Scratches,5,train,False,False,False
+Sc_250.bmp,Sc,Scratches,5,train,True,False,False
+Sc_251.bmp,Sc,Scratches,5,train,False,False,False
+Sc_252.bmp,Sc,Scratches,5,train,False,False,False
+Sc_253.bmp,Sc,Scratches,5,train,True,True,False
+Sc_254.bmp,Sc,Scratches,5,train,False,False,False
+Sc_255.bmp,Sc,Scratches,5,train,False,False,False
+Sc_256.bmp,Sc,Scratches,5,train,False,False,False
+Sc_257.bmp,Sc,Scratches,5,train,True,True,False
+Sc_258.bmp,Sc,Scratches,5,test,False,False,False
+Sc_259.bmp,Sc,Scratches,5,test,False,False,False
+Sc_26.bmp,Sc,Scratches,5,train,False,False,False
+Sc_260.bmp,Sc,Scratches,5,train,False,False,False
+Sc_261.bmp,Sc,Scratches,5,test,False,False,False
+Sc_262.bmp,Sc,Scratches,5,test,False,False,False
+Sc_263.bmp,Sc,Scratches,5,test,False,False,False
+Sc_264.bmp,Sc,Scratches,5,train,True,False,False
+Sc_265.bmp,Sc,Scratches,5,train,False,False,False
+Sc_266.bmp,Sc,Scratches,5,train,True,True,False
+Sc_267.bmp,Sc,Scratches,5,train,False,False,False
+Sc_268.bmp,Sc,Scratches,5,train,True,True,False
+Sc_269.bmp,Sc,Scratches,5,train,True,False,False
+Sc_27.bmp,Sc,Scratches,5,train,False,False,False
+Sc_270.bmp,Sc,Scratches,5,train,True,False,False
+Sc_271.bmp,Sc,Scratches,5,train,False,False,False
+Sc_272.bmp,Sc,Scratches,5,train,False,False,False
+Sc_273.bmp,Sc,Scratches,5,train,True,True,False
+Sc_274.bmp,Sc,Scratches,5,train,False,False,False
+Sc_275.bmp,Sc,Scratches,5,train,True,False,False
+Sc_276.bmp,Sc,Scratches,5,train,True,True,False
+Sc_277.bmp,Sc,Scratches,5,train,False,False,False
+Sc_278.bmp,Sc,Scratches,5,train,False,False,False
+Sc_279.bmp,Sc,Scratches,5,train,True,True,False
+Sc_28.bmp,Sc,Scratches,5,train,False,False,False
+Sc_280.bmp,Sc,Scratches,5,train,False,False,False
+Sc_281.bmp,Sc,Scratches,5,train,True,True,False
+Sc_282.bmp,Sc,Scratches,5,train,False,False,False
+Sc_283.bmp,Sc,Scratches,5,train,False,False,False
+Sc_284.bmp,Sc,Scratches,5,train,False,False,False
+Sc_285.bmp,Sc,Scratches,5,test,False,False,False
+Sc_286.bmp,Sc,Scratches,5,train,True,False,False
+Sc_287.bmp,Sc,Scratches,5,train,False,False,False
+Sc_288.bmp,Sc,Scratches,5,val,False,False,False
+Sc_289.bmp,Sc,Scratches,5,train,True,True,False
+Sc_29.bmp,Sc,Scratches,5,train,True,True,False
+Sc_290.bmp,Sc,Scratches,5,train,True,False,False
+Sc_291.bmp,Sc,Scratches,5,train,True,True,False
+Sc_292.bmp,Sc,Scratches,5,train,False,False,False
 Sc_293.bmp,Sc,Scratches,5,test,False,False,False
-Sc_198.bmp,Sc,Scratches,5,test,False,False,False
-Sc_159.bmp,Sc,Scratches,5,test,False,False,False
-Sc_95.bmp,Sc,Scratches,5,test,False,False,False
-Sc_248.bmp,Sc,Scratches,5,test,False,False,False
-Sc_170.bmp,Sc,Scratches,5,test,False,False,False
-Sc_137.bmp,Sc,Scratches,5,test,False,False,False
-Sc_167.bmp,Sc,Scratches,5,test,False,False,False
+Sc_294.bmp,Sc,Scratches,5,test,False,False,False
+Sc_295.bmp,Sc,Scratches,5,test,False,False,False
+Sc_296.bmp,Sc,Scratches,5,train,False,False,False
+Sc_297.bmp,Sc,Scratches,5,train,True,False,False
+Sc_298.bmp,Sc,Scratches,5,test,False,False,False
+Sc_299.bmp,Sc,Scratches,5,train,False,False,False
+Sc_3.bmp,Sc,Scratches,5,train,True,True,False
+Sc_30.bmp,Sc,Scratches,5,train,False,False,False
+Sc_300.bmp,Sc,Scratches,5,test,False,False,False
+Sc_31.bmp,Sc,Scratches,5,train,False,False,False
+Sc_32.bmp,Sc,Scratches,5,train,False,False,False
+Sc_33.bmp,Sc,Scratches,5,train,True,True,False
+Sc_34.bmp,Sc,Scratches,5,train,False,False,False
+Sc_35.bmp,Sc,Scratches,5,train,False,False,False
+Sc_36.bmp,Sc,Scratches,5,train,True,True,False
+Sc_37.bmp,Sc,Scratches,5,train,True,True,False
+Sc_38.bmp,Sc,Scratches,5,train,True,False,False
+Sc_39.bmp,Sc,Scratches,5,train,False,False,False
+Sc_4.bmp,Sc,Scratches,5,train,True,False,False
+Sc_40.bmp,Sc,Scratches,5,train,False,False,False
+Sc_41.bmp,Sc,Scratches,5,train,True,True,False
+Sc_42.bmp,Sc,Scratches,5,train,True,True,False
+Sc_43.bmp,Sc,Scratches,5,train,False,False,False
+Sc_44.bmp,Sc,Scratches,5,train,True,False,False
+Sc_45.bmp,Sc,Scratches,5,val,False,False,False
+Sc_46.bmp,Sc,Scratches,5,train,False,False,False
+Sc_47.bmp,Sc,Scratches,5,test,False,False,False
+Sc_48.bmp,Sc,Scratches,5,test,False,False,False
+Sc_49.bmp,Sc,Scratches,5,test,False,False,False
+Sc_5.bmp,Sc,Scratches,5,train,True,False,False
+Sc_50.bmp,Sc,Scratches,5,test,False,False,False
+Sc_51.bmp,Sc,Scratches,5,test,False,False,False
+Sc_52.bmp,Sc,Scratches,5,test,False,False,False
+Sc_53.bmp,Sc,Scratches,5,test,False,False,False
+Sc_54.bmp,Sc,Scratches,5,test,False,False,False
+Sc_55.bmp,Sc,Scratches,5,val,False,False,False
+Sc_56.bmp,Sc,Scratches,5,val,False,False,False
+Sc_57.bmp,Sc,Scratches,5,val,False,False,False
+Sc_58.bmp,Sc,Scratches,5,val,False,False,False
+Sc_59.bmp,Sc,Scratches,5,train,False,False,False
+Sc_6.bmp,Sc,Scratches,5,train,True,True,False
+Sc_60.bmp,Sc,Scratches,5,train,False,False,False
+Sc_61.bmp,Sc,Scratches,5,train,True,True,False
+Sc_62.bmp,Sc,Scratches,5,train,True,True,False
+Sc_63.bmp,Sc,Scratches,5,val,False,False,False
+Sc_64.bmp,Sc,Scratches,5,val,False,False,False
+Sc_65.bmp,Sc,Scratches,5,train,True,False,False
+Sc_66.bmp,Sc,Scratches,5,train,True,True,False
+Sc_67.bmp,Sc,Scratches,5,train,False,False,False
+Sc_68.bmp,Sc,Scratches,5,train,True,True,False
+Sc_69.bmp,Sc,Scratches,5,train,False,False,False
+Sc_7.bmp,Sc,Scratches,5,train,True,True,False
+Sc_70.bmp,Sc,Scratches,5,train,False,False,False
+Sc_71.bmp,Sc,Scratches,5,test,False,False,False
+Sc_72.bmp,Sc,Scratches,5,test,False,False,False
+Sc_73.bmp,Sc,Scratches,5,train,False,False,False
+Sc_74.bmp,Sc,Scratches,5,train,False,False,False
+Sc_75.bmp,Sc,Scratches,5,train,False,False,False
+Sc_76.bmp,Sc,Scratches,5,train,True,False,False
+Sc_77.bmp,Sc,Scratches,5,train,True,False,False
+Sc_78.bmp,Sc,Scratches,5,train,True,True,False
+Sc_79.bmp,Sc,Scratches,5,train,False,False,False
+Sc_8.bmp,Sc,Scratches,5,train,False,False,False
+Sc_80.bmp,Sc,Scratches,5,train,True,False,False
+Sc_81.bmp,Sc,Scratches,5,train,False,False,False
+Sc_82.bmp,Sc,Scratches,5,train,True,False,False
+Sc_83.bmp,Sc,Scratches,5,train,True,False,False
+Sc_84.bmp,Sc,Scratches,5,train,True,True,False
+Sc_85.bmp,Sc,Scratches,5,train,True,True,False
+Sc_86.bmp,Sc,Scratches,5,train,False,False,False
+Sc_87.bmp,Sc,Scratches,5,train,True,True,False
+Sc_88.bmp,Sc,Scratches,5,train,False,False,False
+Sc_89.bmp,Sc,Scratches,5,train,False,False,False
+Sc_9.bmp,Sc,Scratches,5,train,True,False,False
+Sc_90.bmp,Sc,Scratches,5,train,True,False,False
+Sc_91.bmp,Sc,Scratches,5,train,False,False,False
+Sc_92.bmp,Sc,Scratches,5,train,True,True,False
+Sc_93.bmp,Sc,Scratches,5,train,True,False,False
+Sc_94.bmp,Sc,Scratches,5,train,False,False,False
+Sc_95.bmp,Sc,Scratches,5,train,False,False,False
+Sc_96.bmp,Sc,Scratches,5,val,False,False,False
+Sc_97.bmp,Sc,Scratches,5,train,False,False,False
+Sc_98.bmp,Sc,Scratches,5,train,True,True,False
+Sc_99.bmp,Sc,Scratches,5,train,True,False,False
